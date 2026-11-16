@@ -1,0 +1,43 @@
+{
+ "exp": "stack",
+ "bases": [
+  "lin_gate",
+  "mlp_gate",
+  "shared_mlp",
+  "organ_attn",
+  "xgb"
+ ],
+ "cfg": {
+  "kind": "same",
+  "C": 0.1
+ },
+ "chosen": {
+  "kind": "same",
+  "C": 0.1
+ },
+ "findings": [
+  "medical_material",
+  "arterial_wall_calcification",
+  "cardiomegaly",
+  "pericardial_effusion",
+  "coronary_artery_wall_calcification",
+  "hiatal_hernia",
+  "lymphadenopathy",
+  "emphysema",
+  "atelectasis",
+  "lung_nodule",
+  "lung_opacity",
+  "pulmonary_fibrotic_sequela",
+  "pleural_effusion",
+  "mosaic_attenuation_pattern",
+  "peribronchial_thickening",
+  "consolidation",
+  "bronchiectasis",
+  "interlobular_septal_thickening"
+ ],
+ "input": "logit of each base model's scores; 'same' = the M base scores of that finding, 'all' = all M x 18 scores",
+ "nested": "fold-k stacker fitted on the OOF rows of the other 4 folds; dev/test_locked use the stacker fitted on all train OOF",
+ "caveat": "base-model settings were chosen on the full-train OOF (mild optimism of the nested OOF)",
+ "refit_oof": 0.8409550333261728,
+ "sec": 1459
+}

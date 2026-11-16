@@ -1,0 +1,29 @@
+# CT-RATE owl18 PILOT (scale8 set) on the CT-rate host. Copied from Merlin mw_exp/config_ctrate.yaml; only paths / map files changed.
+# ct_dir is a flat folder of symlinks to the nested CT-RATE files; output_dir/masks is a symlink to the existing
+# TS masks (/media/daikso/Tony/A6000/ctrate_radar/masks, TS 2.18 'total' 117 classes, original grid) -> no segmentation is run.
+ct_dir: /media/daikso/Tony/CT-rate/owl18/pilot/scale8/ct
+labels_file: /media/daikso/Tony/CT-rate/owl18/labels_disease18.csv   # not read by patches.py / extract.py
+split_file: /media/daikso/Tony/CT-rate/owl18/split.csv               # not read by patches.py / extract.py
+mask_source: totalsegmentator
+mask_dir: null
+ts_task: total
+ts_fast: true
+ts_model_dir: /home/daikso/.totalsegmentator/nnunet/results/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres
+output_dir: /media/daikso/Tony/CT-rate/owl18/pilot/scale8/out
+subset_size: null
+device: cuda
+amp: true
+seed: 42
+
+organ_map_file: config/organ_map_chest.yaml
+windows_file: config/windows_chest.yaml
+finding_map_file: config/finding_organ_map_chest.yaml
+
+# patching / pooling (same as Merlin)
+stages_used: [1, 2, 3]
+min_organ_voxels: 100
+min_stage_weight: 1.0
+tile_overlap: 0.25
+pad_hu: -1024
+extract_tiles_per_batch: 1
+cudnn_benchmark: false

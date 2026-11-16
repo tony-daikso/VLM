@@ -1,0 +1,48 @@
+{
+ "oof_macro": 0.3627852811676341,
+ "oof_per_class": {
+  "medical_material": 0.4666666666666667,
+  "arterial_wall_calcification": 0.48148148148148145,
+  "cardiomegaly": 0.2564102564102564,
+  "pericardial_effusion": 0.4181818181818182,
+  "coronary_artery_wall_calcification": 0.4666666666666667,
+  "hiatal_hernia": 0.0,
+  "lymphadenopathy": 0.1964285714285714,
+  "emphysema": 0.39583333333333337,
+  "atelectasis": 0.5249999999999999,
+  "lung_nodule": 0.45454545454545453,
+  "lung_opacity": 0.36666666666666664,
+  "pulmonary_fibrotic_sequela": 0.3717948717948718,
+  "pleural_effusion": 0.42857142857142855,
+  "mosaic_attenuation_pattern": 0.375,
+  "peribronchial_thickening": NaN,
+  "consolidation": 0.5128205128205128,
+  "bronchiectasis": 0.06666666666666665,
+  "interlobular_septal_thickening": 0.3846153846153846
+ },
+ "cfg": {
+  "arch": "ts",
+  "input": "C",
+  "labels": "smoke_labels.csv",
+  "cache": "smoke_cache",
+  "out": "smoke_runs/ts_C",
+  "folds": "0,1",
+  "epochs": 2,
+  "bs": 1,
+  "accum": 8,
+  "lr": 0.0001,
+  "wd": 0.0001,
+  "train_from": 2,
+  "crop": "",
+  "vram_gb": 12.0,
+  "workers": 2,
+  "limit": 0,
+  "max_steps": 0,
+  "seed": 0
+ },
+ "crop": [
+  176,
+  144,
+  208
+ ]
+}

@@ -1,0 +1,8 @@
+﻿file,lines,bad_json_lines,parse_fail_lines,other_version_lines,parse_ok_lines,unique_ids,within_file_dup_lines,kept_rows_in_merged
+full_v6_l40s.jsonl,9865,0,0,0,9865,9865,0,9865
+full_v6_l40s2.jsonl,2310,0,0,0,2310,2310,0,2310
+full_v6_l40s3.jsonl,1608,0,0,0,1608,1608,0,1608
+full_v6_spark.jsonl,1745,0,0,0,1745,1745,0,1745
+full_v6_spark2.jsonl,1585,0,0,0,1585,1585,0,1585
+full_v6_a6000.jsonl,3177,0,0,0,3177,3177,0,3177
+full_v6_a100.jsonl,4156,0,0,0,4156,4156,0,4156

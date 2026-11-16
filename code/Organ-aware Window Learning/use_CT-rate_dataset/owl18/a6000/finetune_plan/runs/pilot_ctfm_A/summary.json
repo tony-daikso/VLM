@@ -1,0 +1,48 @@
+{
+ "oof_macro": 0.7855483566771821,
+ "oof_per_class": {
+  "medical_material": 0.7902562136370266,
+  "arterial_wall_calcification": 0.8881073600275355,
+  "cardiomegaly": 0.924992121751381,
+  "pericardial_effusion": 0.7834358837608189,
+  "coronary_artery_wall_calcification": 0.8826665602566002,
+  "hiatal_hernia": 0.6988729840842517,
+  "lymphadenopathy": 0.7950297051546718,
+  "emphysema": 0.7360153283546539,
+  "atelectasis": 0.7457400967791674,
+  "lung_nodule": 0.6255594536780357,
+  "lung_opacity": 0.8010671842389185,
+  "pulmonary_fibrotic_sequela": 0.6586031374338925,
+  "pleural_effusion": 0.9722958707713458,
+  "mosaic_attenuation_pattern": 0.8423383921540554,
+  "peribronchial_thickening": 0.6840276798390358,
+  "consolidation": 0.8057034432281058,
+  "bronchiectasis": 0.675356060455995,
+  "interlobular_septal_thickening": 0.8298029445837879
+ },
+ "cfg": {
+  "arch": "ctfm",
+  "input": "A",
+  "labels": "ft_labels_pilot.csv",
+  "cache": "/home/advantech/Desktop/Tony/VLM/ctrate_owl18/ft_cache_pilot",
+  "out": "runs/pilot_ctfm_A",
+  "folds": "0,1,2,3,4",
+  "epochs": 8,
+  "bs": 1,
+  "accum": 8,
+  "lr": 0.0001,
+  "wd": 0.0001,
+  "train_from": 2,
+  "crop": "",
+  "vram_gb": 8.0,
+  "workers": 3,
+  "limit": 0,
+  "max_steps": 0,
+  "seed": 0
+ },
+ "crop": [
+  128,
+  128,
+  160
+ ]
+}

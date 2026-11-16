@@ -1,0 +1,1186 @@
+{
+  "type": "object",
+  "properties": {
+    "medical_material": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "types": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "vascular_catheter_port",
+                  "cardiac_device",
+                  "sternal_wire",
+                  "stent_or_stent_graft",
+                  "valve_prosthesis",
+                  "tube_or_drain",
+                  "clip_suture_staple_mesh",
+                  "orthopedic_hardware_cement",
+                  "embolisation_coil",
+                  "breast_implant",
+                  "other"
+                ]
+              },
+              "maxItems": 11
+            }
+          },
+          "required": [
+            "types"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "arterial_wall_calcification": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "sites": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "thoracic_aorta",
+                  "abdominal_aorta",
+                  "arch_branches",
+                  "iliac",
+                  "other"
+                ]
+              },
+              "maxItems": 5
+            }
+          },
+          "required": [
+            "sites"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "cardiomegaly": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "degree": {
+              "type": "string",
+              "enum": [
+                "mild",
+                "moderate",
+                "severe",
+                "not_stated"
+              ]
+            },
+            "chambers": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "LA",
+                  "LV",
+                  "RA",
+                  "RV"
+                ]
+              },
+              "maxItems": 4
+            }
+          },
+          "required": [
+            "degree",
+            "chambers"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "pericardial_effusion": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "amount": {
+              "type": "string",
+              "enum": [
+                "minimal",
+                "small",
+                "moderate",
+                "large",
+                "not_stated"
+              ]
+            },
+            "thickness_mm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "amount",
+            "thickness_mm"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "coronary_artery_wall_calcification": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "vessels": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "LM",
+                  "LAD",
+                  "LCX",
+                  "RCA"
+                ]
+              },
+              "maxItems": 4
+            }
+          },
+          "required": [
+            "vessels"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "hiatal_hernia": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "size": {
+              "type": "string",
+              "enum": [
+                "small",
+                "moderate",
+                "large",
+                "not_stated"
+              ]
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "sliding",
+                "paraesophageal",
+                "not_stated"
+              ]
+            }
+          },
+          "required": [
+            "size",
+            "type"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "lymphadenopathy": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "short_axis_mm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "sites": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "mediastinal",
+                  "hilar",
+                  "axillary",
+                  "supraclavicular_or_neck",
+                  "abdominal_or_retroperitoneal",
+                  "pelvic_or_inguinal",
+                  "other"
+                ]
+              },
+              "maxItems": 7
+            }
+          },
+          "required": [
+            "short_axis_mm",
+            "sites"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "emphysema": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "centrilobular",
+                "paraseptal",
+                "panlobular",
+                "bullous",
+                "mixed",
+                "not_stated"
+              ]
+            },
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            }
+          },
+          "required": [
+            "type",
+            "side"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "atelectasis": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "linear_subsegmental",
+                "passive_compressive",
+                "segmental_lobar",
+                "not_stated"
+              ]
+            },
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            },
+            "lobes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "RUL",
+                  "RML",
+                  "RLL",
+                  "LUL",
+                  "LLL"
+                ]
+              },
+              "maxItems": 5
+            }
+          },
+          "required": [
+            "type",
+            "side",
+            "lobes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "lung_nodule": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "largest_mm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "attenuation": {
+              "type": "string",
+              "enum": [
+                "solid",
+                "part_solid",
+                "ground_glass",
+                "calcified",
+                "mixed",
+                "not_stated"
+              ]
+            },
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            },
+            "lobes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "RUL",
+                  "RML",
+                  "RLL",
+                  "LUL",
+                  "LLL"
+                ]
+              },
+              "maxItems": 5
+            }
+          },
+          "required": [
+            "largest_mm",
+            "attenuation",
+            "side",
+            "lobes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "lung_opacity": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "pattern": {
+              "type": "string",
+              "enum": [
+                "ground_glass",
+                "consolidation",
+                "mixed",
+                "other",
+                "not_stated"
+              ]
+            },
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            },
+            "lobes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "RUL",
+                  "RML",
+                  "RLL",
+                  "LUL",
+                  "LLL"
+                ]
+              },
+              "maxItems": 5
+            }
+          },
+          "required": [
+            "pattern",
+            "side",
+            "lobes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "pulmonary_fibrotic_sequela": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "scar_or_band",
+                "interstitial_fibrosis",
+                "not_stated"
+              ]
+            },
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            },
+            "lobes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "RUL",
+                  "RML",
+                  "RLL",
+                  "LUL",
+                  "LLL"
+                ]
+              },
+              "maxItems": 5
+            }
+          },
+          "required": [
+            "type",
+            "side",
+            "lobes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "pleural_effusion": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            },
+            "amount": {
+              "type": "string",
+              "enum": [
+                "minimal",
+                "small",
+                "moderate",
+                "large",
+                "not_stated"
+              ]
+            },
+            "thickness_mm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "side",
+            "amount",
+            "thickness_mm"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "mosaic_attenuation_pattern": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            }
+          },
+          "required": [
+            "side"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "peribronchial_thickening": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            },
+            "lobes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "RUL",
+                  "RML",
+                  "RLL",
+                  "LUL",
+                  "LLL"
+                ]
+              },
+              "maxItems": 5
+            }
+          },
+          "required": [
+            "side",
+            "lobes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "consolidation": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            },
+            "lobes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "RUL",
+                  "RML",
+                  "RLL",
+                  "LUL",
+                  "LLL"
+                ]
+              },
+              "maxItems": 5
+            }
+          },
+          "required": [
+            "side",
+            "lobes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "bronchiectasis": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "cylindrical",
+                "varicose",
+                "cystic",
+                "traction",
+                "not_stated"
+              ]
+            },
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            },
+            "lobes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "RUL",
+                  "RML",
+                  "RLL",
+                  "LUL",
+                  "LLL"
+                ]
+              },
+              "maxItems": 5
+            }
+          },
+          "required": [
+            "type",
+            "side",
+            "lobes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    },
+    "interlobular_septal_thickening": {
+      "type": "object",
+      "properties": {
+        "quotes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "why": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "present",
+            "probable",
+            "uncertain",
+            "absent",
+            "unmentioned"
+          ]
+        },
+        "detail": {
+          "type": "object",
+          "properties": {
+            "side": {
+              "type": "string",
+              "enum": [
+                "left",
+                "right",
+                "bilateral",
+                "not_stated"
+              ]
+            }
+          },
+          "required": [
+            "side"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "quotes",
+        "why",
+        "status",
+        "detail"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "medical_material",
+    "arterial_wall_calcification",
+    "cardiomegaly",
+    "pericardial_effusion",
+    "coronary_artery_wall_calcification",
+    "hiatal_hernia",
+    "lymphadenopathy",
+    "emphysema",
+    "atelectasis",
+    "lung_nodule",
+    "lung_opacity",
+    "pulmonary_fibrotic_sequela",
+    "pleural_effusion",
+    "mosaic_attenuation_pattern",
+    "peribronchial_thickening",
+    "consolidation",
+    "bronchiectasis",
+    "interlobular_septal_thickening"
+  ],
+  "additionalProperties": false
+}

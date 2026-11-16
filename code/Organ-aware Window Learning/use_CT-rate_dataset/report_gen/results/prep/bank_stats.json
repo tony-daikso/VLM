@@ -1,0 +1,1037 @@
+{
+ "n_volumes": {
+  "train": 21484,
+  "dev": 2384,
+  "test_locked": 1552
+ },
+ "n_train_texts": 20466,
+ "n_dev_texts": 2325,
+ "train_texts_also_in_dev": 70,
+ "quote_unmapped_all_texts": {
+  "lung_opacity": 153,
+  "pulmonary_fibrotic_sequela": 111,
+  "lung_nodule": 141,
+  "consolidation": 92,
+  "pleural_effusion": 36,
+  "interlobular_septal_thickening": 95,
+  "emphysema": 23,
+  "lymphadenopathy": 182,
+  "atelectasis": 51,
+  "peribronchial_thickening": 52,
+  "coronary_artery_wall_calcification": 95,
+  "bronchiectasis": 150,
+  "mosaic_attenuation_pattern": 21,
+  "arterial_wall_calcification": 15,
+  "medical_material": 2,
+  "cardiomegaly": 5
+ },
+ "report": {
+  "findings_words": {
+   "median": 188.0,
+   "p10": 123,
+   "p90": 289
+  },
+  "impression_words": {
+   "median": 28.0,
+   "p10": 6,
+   "p90": 72
+  },
+  "findings_sentences": {
+   "median": 15.0,
+   "p10": 11,
+   "p90": 22
+  },
+  "empty_impression_texts": 14,
+  "findings_sentence_share_cited_by_18": {
+   "mean": 0.444,
+   "median": 0.429
+  },
+  "train_volumes_with_text_shared_by_gt1_patient": 1188,
+  "train_volumes": 21484
+ },
+ "per_finding": {
+  "medical_material": {
+   "status_counts": {
+    "present": 2787,
+    "probable": 166,
+    "uncertain": 641,
+    "absent": 9,
+    "unmentioned": 16863
+   },
+   "texts_with_mapped_sentence": {
+    "present": 2786,
+    "probable": 166,
+    "uncertain": 627,
+    "absent": 9
+   },
+   "explicit_negative_rate": 0.001,
+   "present": {
+    "sentence_occurrences": 4016,
+    "distinct": 2881,
+    "top1_share": 0.012,
+    "top10_share": 0.064,
+    "template_share": 0.054,
+    "impression_share": 0.051
+   },
+   "probable": {
+    "sentence_occurrences": 193,
+    "distinct": 92,
+    "top1_share": 0.161,
+    "top10_share": 0.518,
+    "template_share": 0.332,
+    "impression_share": 0.093
+   },
+   "uncertain": {
+    "sentence_occurrences": 895,
+    "distinct": 409,
+    "top1_share": 0.131,
+    "top10_share": 0.435,
+    "template_share": 0.381,
+    "impression_share": 0.234
+   },
+   "absent": {
+    "sentence_occurrences": 10,
+    "distinct": 10,
+    "top1_share": 0.1,
+    "top10_share": 1.0,
+    "template_share": 0.0,
+    "impression_share": 0.0
+   },
+   "positive_sentence_words": {
+    "n": 4209,
+    "p10": 6,
+    "p25": 8,
+    "median": 11,
+    "p75": 16,
+    "p90": 22,
+    "max": 92
+   }
+  },
+  "arterial_wall_calcification": {
+   "status_counts": {
+    "present": 4439,
+    "probable": 0,
+    "uncertain": 1214,
+    "absent": 456,
+    "unmentioned": 14357
+   },
+   "texts_with_mapped_sentence": {
+    "present": 4431,
+    "probable": 0,
+    "uncertain": 1211,
+    "absent": 456
+   },
+   "explicit_negative_rate": 0.031,
+   "present": {
+    "sentence_occurrences": 5065,
+    "distinct": 2223,
+    "top1_share": 0.054,
+    "top10_share": 0.177,
+    "template_share": 0.295,
+    "impression_share": 0.04
+   },
+   "uncertain": {
+    "sentence_occurrences": 1293,
+    "distinct": 235,
+    "top1_share": 0.227,
+    "top10_share": 0.637,
+    "template_share": 0.688,
+    "impression_share": 0.144
+   },
+   "absent": {
+    "sentence_occurrences": 463,
+    "distinct": 52,
+    "top1_share": 0.536,
+    "top10_share": 0.898,
+    "template_share": 0.929,
+    "impression_share": 0.0
+   },
+   "positive_sentence_words": {
+    "n": 5065,
+    "p10": 9,
+    "p25": 11,
+    "median": 12,
+    "p75": 15,
+    "p90": 18,
+    "max": 59
+   }
+  },
+  "cardiomegaly": {
+   "status_counts": {
+    "present": 2276,
+    "probable": 4,
+    "uncertain": 160,
+    "absent": 16763,
+    "unmentioned": 1263
+   },
+   "texts_with_mapped_sentence": {
+    "present": 2276,
+    "probable": 4,
+    "uncertain": 160,
+    "absent": 16759
+   },
+   "explicit_negative_rate": 0.93,
+   "present": {
+    "sentence_occurrences": 3707,
+    "distinct": 1095,
+    "top1_share": 0.19,
+    "top10_share": 0.487,
+    "template_share": 0.617,
+    "impression_share": 0.367
+   },
+   "probable": {
+    "sentence_occurrences": 4,
+    "distinct": 1,
+    "top1_share": 1.0,
+    "top10_share": 1.0,
+    "template_share": 1.0,
+    "impression_share": 0.0
+   },
+   "uncertain": {
+    "sentence_occurrences": 198,
+    "distinct": 95,
+    "top1_share": 0.283,
+    "top10_share": 0.53,
+    "template_share": 0.394,
+    "impression_share": 0.111
+   },
+   "absent": {
+    "sentence_occurrences": 16836,
+    "distinct": 550,
+    "top1_share": 0.253,
+    "top10_share": 0.762,
+    "template_share": 0.942,
+    "impression_share": 0.0
+   },
+   "positive_sentence_words": {
+    "n": 3711,
+    "p10": 2,
+    "p25": 3,
+    "median": 7,
+    "p75": 10,
+    "p90": 16,
+    "max": 98
+   }
+  },
+  "pericardial_effusion": {
+   "status_counts": {
+    "present": 1485,
+    "probable": 2,
+    "uncertain": 25,
+    "absent": 15497,
+    "unmentioned": 3457
+   },
+   "texts_with_mapped_sentence": {
+    "present": 1485,
+    "probable": 2,
+    "uncertain": 25,
+    "absent": 15497
+   },
+   "explicit_negative_rate": 0.818,
+   "present": {
+    "sentence_occurrences": 1944,
+    "distinct": 1002,
+    "top1_share": 0.096,
+    "top10_share": 0.326,
+    "template_share": 0.323,
+    "impression_share": 0.223
+   },
+   "probable": {
+    "sentence_occurrences": 4,
+    "distinct": 4,
+    "top1_share": 0.25,
+    "top10_share": 1.0,
+    "template_share": 0.0,
+    "impression_share": 0.5
+   },
+   "uncertain": {
+    "sentence_occurrences": 26,
+    "distinct": 22,
+    "top1_share": 0.077,
+    "top10_share": 0.538,
+    "template_share": 0.0,
+    "impression_share": 0.038
+   },
+   "absent": {
+    "sentence_occurrences": 15536,
+    "distinct": 304,
+    "top1_share": 0.491,
+    "top10_share": 0.895,
+    "template_share": 0.964,
+    "impression_share": 0.0
+   },
+   "positive_sentence_words": {
+    "n": 1948,
+    "p10": 4,
+    "p25": 5,
+    "median": 8,
+    "p75": 12,
+    "p90": 16,
+    "max": 71
+   }
+  },
+  "coronary_artery_wall_calcification": {
+   "status_counts": {
+    "present": 4155,
+    "probable": 0,
+    "uncertain": 1049,
+    "absent": 235,
+    "unmentioned": 15027
+   },
+   "texts_with_mapped_sentence": {
+    "present": 4088,
+    "probable": 0,
+    "uncertain": 1041,
+    "absent": 235
+   },
+   "explicit_negative_rate": 0.015,
+   "present": {
+    "sentence_occurrences": 4493,
+    "distinct": 1873,
+    "top1_share": 0.061,
+    "top10_share": 0.201,
+    "template_share": 0.306,
+    "impression_share": 0.1
+   },
+   "uncertain": {
+    "sentence_occurrences": 1114,
+    "distinct": 228,
+    "top1_share": 0.264,
+    "top10_share": 0.676,
+    "template_share": 0.653,
+    "impression_share": 0.093
+   },
+   "absent": {
+    "sentence_occurrences": 237,
+    "distinct": 10,
+    "top1_share": 0.954,
+    "top10_share": 1.0,
+    "template_share": 0.966,
+    "impression_share": 0.0
+   },
+   "positive_sentence_words": {
+    "n": 4493,
+    "p10": 8,
+    "p25": 10,
+    "median": 12,
+    "p75": 15,
+    "p90": 17,
+    "max": 79
+   }
+  },
+  "hiatal_hernia": {
+   "status_counts": {
+    "present": 3009,
+    "probable": 2,
+    "uncertain": 0,
+    "absent": 9,
+    "unmentioned": 17446
+   },
+   "texts_with_mapped_sentence": {
+    "present": 3009,
+    "probable": 2,
+    "uncertain": 0,
+    "absent": 9
+   },
+   "explicit_negative_rate": 0.001,
+   "present": {
+    "sentence_occurrences": 3228,
+    "distinct": 474,
+    "top1_share": 0.195,
+    "top10_share": 0.573,
+    "template_share": 0.695,
+    "impression_share": 0.073
+   },
+   "probable": {
+    "sentence_occurrences": 2,
+    "distinct": 2,
+    "top1_share": 0.5,
+    "top10_share": 1.0,
+    "template_share": 0.0,
+    "impression_share": 0.0
+   },
+   "absent": {
+    "sentence_occurrences": 9,
+    "distinct": 7,
+    "top1_share": 0.222,
+    "top10_share": 1.0,
+    "template_share": 0.111,
+    "impression_share": 0.0
+   },
+   "positive_sentence_words": {
+    "n": 3230,
+    "p10": 5,
+    "p25": 6,
+    "median": 12,
+    "p75": 13,
+    "p90": 14,
+    "max": 51
+   }
+  },
+  "lymphadenopathy": {
+   "status_counts": {
+    "present": 1627,
+    "probable": 24,
+    "uncertain": 58,
+    "absent": 18081,
+    "unmentioned": 676
+   },
+   "texts_with_mapped_sentence": {
+    "present": 1617,
+    "probable": 24,
+    "uncertain": 58,
+    "absent": 18063
+   },
+   "explicit_negative_rate": 0.964,
+   "present": {
+    "sentence_occurrences": 2527,
+    "distinct": 2369,
+    "top1_share": 0.012,
+    "top10_share": 0.042,
+    "template_share": 0.043,
+    "impression_share": 0.165
+   },
+   "probable": {
+    "sentence_occurrences": 40,
+    "distinct": 40,
+    "top1_share": 0.025,
+    "top10_share": 0.25,
+    "template_share": 0.025,
+    "impression_share": 0.375
+   },
+   "uncertain": {
+    "sentence_occurrences": 101,
+    "distinct": 97,
+    "top1_share": 0.04,
+    "top10_share": 0.139,
+    "template_share": 0.158,
+    "impression_share": 0.149
+   },
+   "absent": {
+    "sentence_occurrences": 23694,
+    "distinct": 4206,
+    "top1_share": 0.243,
+    "top10_share": 0.55,
+    "template_share": 0.767,
+    "impression_share": 0.009
+   },
+   "positive_sentence_words": {
+    "n": 2567,
+    "p10": 9,
+    "p25": 14,
+    "median": 20,
+    "p75": 27,
+    "p90": 34,
+    "max": 127
+   }
+  },
+  "emphysema": {
+   "status_counts": {
+    "present": 4066,
+    "probable": 86,
+    "uncertain": 43,
+    "absent": 2607,
+    "unmentioned": 13664
+   },
+   "texts_with_mapped_sentence": {
+    "present": 4055,
+    "probable": 86,
+    "uncertain": 43,
+    "absent": 2606
+   },
+   "explicit_negative_rate": 0.16,
+   "present": {
+    "sentence_occurrences": 4721,
+    "distinct": 2245,
+    "top1_share": 0.092,
+    "top10_share": 0.299,
+    "template_share": 0.378,
+    "impression_share": 0.151
+   },
+   "probable": {
+    "sentence_occurrences": 95,
+    "distinct": 95,
+    "top1_share": 0.011,
+    "top10_share": 0.105,
+    "template_share": 0.0,
+    "impression_share": 0.126
+   },
+   "uncertain": {
+    "sentence_occurrences": 45,
+    "distinct": 45,
+    "top1_share": 0.022,
+    "top10_share": 0.222,
+    "template_share": 0.0,
+    "impression_share": 0.044
+   },
+   "absent": {
+    "sentence_occurrences": 2618,
+    "distinct": 331,
+    "top1_share": 0.29,
+    "top10_share": 0.713,
+    "template_share": 0.786,
+    "impression_share": 0.003
+   },
+   "positive_sentence_words": {
+    "n": 4816,
+    "p10": 7,
+    "p25": 8,
+    "median": 10,
+    "p75": 15,
+    "p90": 21,
+    "max": 71
+   }
+  },
+  "atelectasis": {
+   "status_counts": {
+    "present": 5939,
+    "probable": 73,
+    "uncertain": 215,
+    "absent": 2574,
+    "unmentioned": 11665
+   },
+   "texts_with_mapped_sentence": {
+    "present": 5921,
+    "probable": 72,
+    "uncertain": 213,
+    "absent": 2573
+   },
+   "explicit_negative_rate": 0.181,
+   "present": {
+    "sentence_occurrences": 7671,
+    "distinct": 6160,
+    "top1_share": 0.012,
+    "top10_share": 0.058,
+    "template_share": 0.065,
+    "impression_share": 0.146
+   },
+   "probable": {
+    "sentence_occurrences": 103,
+    "distinct": 102,
+    "top1_share": 0.019,
+    "top10_share": 0.107,
+    "template_share": 0.0,
+    "impression_share": 0.272
+   },
+   "uncertain": {
+    "sentence_occurrences": 239,
+    "distinct": 238,
+    "top1_share": 0.008,
+    "top10_share": 0.046,
+    "template_share": 0.0,
+    "impression_share": 0.146
+   },
+   "absent": {
+    "sentence_occurrences": 2594,
+    "distinct": 354,
+    "top1_share": 0.289,
+    "top10_share": 0.709,
+    "template_share": 0.782,
+    "impression_share": 0.004
+   },
+   "positive_sentence_words": {
+    "n": 7774,
+    "p10": 8,
+    "p25": 12,
+    "median": 18,
+    "p75": 25,
+    "p90": 32,
+    "max": 98
+   }
+  },
+  "lung_nodule": {
+   "status_counts": {
+    "present": 10556,
+    "probable": 2,
+    "uncertain": 454,
+    "absent": 5684,
+    "unmentioned": 3770
+   },
+   "texts_with_mapped_sentence": {
+    "present": 10529,
+    "probable": 2,
+    "uncertain": 451,
+    "absent": 5677
+   },
+   "explicit_negative_rate": 0.601,
+   "present": {
+    "sentence_occurrences": 15473,
+    "distinct": 11921,
+    "top1_share": 0.023,
+    "top10_share": 0.099,
+    "template_share": 0.142,
+    "impression_share": 0.161
+   },
+   "probable": {
+    "sentence_occurrences": 2,
+    "distinct": 2,
+    "top1_share": 0.5,
+    "top10_share": 1.0,
+    "template_share": 0.0,
+    "impression_share": 0.0
+   },
+   "uncertain": {
+    "sentence_occurrences": 521,
+    "distinct": 515,
+    "top1_share": 0.008,
+    "top10_share": 0.031,
+    "template_share": 0.029,
+    "impression_share": 0.073
+   },
+   "absent": {
+    "sentence_occurrences": 5745,
+    "distinct": 950,
+    "top1_share": 0.128,
+    "top10_share": 0.489,
+    "template_share": 0.738,
+    "impression_share": 0.009
+   },
+   "positive_sentence_words": {
+    "n": 15475,
+    "p10": 8,
+    "p25": 11,
+    "median": 18,
+    "p75": 26,
+    "p90": 34,
+    "max": 138
+   }
+  },
+  "lung_opacity": {
+   "status_counts": {
+    "present": 8825,
+    "probable": 41,
+    "uncertain": 352,
+    "absent": 8722,
+    "unmentioned": 2526
+   },
+   "texts_with_mapped_sentence": {
+    "present": 8788,
+    "probable": 41,
+    "uncertain": 350,
+    "absent": 8718
+   },
+   "explicit_negative_rate": 0.775,
+   "present": {
+    "sentence_occurrences": 12979,
+    "distinct": 12056,
+    "top1_share": 0.011,
+    "top10_share": 0.028,
+    "template_share": 0.035,
+    "impression_share": 0.15
+   },
+   "probable": {
+    "sentence_occurrences": 58,
+    "distinct": 56,
+    "top1_share": 0.034,
+    "top10_share": 0.207,
+    "template_share": 0.069,
+    "impression_share": 0.31
+   },
+   "uncertain": {
+    "sentence_occurrences": 397,
+    "distinct": 392,
+    "top1_share": 0.008,
+    "top10_share": 0.038,
+    "template_share": 0.015,
+    "impression_share": 0.096
+   },
+   "absent": {
+    "sentence_occurrences": 9809,
+    "distinct": 1863,
+    "top1_share": 0.134,
+    "top10_share": 0.403,
+    "template_share": 0.686,
+    "impression_share": 0.107
+   },
+   "positive_sentence_words": {
+    "n": 13037,
+    "p10": 10,
+    "p25": 16,
+    "median": 23,
+    "p75": 30,
+    "p90": 38,
+    "max": 109
+   }
+  },
+  "pulmonary_fibrotic_sequela": {
+   "status_counts": {
+    "present": 6054,
+    "probable": 14,
+    "uncertain": 317,
+    "absent": 2395,
+    "unmentioned": 11686
+   },
+   "texts_with_mapped_sentence": {
+    "present": 6009,
+    "probable": 14,
+    "uncertain": 314,
+    "absent": 2395
+   },
+   "explicit_negative_rate": 0.17,
+   "present": {
+    "sentence_occurrences": 8447,
+    "distinct": 6704,
+    "top1_share": 0.018,
+    "top10_share": 0.058,
+    "template_share": 0.07,
+    "impression_share": 0.184
+   },
+   "probable": {
+    "sentence_occurrences": 18,
+    "distinct": 18,
+    "top1_share": 0.056,
+    "top10_share": 0.556,
+    "template_share": 0.0,
+    "impression_share": 0.444
+   },
+   "uncertain": {
+    "sentence_occurrences": 346,
+    "distinct": 345,
+    "top1_share": 0.006,
+    "top10_share": 0.032,
+    "template_share": 0.0,
+    "impression_share": 0.087
+   },
+   "absent": {
+    "sentence_occurrences": 2414,
+    "distinct": 321,
+    "top1_share": 0.306,
+    "top10_share": 0.716,
+    "template_share": 0.794,
+    "impression_share": 0.005
+   },
+   "positive_sentence_words": {
+    "n": 8465,
+    "p10": 8,
+    "p25": 11,
+    "median": 17,
+    "p75": 24,
+    "p90": 31,
+    "max": 87
+   }
+  },
+  "pleural_effusion": {
+   "status_counts": {
+    "present": 2543,
+    "probable": 0,
+    "uncertain": 1,
+    "absent": 12350,
+    "unmentioned": 5572
+   },
+   "texts_with_mapped_sentence": {
+    "present": 2531,
+    "probable": 0,
+    "uncertain": 1,
+    "absent": 12346
+   },
+   "explicit_negative_rate": 0.689,
+   "present": {
+    "sentence_occurrences": 3543,
+    "distinct": 2876,
+    "top1_share": 0.017,
+    "top10_share": 0.1,
+    "template_share": 0.104,
+    "impression_share": 0.18
+   },
+   "uncertain": {
+    "sentence_occurrences": 1,
+    "distinct": 1,
+    "top1_share": 1.0,
+    "top10_share": 1.0,
+    "template_share": 0.0,
+    "impression_share": 0.0
+   },
+   "absent": {
+    "sentence_occurrences": 12483,
+    "distinct": 722,
+    "top1_share": 0.215,
+    "top10_share": 0.753,
+    "template_share": 0.894,
+    "impression_share": 0.003
+   },
+   "positive_sentence_words": {
+    "n": 3543,
+    "p10": 6,
+    "p25": 9,
+    "median": 15,
+    "p75": 24,
+    "p90": 32,
+    "max": 99
+   }
+  },
+  "mosaic_attenuation_pattern": {
+   "status_counts": {
+    "present": 1645,
+    "probable": 1,
+    "uncertain": 46,
+    "absent": 2368,
+    "unmentioned": 16406
+   },
+   "texts_with_mapped_sentence": {
+    "present": 1633,
+    "probable": 1,
+    "uncertain": 46,
+    "absent": 2368
+   },
+   "explicit_negative_rate": 0.126,
+   "present": {
+    "sentence_occurrences": 1862,
+    "distinct": 1110,
+    "top1_share": 0.033,
+    "top10_share": 0.218,
+    "template_share": 0.237,
+    "impression_share": 0.134
+   },
+   "probable": {
+    "sentence_occurrences": 1,
+    "distinct": 1,
+    "top1_share": 1.0,
+    "top10_share": 1.0,
+    "template_share": 0.0,
+    "impression_share": 0.0
+   },
+   "uncertain": {
+    "sentence_occurrences": 47,
+    "distinct": 46,
+    "top1_share": 0.043,
+    "top10_share": 0.234,
+    "template_share": 0.0,
+    "impression_share": 0.064
+   },
+   "absent": {
+    "sentence_occurrences": 2378,
+    "distinct": 291,
+    "top1_share": 0.313,
+    "top10_share": 0.725,
+    "template_share": 0.792,
+    "impression_share": 0.003
+   },
+   "positive_sentence_words": {
+    "n": 1863,
+    "p10": 8,
+    "p25": 12,
+    "median": 15,
+    "p75": 21,
+    "p90": 25,
+    "max": 57
+   }
+  },
+  "peribronchial_thickening": {
+   "status_counts": {
+    "present": 2603,
+    "probable": 0,
+    "uncertain": 3,
+    "absent": 2396,
+    "unmentioned": 15464
+   },
+   "texts_with_mapped_sentence": {
+    "present": 2567,
+    "probable": 0,
+    "uncertain": 3,
+    "absent": 2395
+   },
+   "explicit_negative_rate": 0.134,
+   "present": {
+    "sentence_occurrences": 2860,
+    "distinct": 2167,
+    "top1_share": 0.046,
+    "top10_share": 0.117,
+    "template_share": 0.091,
+    "impression_share": 0.108
+   },
+   "uncertain": {
+    "sentence_occurrences": 3,
+    "distinct": 3,
+    "top1_share": 0.333,
+    "top10_share": 1.0,
+    "template_share": 0.0,
+    "impression_share": 0.0
+   },
+   "absent": {
+    "sentence_occurrences": 2406,
+    "distinct": 310,
+    "top1_share": 0.308,
+    "top10_share": 0.716,
+    "template_share": 0.789,
+    "impression_share": 0.003
+   },
+   "positive_sentence_words": {
+    "n": 2860,
+    "p10": 6,
+    "p25": 9,
+    "median": 15,
+    "p75": 22,
+    "p90": 32,
+    "max": 87
+   }
+  },
+  "consolidation": {
+   "status_counts": {
+    "present": 3839,
+    "probable": 6,
+    "uncertain": 191,
+    "absent": 10006,
+    "unmentioned": 6424
+   },
+   "texts_with_mapped_sentence": {
+    "present": 3799,
+    "probable": 6,
+    "uncertain": 191,
+    "absent": 9996
+   },
+   "explicit_negative_rate": 0.609,
+   "present": {
+    "sentence_occurrences": 4621,
+    "distinct": 4536,
+    "top1_share": 0.007,
+    "top10_share": 0.015,
+    "template_share": 0.007,
+    "impression_share": 0.116
+   },
+   "probable": {
+    "sentence_occurrences": 7,
+    "distinct": 7,
+    "top1_share": 0.143,
+    "top10_share": 1.0,
+    "template_share": 0.0,
+    "impression_share": 0.143
+   },
+   "uncertain": {
+    "sentence_occurrences": 205,
+    "distinct": 202,
+    "top1_share": 0.01,
+    "top10_share": 0.063,
+    "template_share": 0.0,
+    "impression_share": 0.19
+   },
+   "absent": {
+    "sentence_occurrences": 10680,
+    "distinct": 1998,
+    "top1_share": 0.131,
+    "top10_share": 0.395,
+    "template_share": 0.688,
+    "impression_share": 0.082
+   },
+   "positive_sentence_words": {
+    "n": 4628,
+    "p10": 15,
+    "p25": 19,
+    "median": 26,
+    "p75": 34,
+    "p90": 42,
+    "max": 109
+   }
+  },
+  "bronchiectasis": {
+   "status_counts": {
+    "present": 2272,
+    "probable": 0,
+    "uncertain": 3,
+    "absent": 2547,
+    "unmentioned": 15644
+   },
+   "texts_with_mapped_sentence": {
+    "present": 2168,
+    "probable": 0,
+    "uncertain": 3,
+    "absent": 2547
+   },
+   "explicit_negative_rate": 0.14,
+   "present": {
+    "sentence_occurrences": 2614,
+    "distinct": 2059,
+    "top1_share": 0.043,
+    "top10_share": 0.11,
+    "template_share": 0.081,
+    "impression_share": 0.146
+   },
+   "uncertain": {
+    "sentence_occurrences": 3,
+    "distinct": 3,
+    "top1_share": 0.333,
+    "top10_share": 1.0,
+    "template_share": 0.0,
+    "impression_share": 0.333
+   },
+   "absent": {
+    "sentence_occurrences": 2558,
+    "distinct": 336,
+    "top1_share": 0.296,
+    "top10_share": 0.71,
+    "template_share": 0.783,
+    "impression_share": 0.003
+   },
+   "positive_sentence_words": {
+    "n": 2614,
+    "p10": 8,
+    "p25": 11,
+    "median": 16,
+    "p75": 23,
+    "p90": 33,
+    "max": 64
+   }
+  },
+  "interlobular_septal_thickening": {
+   "status_counts": {
+    "present": 2223,
+    "probable": 0,
+    "uncertain": 78,
+    "absent": 2578,
+    "unmentioned": 15587
+   },
+   "texts_with_mapped_sentence": {
+    "present": 2160,
+    "probable": 0,
+    "uncertain": 76,
+    "absent": 2577
+   },
+   "explicit_negative_rate": 0.142,
+   "present": {
+    "sentence_occurrences": 2381,
+    "distinct": 2247,
+    "top1_share": 0.013,
+    "top10_share": 0.037,
+    "template_share": 0.014,
+    "impression_share": 0.1
+   },
+   "uncertain": {
+    "sentence_occurrences": 78,
+    "distinct": 76,
+    "top1_share": 0.038,
+    "top10_share": 0.154,
+    "template_share": 0.0,
+    "impression_share": 0.064
+   },
+   "absent": {
+    "sentence_occurrences": 2590,
+    "distinct": 331,
+    "top1_share": 0.293,
+    "top10_share": 0.714,
+    "template_share": 0.785,
+    "impression_share": 0.003
+   },
+   "positive_sentence_words": {
+    "n": 2381,
+    "p10": 11,
+    "p25": 17,
+    "median": 24,
+    "p75": 33,
+    "p90": 40,
+    "max": 87
+   }
+  }
+ },
+ "absent_only_sentences_by_n_findings_denied": {
+  "2": 9995,
+  "3": 2511,
+  "4": 80,
+  "5": 83,
+  "6": 118,
+  "7": 311,
+  "8": 141,
+  "9": 659,
+  "10": 1267,
+  "11": 2,
+  "13": 1
+ }
+}
