@@ -1,0 +1,17 @@
+{
+ "members": {
+  "bone": [
+   "../outputs_fracture/bones/oof_bone_site_max__mean__all3.npz"
+  ]
+ },
+ "e3": true,
+ "feat": true,
+ "stacker_cv": {
+  "gb": 0.8273831187806298,
+  "lr": 0.8325746993622531
+ },
+ "stacker": "lr",
+ "n_train": 15057,
+ "n_val": 4946,
+ "val_auc": 0.817744323638338
+}

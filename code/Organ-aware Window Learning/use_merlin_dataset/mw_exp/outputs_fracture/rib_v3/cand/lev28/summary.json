@@ -1,0 +1,23 @@
+{
+ "runs": [
+  "runs/v3_side_lev",
+  "runs/v3_sl_s10",
+  "runs/v3_sl_s20",
+  "runs/v3_sl_s30",
+  "runs/v3_sl_s40",
+  "runs/v3_s1l_s50"
+ ],
+ "col": "ft_side",
+ "per_run_oof": {
+  "runs/v3_side_lev": 0.8544272479273641,
+  "runs/v3_sl_s10": 0.8550952576196473,
+  "runs/v3_sl_s20": 0.853458537661211,
+  "runs/v3_sl_s30": 0.855762897264461,
+  "runs/v3_sl_s40": 0.8579253066583381,
+  "runs/v3_s1l_s50": 0.8561367932278352
+ },
+ "oof_all": 0.8593430325242122,
+ "oof_overall_fx": 0.7436444329406935,
+ "n_train": 15053,
+ "n_val": 4956
+}

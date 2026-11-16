@@ -1,0 +1,163 @@
+{
+ "n_train": 15113,
+ "pos_train": 1343,
+ "n_val": 4989,
+ "pos_val": 465,
+ "variants": {
+  "V4": {
+   "sets": [
+    "hu",
+    "ag",
+    "ch",
+    "g1"
+   ],
+   "cand": "GBM_lr.02_l15_m60_800",
+   "cv": {
+    "LR_C0.1": 0.8563841344154661,
+    "LR_C0.3": 0.8557284848248887,
+    "LR_C1": 0.8553368254447198,
+    "GBM_lr.05_l15_m40_300": 0.8702540297440506,
+    "GBM_lr.03_l7_m40_500": 0.8687421423438242,
+    "GBM_lr.05_l31_m80_200": 0.8702631142084809,
+    "GBM_lr.02_l15_m60_800": 0.8703198921111701
+   },
+   "n_feat": 97,
+   "oof": 0.8703198921111701,
+   "val": 0.8630672256923647,
+   "val_ci": [
+    0.843749714782807,
+    0.8813087785098352
+   ],
+   "oof_age": 0.8618179905653507,
+   "val_age": 0.8508850894838955,
+   "oof_sens90": 0.6664184661206255,
+   "val_sens90_trthr": 0.6387096774193548,
+   "sub_oof": {
+    "nonvis": 0.7826760056739899,
+    "vis": 0.9337012943338944,
+    "missing": 0.6033400098390611
+   },
+   "sub_val": {
+    "nonvis": 0.7941395041035404,
+    "vis": 0.9325425428311486,
+    "missing": 0.5576838060259811
+   }
+  }
+ },
+ "subgroup_n": {
+  "train": {
+   "nonvis": 428,
+   "vis": 853,
+   "missing": 62
+  },
+  "val": {
+   "nonvis": 163,
+   "vis": 276,
+   "missing": 26
+  }
+ },
+ "V4_repro_corr": 0.942886390583681,
+ "age_diag": {
+  "o13_hepatic_steatosis": {
+   "spearman_age": -0.08817393420501181,
+   "auroc_gs_train": 0.47253614994990023
+  },
+  "o13_surgically_absent_gallbladder": {
+   "spearman_age": 0.1391941098869898,
+   "auroc_gs_train": 0.43816102321351036
+  },
+  "o13_splenomegaly": {
+   "spearman_age": -0.14207830491256201,
+   "auroc_gs_train": 0.5332146945538095
+  },
+  "o13_biliary_ductal_dilation": {
+   "spearman_age": 0.47144674572793915,
+   "auroc_gs_train": 0.5759596952594778
+  },
+  "o13_hydronephrosis": {
+   "spearman_age": 0.1409696543738934,
+   "auroc_gs_train": 0.5196917122106557
+  },
+  "o13_abdominal_aortic_aneurysm": {
+   "spearman_age": 0.6050737443844479,
+   "auroc_gs_train": 0.6128147185627512
+  },
+  "o13_atherosclerosis": {
+   "spearman_age": 0.8856110683825199,
+   "auroc_gs_train": 0.6491972415672648
+  },
+  "o13_osteopenia": {
+   "spearman_age": 0.7699065514690331,
+   "auroc_gs_train": 0.6186332639561436
+  },
+  "o13_fracture": {
+   "spearman_age": 0.5563188369249475,
+   "auroc_gs_train": 0.6087409581189968
+  },
+  "o13_bowel_obstruction": {
+   "spearman_age": 0.14450387772108833,
+   "auroc_gs_train": 0.5360335011255544
+  },
+  "o13_appendicitis": {
+   "spearman_age": -0.4940061263577816,
+   "auroc_gs_train": 0.39787931829746326
+  },
+  "o13_ascites": {
+   "spearman_age": 0.06878002575326826,
+   "auroc_gs_train": 0.5605638262033806
+  },
+  "o13_free_air": {
+   "spearman_age": 0.046136113052243466,
+   "auroc_gs_train": 0.5441444948956665
+  },
+  "E0": {
+   "spearman_age": 0.251275757965118,
+   "auroc_gs_train": 0.7722518278429102
+  },
+  "E1_soft_tissue": {
+   "spearman_age": 0.2957110798327409,
+   "auroc_gs_train": 0.7734949394666447
+  },
+  "E1_liver": {
+   "spearman_age": 0.2762601711403245,
+   "auroc_gs_train": 0.7608734279956156
+  },
+  "E1_narrow_abd": {
+   "spearman_age": 0.2765533158408243,
+   "auroc_gs_train": 0.7650543905270665
+  },
+  "E1_bone": {
+   "spearman_age": 0.2603226941527173,
+   "auroc_gs_train": 0.7791325526101343
+  },
+  "gbx_r0": {
+   "spearman_age": 0.37433658163422545,
+   "auroc_gs_train": 0.8101806023973253
+  },
+  "gbx_r1": {
+   "spearman_age": 0.3037581199928535,
+   "auroc_gs_train": 0.8166607996167221
+  },
+  "gbx_cat": {
+   "spearman_age": 0.30123134803444246,
+   "auroc_gs_train": 0.8384843328136803
+  },
+  "g3b_base": {
+   "spearman_age": 0.2969927645774627,
+   "auroc_gs_train": 0.7849850025225611
+  },
+  "g3b_livfb": {
+   "spearman_age": 0.27648114468987356,
+   "auroc_gs_train": 0.8034639387317764
+  },
+  "g3b_gbliv": {
+   "spearman_age": 0.3350189852942159,
+   "auroc_gs_train": 0.7992194660606031
+  },
+  "g3b_gbliv_max": {
+   "spearman_age": 0.3481932031294003,
+   "auroc_gs_train": 0.802115057986461
+  }
+ },
+ "age_alone_auroc_train": 0.6487297321175215
+}

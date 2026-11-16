@@ -1,0 +1,15 @@
+{
+ "runs": [
+  "B/prod/pf_ctx",
+  "B/prod/pf_ctx_s5"
+ ],
+ "col": "ft_side",
+ "per_run_oof": {
+  "B/prod/pf_ctx": 0.8018224449720097,
+  "B/prod/pf_ctx_s5": 0.769255546762801
+ },
+ "oof_all": 0.7965535332219583,
+ "oof_overall_fx": 0.6588106552439597,
+ "n_train": 15055,
+ "n_val": 4960
+}

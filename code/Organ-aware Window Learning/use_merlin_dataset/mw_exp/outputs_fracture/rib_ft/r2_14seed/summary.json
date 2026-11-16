@@ -1,0 +1,19 @@
+{
+ "runs": [
+  "runs/final_f3_a",
+  "runs/final_f3_b",
+  "runs/final_f3_c",
+  "runs/final_f3_d"
+ ],
+ "per_run_oof_t_rib": {
+  "runs/final_f3_a": 0.8073680891784798,
+  "runs/final_f3_b": 0.8279175652652723,
+  "runs/final_f3_c": 0.8329099496883459,
+  "runs/final_f3_d": 0.8337518816913833
+ },
+ "oof_t_rib_all": 0.8387025247598762,
+ "oof_t_rib_tier0": 0.7989797186532759,
+ "oof_overall_fx": 0.7376210441290335,
+ "n_train": 15053,
+ "n_val": 4956
+}

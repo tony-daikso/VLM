@@ -1,0 +1,71 @@
+{
+ "gen": "/home/advantech/Desktop/Tony/VLM/OWL/report_gen/m4/gen_cue/T_gt/val_full.jsonl",
+ "cues": "/home/advantech/Desktop/Tony/VLM/OWL/report_gen/m4/gen_cue/T_gt/val_full.cues.jsonl",
+ "omit_rule": "qwen",
+ "n_cases": 5055,
+ "n_cases_filled": 4999,
+ "n_filled_pos": 67,
+ "n_filled_neg": 12471,
+ "skipped": {
+  "silent_negative": 7829,
+  "no_cue": 152
+ },
+ "per_disease": {
+  "hepatic_steatosis": {
+   "pos": 0,
+   "neg": 788
+  },
+  "surgically_absent_gallbladder": {
+   "pos": 0,
+   "neg": 0
+  },
+  "splenomegaly": {
+   "pos": 0,
+   "neg": 0
+  },
+  "hydronephrosis": {
+   "pos": 0,
+   "neg": 0
+  },
+  "abdominal_aortic_aneurysm": {
+   "pos": 0,
+   "neg": 3150
+  },
+  "atherosclerosis": {
+   "pos": 33,
+   "neg": 0
+  },
+  "osteopenia": {
+   "pos": 10,
+   "neg": 0
+  },
+  "bowel_obstruction": {
+   "pos": 0,
+   "neg": 55
+  },
+  "appendicitis": {
+   "pos": 0,
+   "neg": 1095
+  },
+  "ascites": {
+   "pos": 15,
+   "neg": 50
+  },
+  "free_air": {
+   "pos": 3,
+   "neg": 4493
+  },
+  "gallstones": {
+   "pos": 0,
+   "neg": 22
+  },
+  "biliary_ductal_dilation": {
+   "pos": 0,
+   "neg": 1
+  },
+  "fracture": {
+   "pos": 6,
+   "neg": 2817
+  }
+ }
+}

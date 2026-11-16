@@ -1,0 +1,25 @@
+{
+ "name": "gen_report",
+ "gen_file": "gen_report.jsonl",
+ "split": "val",
+ "n_cases": 36,
+ "dropped": {},
+ "time": "2026-11-09 16:46",
+ "style": {
+  "n_pairs": 36,
+  "n_no_target": 0,
+  "BLEU-1": 0.1432265317594154,
+  "BLEU-2": 0.13760055158589107,
+  "BLEU-3": 0.1291105425621584,
+  "BLEU-4": 0.12007715778722708,
+  "ROUGE-L": 0.23947783317101845,
+  "mean_words_gen": 494.1666666666667,
+  "mean_words_ref": 71.58333333333333,
+  "BERTScore_P": 0.8057006200154623,
+  "BERTScore_R": 0.8990603751606412,
+  "BERTScore_F": 0.8497297826917173,
+  "BERTScore_model": "/home/advantech/Desktop/Tony/models/roberta-large layer 17, no idf, no rescale",
+  "BERTScore_sec": 106.2,
+  "per_disease": []
+ }
+}

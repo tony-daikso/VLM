@@ -1,0 +1,116 @@
+{
+ "n_train": 15202,
+ "pos_train": 971,
+ "n_val": 5018,
+ "pos_val": 362,
+ "geom_missing_train": 196,
+ "oof": {
+  "E0": 0.9645292138302676,
+  "E3_late": 0.9642458215376839
+ },
+ "val_desc": {
+  "E0": 0.976042319302842,
+  "E3_late": 0.9796051195154828
+ },
+ "len_corr_n": 778,
+ "len_corr_cc": 0.8336149242876554,
+ "len_corr_pc1": 0.8717457792599348,
+ "len_bias_cc_med": -0.3000000000000007,
+ "len_bias_pc1_med": 1.300432909968352,
+ "rule_sp_cc_cm_gt13": {
+  "sens": 0.6570545829042225,
+  "spec": 0.9605087485067809
+ },
+ "rule_sp_pc1_cm_gt13": {
+  "sens": 0.9660144181256437,
+  "spec": 0.7807603119949407
+ },
+ "rule_sp_ml_gt314": {
+  "sens": 0.9598352214212152,
+  "spec": 0.8296676270114538
+ },
+ "rule_sp_ml_gt400": {
+  "sens": 0.8650875386199794,
+  "spec": 0.9286768322675849
+ },
+ "sp_ml_q_pos": {
+  "0.05": 324.0,
+  "0.1": 366.0,
+  "0.25": 458.0,
+  "0.5": 592.0,
+  "0.75": 844.0
+ },
+ "sp_ml_q_neg": {
+  "0.5": 193.0,
+  "0.75": 274.0,
+  "0.9": 367.0,
+  "0.95": 434.0,
+  "0.99": 595.0
+ },
+ "shortcut_lr_coef_highscore": {
+  "log_ml": 7.357,
+  "sp_cc_cm": 0.775,
+  "cirr_or_pht": 0.335,
+  "Age": 0.082,
+  "male": -0.311
+ },
+ "label_lr_coef": {
+  "log_ml": 4.255,
+  "sp_cc_cm": 0.575,
+  "cirr_or_pht": 0.414,
+  "Age": -0.003,
+  "male": -0.3
+ },
+ "auroc_E3_minus_vol_cirr": {
+  "E3_in_cirr": 0.9492448869023431,
+  "vol_in_cirr": 0.9513053636733035,
+  "E3_in_nocirr": 0.9545423944713027,
+  "vol_in_nocirr": 0.957837686322815
+ },
+ "bodysize": {
+  "log_ml": 0.9643616461965909,
+  "ml_per_vert": 0.9438691115231284,
+  "ml_per_body": 0.950725463115816,
+  "corr_logml_vert_in_neg": 0.1280245176988099,
+  "corr_logml_body_in_neg": 0.2585476673581911,
+  "corr_logml_male_in_neg": 0.13232683649781693,
+  "log_ml_resid_bodysize": 0.9530748389400405
+ },
+ "neg_p95_ml": 433.6065,
+ "pos_p10_ml": 366.336,
+ "pos_median_ml": 591.759,
+ "sens_E3_late_spec0.9": 0.9196704428424305,
+ "sens_E3_late_spec0.95": 0.8032955715756952,
+ "sens_E3_late_spec0.98": 0.6374871266735325,
+ "sens_s_E3_late+geom_GBM_spec0.9": 0.92173017507724,
+ "sens_s_E3_late+geom_GBM_spec0.95": 0.84346035015448,
+ "sens_s_E3_late+geom_GBM_spec0.98": 0.6364572605561277,
+ "clean_subset": {
+  "n_pos": 950,
+  "n_neg": 13353,
+  "E3_late": 0.9683316581726165,
+  "stack": 0.9727418242303129,
+  "volume": 0.9673495804215096
+ },
+ "noise_a_pos_below_negmedian": 0.006179196704428424,
+ "noise_b_neg_above_posmedian": 0.010189023961773593,
+ "noise_ceiling_auroc": 0.991815889666899,
+ "val_desc_subgroups": {
+  "cranial_cut": 0.9916666666666666,
+  "n_val_cranial_cut": 26,
+  "volume_only": 0.9727399802547891,
+  "cc_len_only": 0.9472015660987936
+ },
+ "counts": {
+  "cranial_cut_train": 71,
+  "cranial_cut_pos": 3,
+  "absent_train": 326,
+  "splenectomy_kw": 267,
+  "accessory_kw": 824,
+  "cirr_or_pht": 1118,
+  "cirr_or_pht_pos": 428,
+  "pos_len_reported": 701,
+  "neg_notmentioned": 792,
+  "pos_borderline_or_mild": 306
+ }
+}

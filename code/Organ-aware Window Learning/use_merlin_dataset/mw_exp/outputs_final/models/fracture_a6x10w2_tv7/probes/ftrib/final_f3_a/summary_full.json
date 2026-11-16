@@ -1,0 +1,29 @@
+{
+ "train_resub": 0.9903667762500573,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "args": {
+  "labels": "data/rib_v3/labels.csv",
+  "feats": "data/rib_v3/feats3",
+  "out": "runs/ftrib/final_f3_a",
+  "hid": 512,
+  "wd": 0.01,
+  "drop": 0.3,
+  "epochs": 60,
+  "seeds": 3,
+  "lr": 0.0005,
+  "pool": "attmax",
+  "blocks": "all",
+  "ribemb": false,
+  "seed0": 0,
+  "half": false,
+  "extra": "",
+  "mode": "fit",
+  "hold_k": 5,
+  "score_ids": "",
+  "score_out": ""
+ }
+}

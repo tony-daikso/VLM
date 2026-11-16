@@ -1,0 +1,37 @@
+{
+ "members": {
+  "expI": [
+   "../outputs_fracture/bones/expI/groups/ens_greedy_all.npz"
+  ],
+  "J_add": [
+   "../outputs_vert15/final_eval/oof/full/oof_v15_add_s0.npz",
+   "../outputs_vert15/final_eval/oof/full/oof_v15_add_s1.npz",
+   "../outputs_vert15/final_eval/oof/full/oof_v15_add_s2.npz",
+   "../outputs_vert15/final_eval/oof/full/oof_v15_add_s3.npz",
+   "../outputs_vert15/final_eval/oof/full/oof_v15_add_s4.npz",
+   "../outputs_vert15/final_eval/oof/full/oof_v15_add_s5.npz",
+   "../outputs_vert15/final_eval/oof/full/oof_v15_add_s6.npz",
+   "../outputs_vert15/final_eval/oof/full/oof_v15_add_s7.npz",
+   "../outputs_vert15/final_eval/oof/full/oof_v15_add_s8.npz",
+   "../outputs_vert15/final_eval/oof/full/oof_v15_add_s9.npz"
+  ],
+  "L": [
+   "../outputs_fracture/expL/oof/full/oof_L_L_add-rl03_s0.npz",
+   "../outputs_fracture/expL/oof/full/oof_L_L_add-rl03_s1.npz",
+   "../outputs_fracture/expL/oof/full/oof_L_L_add-rl03_s2.npz",
+   "../outputs_fracture/expL/oof/full/oof_L_L_add-rl03_s3.npz",
+   "../outputs_fracture/expL/oof/full/oof_L_L_add-rl03_s4.npz"
+  ]
+ },
+ "feat_extra": [],
+ "e3": false,
+ "feat": false,
+ "stacker_cv": {
+  "gb": 0.848178484353007,
+  "lr": 0.8528146295870818
+ },
+ "stacker": "lr",
+ "n_train": 15057,
+ "n_val": 4946,
+ "val_auc": 0.848718720272141
+}

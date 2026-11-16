@@ -1,0 +1,13 @@
+{
+ "runs": [
+  "prod/f_w2"
+ ],
+ "col": "ft_side",
+ "per_run_oof": {
+  "prod/f_w2": 0.8886319937121534
+ },
+ "oof_all": 0.8886319937121534,
+ "oof_overall_fx": 0.737393716125606,
+ "n_train": 15053,
+ "n_val": 4956
+}

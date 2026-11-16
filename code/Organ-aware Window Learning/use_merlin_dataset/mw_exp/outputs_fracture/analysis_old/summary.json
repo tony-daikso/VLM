@@ -1,0 +1,179 @@
+{
+ "n_train_neg": 13344,
+ "n_train_pos": 1670,
+ "grp_counts_train": {
+  "neg": 13344,
+  "old": 962,
+  "not_stated": 364,
+  "acute": 344
+ },
+ "spearman_score_age_neg": {
+  "s_bone_ens": 0.5892268485284613,
+  "s_ens_all": 0.5933941029805879,
+  "s_e3late": 0.5635010853429977
+ },
+ "age_neg_mean": 52.79127870203837,
+ "boot_old_minus_acute_model": [
+  -0.005026098146617977,
+  0.018994436379895785,
+  0.0486491681573152
+ ],
+ "boot_old_minus_acute_gain_over_age": [
+  -0.11397783442189328,
+  -0.0810546978036677,
+  -0.04614515817474323
+ ],
+ "site_mix": {
+  "old": {
+   "site_vertebra": 0.5748440748440748,
+   "comp_yes": 0.5374220374220374,
+   "site_rib": 0.316008316008316,
+   "site_pelv": 0.13305613305613306,
+   "site_hip_femur": 0.034303534303534305,
+   "site_other": 0.04573804573804574,
+   "multi_site": 0.09771309771309772,
+   "n": 962
+  },
+  "acute": {
+   "site_vertebra": 0.47674418604651164,
+   "comp_yes": 0.4476744186046512,
+   "site_rib": 0.45348837209302323,
+   "site_pelv": 0.311046511627907,
+   "site_hip_femur": 0.06976744186046512,
+   "site_other": 0.1511627906976744,
+   "multi_site": 0.3866279069767442,
+   "n": 344
+  },
+  "not_stated": {
+   "site_vertebra": 0.7967032967032966,
+   "comp_yes": 0.6263736263736264,
+   "site_rib": 0.12087912087912088,
+   "site_pelv": 0.07142857142857142,
+   "site_hip_femur": 0.019230769230769232,
+   "site_other": 0.057692307692307696,
+   "multi_site": 0.06318681318681318,
+   "n": 364
+  }
+ },
+ "neg_flag_score_shift": {
+  "r_hardware": {
+   "n_neg": 973,
+   "frac_neg": 0.07291666666666667,
+   "auc_flag_neg_vs_other_neg": 0.7239641777345702,
+   "frac_pos_with_flag": 0.1718562874251497,
+   "frac_old_with_flag": 0.19334719334719336
+  },
+  "r_cement": {
+   "n_neg": 13,
+   "frac_neg": 0.0009742206235011991,
+   "auc_flag_neg_vs_other_neg": 0.8553920012925339,
+   "frac_pos_with_flag": 0.043712574850299404,
+   "frac_old_with_flag": 0.05093555093555094
+  },
+  "r_degen": {
+   "n_neg": 5888,
+   "frac_neg": 0.4412470023980815,
+   "auc_flag_neg_vs_other_neg": 0.698534550340257,
+   "frac_pos_with_flag": 0.5700598802395209,
+   "frac_old_with_flag": 0.6361746361746362
+  },
+  "r_schmorl": {
+   "n_neg": 98,
+   "frac_neg": 0.0073441247002398085,
+   "auc_flag_neg_vs_other_neg": 0.6365625972569309,
+   "frac_pos_with_flag": 0.018562874251497007,
+   "frac_old_with_flag": 0.014553014553014554
+  },
+  "r_scolio": {
+   "n_neg": 585,
+   "frac_neg": 0.043839928057553955,
+   "auc_flag_neg_vs_other_neg": 0.6891573770953033,
+   "frac_pos_with_flag": 0.06946107784431138,
+   "frac_old_with_flag": 0.08004158004158005
+  },
+  "r_osteopenia": {
+   "n_neg": 457,
+   "frac_neg": 0.03424760191846523,
+   "auc_flag_neg_vs_other_neg": 0.8310028306985531,
+   "frac_pos_with_flag": 0.14311377245508983,
+   "frac_old_with_flag": 0.14345114345114346
+  },
+  "r_lesion": {
+   "n_neg": 2403,
+   "frac_neg": 0.18008093525179855,
+   "auc_flag_neg_vs_other_neg": 0.5739716064178528,
+   "frac_pos_with_flag": 0.20838323353293414,
+   "frac_old_with_flag": 0.2203742203742204
+  },
+  "neg_frx_mention": {
+   "n_neg": 28,
+   "frac_neg": 0.0020983213429256594,
+   "auc_flag_neg_vs_other_neg": 0.8196959618933185,
+   "frac_pos_with_flag": 0.0,
+   "frac_old_with_flag": 0.0
+  }
+ },
+ "auc_geom_old_comp": 0.5571013450361567,
+ "auc_geom_acute_comp": 0.5510113013485315,
+ "label_noise": {
+  "n_neg": 13344,
+  "neg_frx_mention": 28,
+  "neg_frx_rib": 2,
+  "neg_frx_vert": 14,
+  "neg_frx_cement": 13,
+  "neg_noacute_phrase": 521,
+  "neg_by_cat": {
+   "no": 24,
+   "probably_no": 2,
+   "not_mentioned": 2
+  },
+  "auc_noisyneg_vs_cleanneg": 0.8196959618933185,
+  "auc_all_excl_noisyneg": 0.8360018473116848,
+  "auc_all": 0.8354223657002542,
+  "auc_old": 0.8474429396191986,
+  "auc_old_excl_noisyneg": 0.8480303500579861,
+  "auc_acute": 0.8281171574368411,
+  "auc_acute_excl_noisyneg": 0.8286617078946817,
+  "old_probably_yes": 0.015592515592515593,
+  "old_hedged": 0.05405405405405406,
+  "old_p_lt_0.8": 0.0
+ },
+ "thr_spec90": 0.8052453398704529,
+ "sens_spec90_old": 0.5893970893970893,
+ "sens_spec90_acute": 0.563953488372093,
+ "sens_spec90_not_stated": 0.5384615384615384,
+ "n_old": 962,
+ "n_old_fn": 395,
+ "n_fp": 1335,
+ "fp_age_mean": 70.22199400749064,
+ "fp_nothing_flagged": 0.056179775280898875,
+ "old_unseeable_frac": 0.079002079002079,
+ "old_unseeable_n": 76,
+ "old_unseeable_auc": 0.7315203758046194,
+ "old_vert_out_fov_n": 4,
+ "old_rib_fov0_n": 81,
+ "old_rib_fov_frac_mean": 0.48121212121212126,
+ "cf_ribonly_old_to_acute_rib": {
+  "n": 241,
+  "auc_now": 0.7677754062310319,
+  "target": 0.8313531866814241,
+  "d_old": 0.015927489697031724,
+  "d_all": 0.009174997059008694
+ },
+ "cf_pelvonly_old_to_0.837": {
+  "n": 87,
+  "auc_now": 0.7815084139584884,
+  "target": 0.837,
+  "d_old": 0.0050184698395130045,
+  "d_all": 0.0028908790333003055
+ },
+ "cf_unseeable_old_to_0.5_already": {
+  "n": 76,
+  "auc_now": 0.7315203758046194,
+  "target": 0.5,
+  "d_old": -0.01829059101990756,
+  "d_all": -0.010536256623443756
+ },
+ "ceiling_label_noise": 0.972,
+ "val_noisy_neg_frac": 0.0029592533576143867
+}

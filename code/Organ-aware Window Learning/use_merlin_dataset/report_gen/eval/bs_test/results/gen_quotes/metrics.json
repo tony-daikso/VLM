@@ -1,0 +1,124 @@
+{
+ "name": "gen_quotes",
+ "gen_file": "gen_quotes.jsonl",
+ "split": "val",
+ "n_cases": 36,
+ "dropped": {},
+ "time": "2026-11-09 16:45",
+ "style": {
+  "n_pairs": 36,
+  "n_no_target": 0,
+  "BLEU-1": 1.0,
+  "BLEU-2": 1.0,
+  "BLEU-3": 1.0,
+  "BLEU-4": 1.0,
+  "ROUGE-L": 1.0,
+  "mean_words_gen": 71.58333333333333,
+  "mean_words_ref": 71.58333333333333,
+  "BERTScore_P": 0.9999999900658926,
+  "BERTScore_R": 0.9999999900658926,
+  "BERTScore_F": 0.9999999900658926,
+  "BERTScore_model": "/home/advantech/Desktop/Tony/models/roberta-large layer 17, no idf, no rescale",
+  "BERTScore_sec": 57.9,
+  "per_disease": [
+   {
+    "disease": "hepatic_steatosis",
+    "疾病": "脂肪肝",
+    "n": 24,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "surgically_absent_gallbladder",
+    "疾病": "膽囊切除術後",
+    "n": 36,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "splenomegaly",
+    "疾病": "脾腫大",
+    "n": 34,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "hydronephrosis",
+    "疾病": "腎水腫",
+    "n": 36,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "abdominal_aortic_aneurysm",
+    "疾病": "腹主動脈瘤",
+    "n": 23,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "atherosclerosis",
+    "疾病": "動脈粥狀硬化",
+    "n": 21,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "osteopenia",
+    "疾病": "骨質減少",
+    "n": 6,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "bowel_obstruction",
+    "疾病": "腸阻塞",
+    "n": 33,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "appendicitis",
+    "疾病": "闌尾炎",
+    "n": 17,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "ascites",
+    "疾病": "腹水",
+    "n": 36,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "free_air",
+    "疾病": "腹腔游離氣體",
+    "n": 22,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "gallstones",
+    "疾病": "膽結石",
+    "n": 35,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "biliary_ductal_dilation",
+    "疾病": "膽管擴張",
+    "n": 32,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   },
+   {
+    "disease": "fracture",
+    "疾病": "骨折",
+    "n": 32,
+    "BLEU-4": 1.0,
+    "ROUGE-L": 1.0
+   }
+  ]
+ }
+}

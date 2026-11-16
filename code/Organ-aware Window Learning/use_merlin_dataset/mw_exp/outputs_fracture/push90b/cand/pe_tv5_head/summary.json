@@ -1,0 +1,13 @@
+{
+ "runs": [
+  "B/prod/pe_tv_s0"
+ ],
+ "col": "ft_head",
+ "per_run_oof": {
+  "B/prod/pe_tv_s0": 0.9172245804373123
+ },
+ "oof_all": 0.9172245804373123,
+ "oof_overall_fx": 0.8291235749503603,
+ "n_train": 15055,
+ "n_val": 4960
+}

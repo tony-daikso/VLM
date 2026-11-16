@@ -1,0 +1,31 @@
+{
+ "oof_t_rib_head": 0.8650904618044402,
+ "oof_t_rib_side": 0.8764803749024924,
+ "oof_t_rib_mix": 0.8722908454696569,
+ "oof_t_rib": 0.8650904618044402,
+ "oof_t_rib_tier0": 0.8240334254585052,
+ "n_train_scored": 13883,
+ "args": {
+  "labels": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/rib_straight/../rib_v3/labels.csv",
+  "feats": "feats_c6",
+  "out": "prod/t6_sl_s0",
+  "side_csv": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/rib_straight/../rib_v3/rib_side.csv",
+  "ctx": false,
+  "ctxin": false,
+  "side": 0.5,
+  "lev": 0.3,
+  "hid": 512,
+  "wd": 0.01,
+  "drop": 0.3,
+  "epochs": 60,
+  "seeds": 5,
+  "lr": 0.0005,
+  "seed0": 0,
+  "bs": 256,
+  "ema": 0.0,
+  "out_mode": "head",
+  "sel": "head",
+  "rows": "all",
+  "nsec": 40
+ }
+}

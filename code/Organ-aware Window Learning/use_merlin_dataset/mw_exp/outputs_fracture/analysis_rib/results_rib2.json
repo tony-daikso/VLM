@@ -1,0 +1,80 @@
+{
+ "rib_only_vs_neg": {
+  "s_bone_ens": 0.7575,
+  "s_stack": 0.7643,
+  "s_Gsite_rib": 0.7497,
+  "s_Gsite_vert": 0.7017,
+  "s_Gsite_pelv": 0.7083,
+  "s_ref__site_max__mean__all3": 0.7543,
+  "s_ref__site_max__max__all3": 0.7472,
+  "s_e3late": 0.7509,
+  "Age": 0.6511
+ },
+ "rib_with_other_vs_neg": {
+  "s_bone_ens": 0.8941,
+  "s_stack": 0.8962,
+  "s_Gsite_rib": 0.8338,
+  "s_Gsite_vert": 0.8413,
+  "s_Gsite_pelv": 0.8194,
+  "s_ref__site_max__mean__all3": 0.893,
+  "s_ref__site_max__max__all3": 0.8806,
+  "s_e3late": 0.8925,
+  "Age": 0.6942
+ },
+ "n_rib_only": 333,
+ "n_rib_with_other": 172,
+ "other_sites_in_rib_pos": {
+  "rib": 333,
+  "vertebra|rib": 44,
+  "rib|vertebra": 40,
+  "rib|other": 29,
+  "rib|pelvis": 18,
+  "pelvis|rib": 6,
+  "rib|hip_femur": 3,
+  "vertebra|pelvis|rib": 3
+ },
+ "age_matched_rib": {
+  "s_bone_ens": 0.7282,
+  "s_Gsite_rib": 0.7131,
+  "s_ref__site_max__mean__all3": 0.7255,
+  "s_ref__site_max__max__all3": 0.7128
+ },
+ "age_matched_rib_only": {
+  "s_bone_ens": 0.6766,
+  "s_Gsite_rib": 0.6864
+ },
+ "max_minus_mean_rib": [
+  -0.0087,
+  -0.0189,
+  0.0029
+ ],
+ "max_minus_mean_rib_only": [
+  -0.0072,
+  -0.0235,
+  0.0074
+ ],
+ "G_ribsite_minus_boneens_rib_only": [
+  -0.0072,
+  -0.0266,
+  0.0122
+ ],
+ "n_pelv": 309,
+ "pelv_overall": {
+  "s_bone_ens": 0.838,
+  "s_Gsite_pelv": 0.8546,
+  "s_e3late": 0.8418,
+  "Age": 0.6563
+ },
+ "pelv_age_matched": {
+  "s_bone_ens": null
+ },
+ "pelv_sens90": 0.5889967637540453,
+ "pelv_hw_rate_pos": 0.2750809061488673,
+ "neg_hw_rate": 0.0755492452548199,
+ "pelv_hw_neg_fp_rate": 0.2997032640949555,
+ "femur_cov_pos": {
+  "股骨覆蓋足": 158,
+  "NaN": 148,
+  "股骨覆蓋少（<500 vox）": 3
+ }
+}

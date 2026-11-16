@@ -1,0 +1,13 @@
+{
+ "runs": [
+  "prod/t6_sl_s0"
+ ],
+ "col": "ft_side",
+ "per_run_oof": {
+  "prod/t6_sl_s0": 0.8764803749024924
+ },
+ "oof_all": 0.8764803749024924,
+ "oof_overall_fx": 0.7584399649234764,
+ "n_train": 15053,
+ "n_val": 4956
+}

@@ -1,0 +1,31 @@
+{
+ "oof_t_rib_head": 0.8483529187124125,
+ "oof_t_rib_side": 0.8544272479273641,
+ "oof_t_rib_mix": 0.8529902055835722,
+ "oof_t_rib": 0.8483529187124125,
+ "oof_t_rib_tier0": 0.8102809324566647,
+ "n_train_scored": 13883,
+ "args": {
+  "labels": "labels.csv",
+  "feats": "feats3",
+  "out": "runs/v3_side_lev",
+  "side_csv": "rib_side.csv",
+  "ctx": false,
+  "ctxin": false,
+  "side": 0.5,
+  "lev": 0.3,
+  "hid": 512,
+  "wd": 0.01,
+  "drop": 0.3,
+  "epochs": 60,
+  "seeds": 3,
+  "lr": 0.0005,
+  "seed0": 0,
+  "bs": 256,
+  "ema": 0.0,
+  "out_mode": "head",
+  "sel": "head",
+  "rows": "all",
+  "nsec": 24
+ }
+}

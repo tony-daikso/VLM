@@ -1,0 +1,1325 @@
+{
+ "split": "val",
+ "n_eval": 5055,
+ "bootstrap_unit": "study (no patient id available)",
+ "n_boot": 1000,
+ "included": [
+  "hepatic_steatosis",
+  "surgically_absent_gallbladder",
+  "splenomegaly",
+  "gallstones",
+  "biliary_ductal_dilation",
+  "hydronephrosis",
+  "abdominal_aortic_aneurysm",
+  "atherosclerosis",
+  "osteopenia",
+  "fracture",
+  "bowel_obstruction",
+  "appendicitis",
+  "ascites",
+  "free_air"
+ ],
+ "excluded_lt_min_pos": {},
+ "subsets": {
+  "control": [
+   "hepatic_steatosis",
+   "surgically_absent_gallbladder"
+  ],
+  "low_contrast": [
+   "gallstones",
+   "biliary_ductal_dilation",
+   "osteopenia",
+   "fracture",
+   "appendicitis",
+   "free_air"
+  ],
+  "other": [
+   "splenomegaly",
+   "hydronephrosis",
+   "abdominal_aortic_aneurysm",
+   "atherosclerosis",
+   "bowel_obstruction",
+   "ascites"
+  ],
+  "main_all": [
+   "gallstones",
+   "biliary_ductal_dilation",
+   "osteopenia",
+   "fracture",
+   "appendicitis",
+   "free_air",
+   "splenomegaly",
+   "hydronephrosis",
+   "abdominal_aortic_aneurysm",
+   "atherosclerosis",
+   "bowel_obstruction",
+   "ascites"
+  ]
+ },
+ "test_pos": {
+  "hepatic_steatosis": 715,
+  "surgically_absent_gallbladder": 1058,
+  "splenomegaly": 362,
+  "gallstones": 465,
+  "biliary_ductal_dilation": 575,
+  "hydronephrosis": 344,
+  "abdominal_aortic_aneurysm": 32,
+  "atherosclerosis": 1571,
+  "osteopenia": 235,
+  "fracture": 556,
+  "bowel_obstruction": 386,
+  "appendicitis": 118,
+  "ascites": 949,
+  "free_air": 245
+ },
+ "per_finding_auroc": {
+  "E0": {
+   "hepatic_steatosis": 0.7949918508529663,
+   "surgically_absent_gallbladder": 0.9546118974685669,
+   "splenomegaly": 0.976875901222229,
+   "gallstones": 0.7687777280807495,
+   "biliary_ductal_dilation": 0.8089830279350281,
+   "hydronephrosis": 0.8397460579872131,
+   "abdominal_aortic_aneurysm": 0.9761454463005066,
+   "atherosclerosis": 0.8861795663833618,
+   "osteopenia": 0.8798419833183289,
+   "fracture": 0.7771419286727905,
+   "bowel_obstruction": 0.941554069519043,
+   "appendicitis": 0.8396711349487305,
+   "ascites": 0.8665452599525452,
+   "free_air": 0.8517006635665894
+  },
+  "E0_rf": {
+   "hepatic_steatosis": 0.7998498678207397,
+   "surgically_absent_gallbladder": 0.9567613005638123,
+   "splenomegaly": 0.9769500494003296,
+   "gallstones": 0.7714497447013855,
+   "biliary_ductal_dilation": 0.8183252811431885,
+   "hydronephrosis": 0.8516485095024109,
+   "abdominal_aortic_aneurysm": 0.97730952501297,
+   "atherosclerosis": 0.8867843151092529,
+   "osteopenia": 0.8816322684288025,
+   "fracture": 0.7763547301292419,
+   "bowel_obstruction": 0.9484946727752686,
+   "appendicitis": 0.8481024503707886,
+   "ascites": 0.8697357773780823,
+   "free_air": 0.8575414419174194
+  },
+  "E0_trap": {
+   "hepatic_steatosis": 0.792851984500885,
+   "surgically_absent_gallbladder": 0.955004870891571,
+   "splenomegaly": 0.9767400622367859,
+   "gallstones": 0.7696519494056702,
+   "biliary_ductal_dilation": 0.7977187037467957,
+   "hydronephrosis": 0.840517520904541,
+   "abdominal_aortic_aneurysm": 0.9766185283660889,
+   "atherosclerosis": 0.8787425756454468,
+   "osteopenia": 0.8784090876579285,
+   "fracture": 0.7723433971405029,
+   "bowel_obstruction": 0.9388521313667297,
+   "appendicitis": 0.8274070024490356,
+   "ascites": 0.8622248768806458,
+   "free_air": 0.8555673956871033
+  },
+  "E0_trap2": {
+   "hepatic_steatosis": 0.7883239388465881,
+   "surgically_absent_gallbladder": 0.9547854661941528,
+   "splenomegaly": 0.9771945476531982,
+   "gallstones": 0.7644174695014954,
+   "biliary_ductal_dilation": 0.8009973764419556,
+   "hydronephrosis": 0.8384720683097839,
+   "abdominal_aortic_aneurysm": 0.9743339419364929,
+   "atherosclerosis": 0.8675739169120789,
+   "osteopenia": 0.8762322068214417,
+   "fracture": 0.7741478681564331,
+   "bowel_obstruction": 0.9396249651908875,
+   "appendicitis": 0.8335667252540588,
+   "ascites": 0.8658601641654968,
+   "free_air": 0.8531502485275269
+  },
+  "E1_bone": {
+   "hepatic_steatosis": 0.798435628414154,
+   "surgically_absent_gallbladder": 0.9548832774162292,
+   "splenomegaly": 0.9755563735961914,
+   "gallstones": 0.7706956267356873,
+   "biliary_ductal_dilation": 0.8133928775787354,
+   "hydronephrosis": 0.8382764458656311,
+   "abdominal_aortic_aneurysm": 0.9759026169776917,
+   "atherosclerosis": 0.8846642374992371,
+   "osteopenia": 0.8796336054801941,
+   "fracture": 0.7742989659309387,
+   "bowel_obstruction": 0.9411864876747131,
+   "appendicitis": 0.8398854732513428,
+   "ascites": 0.8668023347854614,
+   "free_air": 0.8529550433158875
+  },
+  "E1_liver": {
+   "hepatic_steatosis": 0.8031303882598877,
+   "surgically_absent_gallbladder": 0.9509553909301758,
+   "splenomegaly": 0.9779130220413208,
+   "gallstones": 0.7594302296638489,
+   "biliary_ductal_dilation": 0.803709089756012,
+   "hydronephrosis": 0.8356309533119202,
+   "abdominal_aortic_aneurysm": 0.9637574553489685,
+   "atherosclerosis": 0.8457514643669128,
+   "osteopenia": 0.870810866355896,
+   "fracture": 0.7409759759902954,
+   "bowel_obstruction": 0.9289847612380981,
+   "appendicitis": 0.8166244626045227,
+   "ascites": 0.8545013666152954,
+   "free_air": 0.8270490765571594
+  },
+  "E1_narrow_abd": {
+   "hepatic_steatosis": 0.8032433986663818,
+   "surgically_absent_gallbladder": 0.9528260231018066,
+   "splenomegaly": 0.9781657457351685,
+   "gallstones": 0.7643369436264038,
+   "biliary_ductal_dilation": 0.8114849328994751,
+   "hydronephrosis": 0.8623117804527283,
+   "abdominal_aortic_aneurysm": 0.9629420042037964,
+   "atherosclerosis": 0.8508145809173584,
+   "osteopenia": 0.8733814358711243,
+   "fracture": 0.7533397078514099,
+   "bowel_obstruction": 0.9365805983543396,
+   "appendicitis": 0.8313331007957458,
+   "ascites": 0.8684121370315552,
+   "free_air": 0.8373100757598877
+  },
+  "E1_soft_tissue": {
+   "hepatic_steatosis": 0.8036497235298157,
+   "surgically_absent_gallbladder": 0.953568696975708,
+   "splenomegaly": 0.9776318073272705,
+   "gallstones": 0.7763949632644653,
+   "biliary_ductal_dilation": 0.8159077167510986,
+   "hydronephrosis": 0.862904965877533,
+   "abdominal_aortic_aneurysm": 0.9626432061195374,
+   "atherosclerosis": 0.8657428026199341,
+   "osteopenia": 0.878548264503479,
+   "fracture": 0.7611945867538452,
+   "bowel_obstruction": 0.9430283904075623,
+   "appendicitis": 0.8338105082511902,
+   "ascites": 0.8686726093292236,
+   "free_air": 0.8458903431892395
+  },
+  "E2": {
+   "hepatic_steatosis": 0.8188918828964233,
+   "surgically_absent_gallbladder": 0.9556316137313843,
+   "splenomegaly": 0.9792307615280151,
+   "gallstones": 0.774569571018219,
+   "biliary_ductal_dilation": 0.8355634212493896,
+   "hydronephrosis": 0.894792914390564,
+   "abdominal_aortic_aneurysm": 0.9724290370941162,
+   "atherosclerosis": 0.8862598538398743,
+   "osteopenia": 0.8811871409416199,
+   "fracture": 0.7760807871818542,
+   "bowel_obstruction": 0.9503705501556396,
+   "appendicitis": 0.8533130884170532,
+   "ascites": 0.8835853338241577,
+   "free_air": 0.8597097992897034
+  },
+  "E3": {
+   "hepatic_steatosis": 0.8088178038597107,
+   "surgically_absent_gallbladder": 0.955552339553833,
+   "splenomegaly": 0.9775724411010742,
+   "gallstones": 0.783248245716095,
+   "biliary_ductal_dilation": 0.8212209343910217,
+   "hydronephrosis": 0.8604241013526917,
+   "abdominal_aortic_aneurysm": 0.9704992771148682,
+   "atherosclerosis": 0.8846387267112732,
+   "osteopenia": 0.8813866376876831,
+   "fracture": 0.7648749947547913,
+   "bowel_obstruction": 0.9476014375686646,
+   "appendicitis": 0.8392977118492126,
+   "ascites": 0.864331841468811,
+   "free_air": 0.847623348236084
+  },
+  "E3_late": {
+   "hepatic_steatosis": 0.8196403384208679,
+   "surgically_absent_gallbladder": 0.9561231136322021,
+   "splenomegaly": 0.9797759652137756,
+   "gallstones": 0.7806684374809265,
+   "biliary_ductal_dilation": 0.834487795829773,
+   "hydronephrosis": 0.8971281051635742,
+   "abdominal_aortic_aneurysm": 0.9741907119750977,
+   "atherosclerosis": 0.888005256652832,
+   "osteopenia": 0.8805123567581177,
+   "fracture": 0.7735583186149597,
+   "bowel_obstruction": 0.9506605267524719,
+   "appendicitis": 0.853052020072937,
+   "ascites": 0.8835165500640869,
+   "free_air": 0.861162006855011
+  },
+  "E3_late_trap": {
+   "hepatic_steatosis": 0.8157559037208557,
+   "surgically_absent_gallbladder": 0.9560340642929077,
+   "splenomegaly": 0.9800364375114441,
+   "gallstones": 0.7743922472000122,
+   "biliary_ductal_dilation": 0.8297716975212097,
+   "hydronephrosis": 0.8983638882637024,
+   "abdominal_aortic_aneurysm": 0.9699203372001648,
+   "atherosclerosis": 0.8745468854904175,
+   "osteopenia": 0.8707558512687683,
+   "fracture": 0.7696492075920105,
+   "bowel_obstruction": 0.9492450952529907,
+   "appendicitis": 0.850273847579956,
+   "ascites": 0.8807520866394043,
+   "free_air": 0.8625944256782532
+  },
+  "E3_late_trap2": {
+   "hepatic_steatosis": 0.8151582479476929,
+   "surgically_absent_gallbladder": 0.9561786651611328,
+   "splenomegaly": 0.979689359664917,
+   "gallstones": 0.773696780204773,
+   "biliary_ductal_dilation": 0.8322088718414307,
+   "hydronephrosis": 0.8943083882331848,
+   "abdominal_aortic_aneurysm": 0.9743401408195496,
+   "atherosclerosis": 0.8721933960914612,
+   "osteopenia": 0.8773822784423828,
+   "fracture": 0.7723280787467957,
+   "bowel_obstruction": 0.9480443596839905,
+   "appendicitis": 0.8544299006462097,
+   "ascites": 0.8806304335594177,
+   "free_air": 0.8618272542953491
+  },
+  "E4": {
+   "hepatic_steatosis": 0.8034774661064148,
+   "surgically_absent_gallbladder": 0.9536605477333069,
+   "splenomegaly": 0.9774300456047058,
+   "gallstones": 0.7763607501983643,
+   "biliary_ductal_dilation": 0.8114873170852661,
+   "hydronephrosis": 0.8623279333114624,
+   "abdominal_aortic_aneurysm": 0.9602153897285461,
+   "atherosclerosis": 0.8659697771072388,
+   "osteopenia": 0.87953782081604,
+   "fracture": 0.7745192050933838,
+   "bowel_obstruction": 0.9441028237342834,
+   "appendicitis": 0.8315302133560181,
+   "ascites": 0.8607746362686157,
+   "free_air": 0.8463706970214844
+  }
+ },
+ "per_finding_auroc_seedmean": {
+  "E0": {
+   "hepatic_steatosis": 0.7947170933087667,
+   "surgically_absent_gallbladder": 0.9547379414240519,
+   "splenomegaly": 0.976649264494578,
+   "gallstones": 0.7696116964022318,
+   "biliary_ductal_dilation": 0.8086797793706259,
+   "hydronephrosis": 0.8393862247467041,
+   "abdominal_aortic_aneurysm": 0.9760250647862753,
+   "atherosclerosis": 0.8859795928001404,
+   "osteopenia": 0.8796668648719788,
+   "fracture": 0.7769617438316345,
+   "bowel_obstruction": 0.941456119219462,
+   "appendicitis": 0.8388182322184244,
+   "ascites": 0.8663754264513651,
+   "free_air": 0.8510502378145853
+  },
+  "E0_rf": {
+   "hepatic_steatosis": 0.7982668876647949,
+   "surgically_absent_gallbladder": 0.9559179743131002,
+   "splenomegaly": 0.9765466451644897,
+   "gallstones": 0.7662919163703918,
+   "biliary_ductal_dilation": 0.8160196344057719,
+   "hydronephrosis": 0.8481229146321615,
+   "abdominal_aortic_aneurysm": 0.9759047031402588,
+   "atherosclerosis": 0.885753870010376,
+   "osteopenia": 0.8806515336036682,
+   "fracture": 0.7745199799537659,
+   "bowel_obstruction": 0.9473226070404053,
+   "appendicitis": 0.8428451816240946,
+   "ascites": 0.8682365417480469,
+   "free_air": 0.8554332454999288
+  },
+  "E0_trap": {
+   "hepatic_steatosis": 0.7910303672154745,
+   "surgically_absent_gallbladder": 0.9547815720240275,
+   "splenomegaly": 0.975908617178599,
+   "gallstones": 0.7672865390777588,
+   "biliary_ductal_dilation": 0.7943573395411173,
+   "hydronephrosis": 0.8378153443336487,
+   "abdominal_aortic_aneurysm": 0.9759960174560547,
+   "atherosclerosis": 0.8727648059527079,
+   "osteopenia": 0.8771998882293701,
+   "fracture": 0.7708309292793274,
+   "bowel_obstruction": 0.9376155932744344,
+   "appendicitis": 0.8209505081176758,
+   "ascites": 0.8601378997166952,
+   "free_air": 0.8514366745948792
+  },
+  "E0_trap2": {
+   "hepatic_steatosis": 0.7881906032562256,
+   "surgically_absent_gallbladder": 0.9547544519106547,
+   "splenomegaly": 0.9771237174669901,
+   "gallstones": 0.7646779219309489,
+   "biliary_ductal_dilation": 0.800873339176178,
+   "hydronephrosis": 0.8383283019065857,
+   "abdominal_aortic_aneurysm": 0.9743629495302836,
+   "atherosclerosis": 0.8672469854354858,
+   "osteopenia": 0.8761884570121765,
+   "fracture": 0.7740781108538309,
+   "bowel_obstruction": 0.9395390748977661,
+   "appendicitis": 0.8333085576693217,
+   "ascites": 0.8658043146133423,
+   "free_air": 0.8529148101806641
+  },
+  "E1_bone": {
+   "hepatic_steatosis": 0.7983311613400778,
+   "surgically_absent_gallbladder": 0.9546298583348592,
+   "splenomegaly": 0.9756254355112711,
+   "gallstones": 0.7688584725062052,
+   "biliary_ductal_dilation": 0.8131973544756571,
+   "hydronephrosis": 0.8379684289296468,
+   "abdominal_aortic_aneurysm": 0.9757324854532877,
+   "atherosclerosis": 0.8845690687497457,
+   "osteopenia": 0.8795242508252462,
+   "fracture": 0.7740967075030009,
+   "bowel_obstruction": 0.9410515030225118,
+   "appendicitis": 0.8395685354868571,
+   "ascites": 0.8666221102078756,
+   "free_air": 0.8528012235959371
+  },
+  "E1_liver": {
+   "hepatic_steatosis": 0.8023804624875387,
+   "surgically_absent_gallbladder": 0.9510566592216492,
+   "splenomegaly": 0.9778693119684855,
+   "gallstones": 0.7591638763745626,
+   "biliary_ductal_dilation": 0.8035148978233337,
+   "hydronephrosis": 0.8353508114814758,
+   "abdominal_aortic_aneurysm": 0.963614284992218,
+   "atherosclerosis": 0.8455473581949869,
+   "osteopenia": 0.8706012765566508,
+   "fracture": 0.7406461834907532,
+   "bowel_obstruction": 0.9286926786104838,
+   "appendicitis": 0.8159338434537252,
+   "ascites": 0.8543104529380798,
+   "free_air": 0.8268662293752035
+  },
+  "E1_narrow_abd": {
+   "hepatic_steatosis": 0.8030041257540385,
+   "surgically_absent_gallbladder": 0.9526111483573914,
+   "splenomegaly": 0.9781010945638021,
+   "gallstones": 0.7634346882502238,
+   "biliary_ductal_dilation": 0.8113388816515604,
+   "hydronephrosis": 0.8620604475339254,
+   "abdominal_aortic_aneurysm": 0.9625632961591085,
+   "atherosclerosis": 0.8506836493810018,
+   "osteopenia": 0.8732153177261353,
+   "fracture": 0.7530661225318909,
+   "bowel_obstruction": 0.9364508986473083,
+   "appendicitis": 0.8304456671079,
+   "ascites": 0.8682816624641418,
+   "free_air": 0.836962878704071
+  },
+  "E1_soft_tissue": {
+   "hepatic_steatosis": 0.8035040895144144,
+   "surgically_absent_gallbladder": 0.9532517790794373,
+   "splenomegaly": 0.9775906403859457,
+   "gallstones": 0.7761373122533163,
+   "biliary_ductal_dilation": 0.8158182899157206,
+   "hydronephrosis": 0.8626138766606649,
+   "abdominal_aortic_aneurysm": 0.9624066352844238,
+   "atherosclerosis": 0.8656463225682577,
+   "osteopenia": 0.8784445524215698,
+   "fracture": 0.7609214186668396,
+   "bowel_obstruction": 0.9428249001502991,
+   "appendicitis": 0.8335131208101908,
+   "ascites": 0.8685623407363892,
+   "free_air": 0.8457320729891459
+  },
+  "E2": {
+   "hepatic_steatosis": 0.8187243342399597,
+   "surgically_absent_gallbladder": 0.9550417264302572,
+   "splenomegaly": 0.9792230327924093,
+   "gallstones": 0.7744757533073425,
+   "biliary_ductal_dilation": 0.8354123036066691,
+   "hydronephrosis": 0.8945993185043335,
+   "abdominal_aortic_aneurysm": 0.9723813136418661,
+   "atherosclerosis": 0.8861741224924723,
+   "osteopenia": 0.8810567855834961,
+   "fracture": 0.7758561968803406,
+   "bowel_obstruction": 0.9502851963043213,
+   "appendicitis": 0.852645754814148,
+   "ascites": 0.8834933241208395,
+   "free_air": 0.859453539053599
+  },
+  "E3": {
+   "hepatic_steatosis": 0.8087437947591146,
+   "surgically_absent_gallbladder": 0.9555422862370809,
+   "splenomegaly": 0.9774853388468424,
+   "gallstones": 0.7834001978238424,
+   "biliary_ductal_dilation": 0.8211738069852194,
+   "hydronephrosis": 0.8603040178616842,
+   "abdominal_aortic_aneurysm": 0.9706714749336243,
+   "atherosclerosis": 0.884590228398641,
+   "osteopenia": 0.8813059528668722,
+   "fracture": 0.7647955616315206,
+   "bowel_obstruction": 0.9475147922833761,
+   "appendicitis": 0.8389963110287985,
+   "ascites": 0.8642788330713908,
+   "free_air": 0.8474908868471781
+  },
+  "E3_late": {
+   "hepatic_steatosis": 0.8194829225540161,
+   "surgically_absent_gallbladder": 0.956172506014506,
+   "splenomegaly": 0.9798015157381693,
+   "gallstones": 0.7806114157040914,
+   "biliary_ductal_dilation": 0.8344031174977621,
+   "hydronephrosis": 0.897026777267456,
+   "abdominal_aortic_aneurysm": 0.9742675224939982,
+   "atherosclerosis": 0.8879592418670654,
+   "osteopenia": 0.8805156151453654,
+   "fracture": 0.7735329866409302,
+   "bowel_obstruction": 0.9504440625508627,
+   "appendicitis": 0.8529217839241028,
+   "ascites": 0.8834913770357767,
+   "free_air": 0.8609753251075745
+  },
+  "E3_late_trap": {
+   "hepatic_steatosis": 0.8156360785166422,
+   "surgically_absent_gallbladder": 0.9560714364051819,
+   "splenomegaly": 0.9800159732500712,
+   "gallstones": 0.7732152541478475,
+   "biliary_ductal_dilation": 0.8294867674509684,
+   "hydronephrosis": 0.8981746435165405,
+   "abdominal_aortic_aneurysm": 0.9697709083557129,
+   "atherosclerosis": 0.8741125464439392,
+   "osteopenia": 0.8706095616022745,
+   "fracture": 0.7694414655367533,
+   "bowel_obstruction": 0.9491518338521322,
+   "appendicitis": 0.8498537341753641,
+   "ascites": 0.8806483348210653,
+   "free_air": 0.8621517817179362
+  },
+  "E3_late_trap2": {
+   "hepatic_steatosis": 0.8149876793225607,
+   "surgically_absent_gallbladder": 0.9561640024185181,
+   "splenomegaly": 0.9797112147013346,
+   "gallstones": 0.7737614512443542,
+   "biliary_ductal_dilation": 0.8320680260658264,
+   "hydronephrosis": 0.8941129843393961,
+   "abdominal_aortic_aneurysm": 0.9741554657618204,
+   "atherosclerosis": 0.8718466957410177,
+   "osteopenia": 0.8774197896321615,
+   "fracture": 0.7721879084904989,
+   "bowel_obstruction": 0.9479829867680868,
+   "appendicitis": 0.8540734648704529,
+   "ascites": 0.8805970748265585,
+   "free_air": 0.8617159525553385
+  },
+  "E4": {
+   "hepatic_steatosis": 0.8033328851064047,
+   "surgically_absent_gallbladder": 0.9535727898279825,
+   "splenomegaly": 0.9773396849632263,
+   "gallstones": 0.7753844857215881,
+   "biliary_ductal_dilation": 0.8112539649009705,
+   "hydronephrosis": 0.8622517585754395,
+   "abdominal_aortic_aneurysm": 0.9601137042045593,
+   "atherosclerosis": 0.8659047683080038,
+   "osteopenia": 0.879449466864268,
+   "fracture": 0.7744187712669373,
+   "bowel_obstruction": 0.9440171321233114,
+   "appendicitis": 0.8309349219004313,
+   "ascites": 0.8606547911961874,
+   "free_air": 0.8461383581161499
+  }
+ },
+ "subset_table": {
+  "E0": {
+   "control": {
+    "auroc": 0.8748018741607666,
+    "ci95": [
+     0.8649728193879127,
+     0.8851519592106343
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8210194110870361,
+    "ci95": [
+     0.8111594073474407,
+     0.8309058877329032
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9145077168941498,
+    "ci95": [
+     0.9088925535480181,
+     0.9194443953533967
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.867763563990593,
+    "ci95": [
+     0.8620501706997554,
+     0.8729845002293587
+    ],
+    "n_findings": 12
+   }
+  },
+  "E0_rf": {
+   "control": {
+    "auroc": 0.878305584192276,
+    "ci95": [
+     0.8687094137072563,
+     0.8883744709193706
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8255676527818044,
+    "ci95": [
+     0.8160278345147768,
+     0.8348242635528247
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.918487141529719,
+    "ci95": [
+     0.9126654629906018,
+     0.9234344114859898
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8720273971557617,
+    "ci95": [
+     0.8662450806548199,
+     0.8772063114990791
+    ],
+    "n_findings": 12
+   }
+  },
+  "E0_trap": {
+   "control": {
+    "auroc": 0.873928427696228,
+    "ci95": [
+     0.8636767856776715,
+     0.8838001728057862
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8168495893478394,
+    "ci95": [
+     0.8071806691586971,
+     0.8265539350608985
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9122826159000397,
+    "ci95": [
+     0.906472988675038,
+     0.9174520976841449
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8645661026239395,
+    "ci95": [
+     0.8588018770019213,
+     0.8697185547401507
+    ],
+    "n_findings": 12
+   }
+  },
+  "E0_trap2": {
+   "control": {
+    "auroc": 0.8715547025203705,
+    "ci95": [
+     0.8616254709661006,
+     0.8815717369318008
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8170853157838186,
+    "ci95": [
+     0.8070764588812988,
+     0.8273670030136903
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9105099340279897,
+    "ci95": [
+     0.9045577126244704,
+     0.9158798893292746
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8637976249059042,
+    "ci95": [
+     0.8579909735669693,
+     0.8691337705900272
+    ],
+    "n_findings": 12
+   }
+  },
+  "E1_bone": {
+   "control": {
+    "auroc": 0.8766594529151917,
+    "ci95": [
+     0.8668263554573059,
+     0.8864301636815071
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.821810265382131,
+    "ci95": [
+     0.8121004936595758,
+     0.8310495299597581
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9137314160664877,
+    "ci95": [
+     0.9078515437742074,
+     0.9187223533789317
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8677708407243093,
+    "ci95": [
+     0.8619430910795927,
+     0.8731019706775744
+    ],
+    "n_findings": 12
+   }
+  },
+  "E1_liver": {
+   "control": {
+    "auroc": 0.8770428895950317,
+    "ci95": [
+     0.8669982925057411,
+     0.8874252662062645
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8030999501546224,
+    "ci95": [
+     0.7923383255799612,
+     0.8140246239801248
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9010898371537527,
+    "ci95": [
+     0.8950525929530462,
+     0.9066529139876366
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8520948936541876,
+    "ci95": [
+     0.845951280122002,
+     0.8580572747935852
+    ],
+    "n_findings": 12
+   }
+  },
+  "E1_narrow_abd": {
+   "control": {
+    "auroc": 0.8780347108840942,
+    "ci95": [
+     0.8674845233559608,
+     0.8882744088768959
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8118643661340078,
+    "ci95": [
+     0.8019537036617597,
+     0.8226279901961486
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9098711411158243,
+    "ci95": [
+     0.9043311186134816,
+     0.9152802283565203
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8608677536249161,
+    "ci95": [
+     0.8550481023887794,
+     0.8668254708250364
+    ],
+    "n_findings": 12
+   }
+  },
+  "E1_soft_tissue": {
+   "control": {
+    "auroc": 0.8786092102527618,
+    "ci95": [
+     0.8687456309795379,
+     0.8878730922937393
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8186243971188863,
+    "ci95": [
+     0.8085762043793996,
+     0.8283190580705801
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9134372969468435,
+    "ci95": [
+     0.9075709504385789,
+     0.9189788480599721
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8660308470328649,
+    "ci95": [
+     0.8603270492206017,
+     0.8715123757719994
+    ],
+    "n_findings": 12
+   }
+  },
+  "E2": {
+   "control": {
+    "auroc": 0.8872617483139038,
+    "ci95": [
+     0.8779206171631813,
+     0.8967727407813072
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8300706346829733,
+    "ci95": [
+     0.8206521908442179,
+     0.8395204263428847
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9277780751387278,
+    "ci95": [
+     0.9226563781499862,
+     0.9322117552161217
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8789243549108505,
+    "ci95": [
+     0.8731463247289261,
+     0.8840681790063778
+    ],
+    "n_findings": 12
+   }
+  },
+  "E3": {
+   "control": {
+    "auroc": 0.8821850717067719,
+    "ci95": [
+     0.8726217195391655,
+     0.8916440159082413
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8229419787724813,
+    "ci95": [
+     0.8132488496601582,
+     0.8322825531164805
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9175113042195638,
+    "ci95": [
+     0.9117215745151044,
+     0.9225314068297544
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8702266414960226,
+    "ci95": [
+     0.8647252012044191,
+     0.8756966950992744
+    ],
+    "n_findings": 12
+   }
+  },
+  "E3_late": {
+   "control": {
+    "auroc": 0.887881726026535,
+    "ci95": [
+     0.8784320592880249,
+     0.8974182285368443
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8305734892686208,
+    "ci95": [
+     0.8207117800911268,
+     0.8403680582841238
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9288795193036398,
+    "ci95": [
+     0.9239039552708467,
+     0.9331915105382602
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8797265042861303,
+    "ci95": [
+     0.8737561449408532,
+     0.8849155638366938
+    ],
+    "n_findings": 12
+   }
+  },
+  "E3_late_trap": {
+   "control": {
+    "auroc": 0.8858949840068817,
+    "ci95": [
+     0.8763071194291114,
+     0.8955444671213627
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.826239546140035,
+    "ci95": [
+     0.8161331293483576,
+     0.8359193094074726
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9254774550596873,
+    "ci95": [
+     0.9205803357064724,
+     0.9299317893882593
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8758585005998611,
+    "ci95": [
+     0.8700007232526938,
+     0.8808971044917902
+    ],
+    "n_findings": 12
+   }
+  },
+  "E3_late_trap2": {
+   "control": {
+    "auroc": 0.8856684565544128,
+    "ci95": [
+     0.8761096797883511,
+     0.8954574026167392
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8286455273628235,
+    "ci95": [
+     0.8188143357634544,
+     0.8381938328345616
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9248676796754202,
+    "ci95": [
+     0.9200358788172404,
+     0.9294552437961101
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8767566035191218,
+    "ci95": [
+     0.8711483859767516,
+     0.8819384911408027
+    ],
+    "n_findings": 12
+   }
+  },
+  "E4": {
+   "control": {
+    "auroc": 0.8785690069198608,
+    "ci95": [
+     0.8682321898639203,
+     0.8888203263282776
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.8199676672617594,
+    "ci95": [
+     0.810143501808246,
+     0.8297786489129066
+    ],
+    "n_findings": 6
+   },
+   "other": {
+    "auroc": 0.9118034342924753,
+    "ci95": [
+     0.9063922661046186,
+     0.9174704417586327
+    ],
+    "n_findings": 6
+   },
+   "main_all": {
+    "auroc": 0.8658855507771174,
+    "ci95": [
+     0.8604053068906069,
+     0.8717683335145314
+    ],
+    "n_findings": 12
+   }
+  }
+ },
+ "paired_diffs": {
+  "E3-E0": {
+   "control": {
+    "diff": 0.007383197546005249,
+    "ci95": [
+     0.002818288654088974,
+     0.01187397465109825
+    ],
+    "ci_excludes_0": true
+   },
+   "low_contrast": {
+    "diff": 0.0019225676854451497,
+    "ci95": [
+     -0.0030254324277242026,
+     0.006985796242952346
+    ],
+    "ci_excludes_0": false
+   },
+   "other": {
+    "diff": 0.003003587325414022,
+    "ci95": [
+     -0.00017868801951408385,
+     0.006442499905824661
+    ],
+    "ci_excludes_0": false
+   },
+   "main_all": {
+    "diff": 0.002463077505429586,
+    "ci95": [
+     -0.0006617762148380279,
+     0.005608378971616426
+    ],
+    "ci_excludes_0": false
+   }
+  },
+  "E4-E0": {
+   "control": {
+    "diff": 0.0037671327590942383,
+    "ci95": [
+     -0.003650175034999847,
+     0.010641534626483916
+    ],
+    "ci_excludes_0": false
+   },
+   "low_contrast": {
+    "diff": -0.0010517438252766926,
+    "ci95": [
+     -0.006909854710102081,
+     0.00465557997425397
+    ],
+    "ci_excludes_0": false
+   },
+   "other": {
+    "diff": -0.002704282601674398,
+    "ci95": [
+     -0.006857920934756597,
+     0.0020796405772368107
+    ],
+    "ci_excludes_0": false
+   },
+   "main_all": {
+    "diff": -0.0018780132134755452,
+    "ci95": [
+     -0.005655894552667936,
+     0.0022309011469284685
+    ],
+    "ci_excludes_0": false
+   }
+  },
+  "E3-E4": {
+   "control": {
+    "diff": 0.0036160647869110107,
+    "ci95": [
+     -0.001236031949520111,
+     0.008573473244905472
+    ],
+    "ci_excludes_0": false
+   },
+   "low_contrast": {
+    "diff": 0.0029743115107218423,
+    "ci95": [
+     -0.0011218897998332977,
+     0.0071734947462876635
+    ],
+    "ci_excludes_0": false
+   },
+   "other": {
+    "diff": 0.00570786992708842,
+    "ci95": [
+     0.0030592804153760276,
+     0.008213799695173898
+    ],
+    "ci_excludes_0": true
+   },
+   "main_all": {
+    "diff": 0.004341090718905131,
+    "ci95": [
+     0.0018861612925926844,
+     0.006920147687196731
+    ],
+    "ci_excludes_0": true
+   }
+  },
+  "E2-E0": {
+   "control": {
+    "diff": 0.012459874153137207,
+    "ci95": [
+     0.007244682312011719,
+     0.01697382926940918
+    ],
+    "ci_excludes_0": true
+   },
+   "low_contrast": {
+    "diff": 0.009051223595937094,
+    "ci95": [
+     0.004367348303397497,
+     0.014249067505200705
+    ],
+    "ci_excludes_0": true
+   },
+   "other": {
+    "diff": 0.013270358244578043,
+    "ci95": [
+     0.0104818361500899,
+     0.016208708037932715
+    ],
+    "ci_excludes_0": true
+   },
+   "main_all": {
+    "diff": 0.011160790920257568,
+    "ci95": [
+     0.008324846376975377,
+     0.014129099001487096
+    ],
+    "ci_excludes_0": true
+   }
+  },
+  "E3_late-E0": {
+   "control": {
+    "diff": 0.013079851865768433,
+    "ci95": [
+     0.007701655477285385,
+     0.01762646734714508
+    ],
+    "ci_excludes_0": true
+   },
+   "low_contrast": {
+    "diff": 0.009554078181584677,
+    "ci95": [
+     0.004281151294708252,
+     0.014612099279959994
+    ],
+    "ci_excludes_0": true
+   },
+   "other": {
+    "diff": 0.01437180240948995,
+    "ci95": [
+     0.011547143508990606,
+     0.017382701486349104
+    ],
+    "ci_excludes_0": true
+   },
+   "main_all": {
+    "diff": 0.011962940295537313,
+    "ci95": [
+     0.00910706991950671,
+     0.014806410670280457
+    ],
+    "ci_excludes_0": true
+   }
+  },
+  "E2-E0_rf": {
+   "control": {
+    "diff": 0.008956164121627808,
+    "ci95": [
+     0.004236696660518647,
+     0.013349520415067671
+    ],
+    "ci_excludes_0": true
+   },
+   "low_contrast": {
+    "diff": 0.004502981901168823,
+    "ci95": [
+     -0.00039236148198445634,
+     0.009473713487386702
+    ],
+    "ci_excludes_0": false
+   },
+   "other": {
+    "diff": 0.009290933609008789,
+    "ci95": [
+     0.006298106412092845,
+     0.01259085933367411
+    ],
+    "ci_excludes_0": true
+   },
+   "main_all": {
+    "diff": 0.006896957755088806,
+    "ci95": [
+     0.004102335373560587,
+     0.009983912110328674
+    ],
+    "ci_excludes_0": true
+   }
+  },
+  "E0_rf-E0": {
+   "control": {
+    "diff": 0.0035037100315093994,
+    "ci95": [
+     0.0016657881438732146,
+     0.005233999341726303
+    ],
+    "ci_excludes_0": true
+   },
+   "low_contrast": {
+    "diff": 0.00454824169476827,
+    "ci95": [
+     0.0018998687465985617,
+     0.007288038730621338
+    ],
+    "ci_excludes_0": true
+   },
+   "other": {
+    "diff": 0.003979424635569255,
+    "ci95": [
+     0.002626421550909678,
+     0.005343845983346303
+    ],
+    "ci_excludes_0": true
+   },
+   "main_all": {
+    "diff": 0.004263833165168762,
+    "ci95": [
+     0.0027961992969115575,
+     0.005761295557022095
+    ],
+    "ci_excludes_0": true
+   }
+  },
+  "E3_late-E2": {
+   "control": {
+    "diff": 0.0006199777126312256,
+    "ci95": [
+     -0.00034409910440444944,
+     0.001628006249666214
+    ],
+    "ci_excludes_0": false
+   },
+   "low_contrast": {
+    "diff": 0.000502854585647583,
+    "ci95": [
+     -0.0008811190724372864,
+     0.0019291723767916361
+    ],
+    "ci_excludes_0": false
+   },
+   "other": {
+    "diff": 0.001101444164911906,
+    "ci95": [
+     0.00030567149321238205,
+     0.0019035610059897105
+    ],
+    "ci_excludes_0": true
+   },
+   "main_all": {
+    "diff": 0.0008021493752797445,
+    "ci95": [
+     8.598715066909793e-06,
+     0.0016101424892743428
+    ],
+    "ci_excludes_0": true
+   }
+  }
+ },
+ "win_rate_E3_vs_E0": {
+  "gallbladder": {
+   "win_rate": 1.0,
+   "n": 1
+  },
+  "liver": {
+   "win_rate": 0.5,
+   "n": 2
+  },
+  "pancreas": {
+   "win_rate": 1.0,
+   "n": 1
+  },
+  "lumbar_spine": {
+   "win_rate": 0.5,
+   "n": 2
+  },
+  "colon": {
+   "win_rate": 0.3333333333333333,
+   "n": 3
+  },
+  "small_bowel": {
+   "win_rate": 0.5,
+   "n": 2
+  },
+  "stomach": {
+   "win_rate": 0.0,
+   "n": 1
+  },
+  "spleen": {
+   "win_rate": 0.5,
+   "n": 2
+  },
+  "kidney_left": {
+   "win_rate": 1.0,
+   "n": 1
+  },
+  "kidney_right": {
+   "win_rate": 1.0,
+   "n": 1
+  },
+  "aorta": {
+   "win_rate": 0.0,
+   "n": 2
+  }
+ }
+}

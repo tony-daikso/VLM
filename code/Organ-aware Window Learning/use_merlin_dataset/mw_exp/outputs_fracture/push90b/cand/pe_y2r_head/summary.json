@@ -1,0 +1,15 @@
+{
+ "runs": [
+  "B/prod/pe_y_s0",
+  "B/prod/pe_y_s10"
+ ],
+ "col": "ft_head",
+ "per_run_oof": {
+  "B/prod/pe_y_s0": 0.855254534502376,
+  "B/prod/pe_y_s10": 0.849991812239252
+ },
+ "oof_all": 0.8575852129487095,
+ "oof_overall_fx": 0.8575852129487095,
+ "n_train": 15055,
+ "n_val": 4960
+}

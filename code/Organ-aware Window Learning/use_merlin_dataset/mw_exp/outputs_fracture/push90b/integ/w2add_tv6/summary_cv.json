@@ -1,0 +1,85 @@
+{
+ "mode": "cvonly (no val computed)",
+ "selected": [
+  "S3n = S2 + FT (no FT_pv)",
+  "max"
+ ],
+ "selected_train_cv": 0.9019790567271283,
+ "ref_train_cv": 0.8625693330328474,
+ "ft_inputs": {
+  "FT_sp": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/spine_ft/runs/final_tf2lse",
+  "FT_pv": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/pelvis_ft/runs/final_tf2lse",
+  "FT_rib": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/rib_ft",
+  "FT_sp15": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/spine15_ft",
+  "RVRS": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/push90/cand/mix3A6",
+  "W2": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/push90b/cand/w2_side",
+  "P15FT": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/pelvis15_ft/final",
+  "PE": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/push90/cand/pe_ctx_head",
+  "PE2": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/push90b/cand/pe_tv6r_head"
+ },
+ "add": [
+  "FT_sp15=/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/spine15_ft@vert",
+  "RVRS=/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/push90/cand/mix3A6@rib",
+  "W2=/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/push90b/cand/w2_side@rib",
+  "P15FT=/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/pelvis15_ft/final@pel",
+  "PE=/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/push90/cand/pe_ctx_head@vert",
+  "PE2=/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/push90b/cand/pe_tv6r_head@vert"
+ ],
+ "n_train": 15053,
+ "train_input_diag": {
+  "FT_sp": {
+   "train AUROC(vert)": 0.9297685838494456,
+   "train AUROC(rib)": 0.7209945691833348,
+   "train AUROC(pel)": 0.727047642823725,
+   "train AUROC(整體)": 0.8230414380482102
+  },
+  "FT_pv": {
+   "train AUROC(vert)": 0.7138566514343123,
+   "train AUROC(rib)": 0.6914584162856411,
+   "train AUROC(pel)": 0.8304057620563345,
+   "train AUROC(整體)": 0.7102845616438662
+  },
+  "FT_rib": {
+   "train AUROC(vert)": 0.7194481572784585,
+   "train AUROC(rib)": 0.8352366601587652,
+   "train AUROC(pel)": 0.7186565781331569,
+   "train AUROC(整體)": 0.7339302441299259
+  },
+  "FT_sp15": {
+   "train AUROC(vert)": 0.9368795543830246,
+   "train AUROC(rib)": 0.7063226310671132,
+   "train AUROC(pel)": 0.7155700732642735,
+   "train AUROC(整體)": 0.8201816303443167
+  },
+  "RVRS": {
+   "train AUROC(vert)": 0.7520817871406752,
+   "train AUROC(rib)": 0.9082249710992926,
+   "train AUROC(pel)": 0.7475048393706326,
+   "train AUROC(整體)": 0.7749443394479241
+  },
+  "W2": {
+   "train AUROC(vert)": 0.7082899142472124,
+   "train AUROC(rib)": 0.8886319937121534,
+   "train AUROC(pel)": 0.7117193808508487,
+   "train AUROC(整體)": 0.7373937161256061
+  },
+  "P15FT": {
+   "train AUROC(vert)": 0.7303544624025834,
+   "train AUROC(rib)": 0.7177244596936895,
+   "train AUROC(pel)": 0.8768170318752567,
+   "train AUROC(整體)": 0.7345146743483956
+  },
+  "PE": {
+   "train AUROC(vert)": 0.6716119693389164,
+   "train AUROC(rib)": 0.6601229445713296,
+   "train AUROC(pel)": 0.6605485700572984,
+   "train AUROC(整體)": 0.6656441071663658
+  },
+  "PE2": {
+   "train AUROC(vert)": 0.9260320655773485,
+   "train AUROC(rib)": 0.7704409041591855,
+   "train AUROC(pel)": 0.7704667519150651,
+   "train AUROC(整體)": 0.8432406512808955
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "runs": [
+  "B/prod/pe_tv_s0",
+  "B/prod/pe_tv_s5",
+  "B/prod/pe_tv_s10",
+  "B/prod/pe_tv_s15",
+  "B/prod/pe_tv_s20",
+  "B/prod/pe_tv_s25"
+ ],
+ "col": "ft_side",
+ "per_run_oof": {
+  "B/prod/pe_tv_s0": 0.8991428368662205,
+  "B/prod/pe_tv_s5": 0.902705404969846,
+  "B/prod/pe_tv_s10": 0.8989124858248356,
+  "B/prod/pe_tv_s15": 0.91620193565843,
+  "B/prod/pe_tv_s20": 0.9103086156907797,
+  "B/prod/pe_tv_s25": 0.9180664410468403
+ },
+ "oof_all": 0.9170450899596221,
+ "oof_overall_fx": 0.8388708921758917,
+ "n_train": 15055,
+ "n_val": 4960
+}

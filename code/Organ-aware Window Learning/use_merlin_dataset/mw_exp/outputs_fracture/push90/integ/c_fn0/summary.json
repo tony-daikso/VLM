@@ -1,0 +1,34 @@
+{
+ "selected": [
+  "S3n = S2 + FT (no FT_pv)",
+  "lse"
+ ],
+ "selected_train_cv": 0.896374890385864,
+ "ref_train_cv": 0.8626326135803268,
+ "selected_val": 0.8906869960981866,
+ "ref_val": 0.8626560024792258,
+ "ft_inputs": {
+  "FT_sp": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/spine_ft/runs/final_tf2lse",
+  "FT_pv": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/pelvis_ft/runs/final_tf2lse",
+  "FT_rib": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/rib_ft",
+  "FT_sp15": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/spine15_ft",
+  "RVRS": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/rib_straight/cand/mix15",
+  "P15FT": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/pelvis15_ft/final"
+ },
+ "n_train": 15053,
+ "n_val": 4941,
+ "val_ci": [
+  0.8906869960981866,
+  0.8748096025249185,
+  0.9062988536608191
+ ],
+ "delta_vs_ref": [
+  0.028030993618960776,
+  0.021300253559372196,
+  0.035540654624761095,
+  0.0
+ ],
+ "age_matched": 0.8825735872695742,
+ "neg_spearman_age": 0.5015115544196704,
+ "sens_at_90spec": 0.7179023508137432
+}

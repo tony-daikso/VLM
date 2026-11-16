@@ -1,0 +1,13 @@
+{
+ "runs": [
+  "B/prod/pe_y_s0"
+ ],
+ "col": "ft_side",
+ "per_run_oof": {
+  "B/prod/pe_y_s0": 0.8414553242754835
+ },
+ "oof_all": 0.8414553242754835,
+ "oof_overall_fx": 0.8414553242754835,
+ "n_train": 15055,
+ "n_val": 4960
+}

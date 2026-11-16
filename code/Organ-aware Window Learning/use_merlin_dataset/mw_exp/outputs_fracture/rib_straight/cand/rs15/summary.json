@@ -1,0 +1,17 @@
+{
+ "runs": [
+  "prod/t8_sl_s0",
+  "prod/t8_sl_s20",
+  "prod/t8_s1l_s30"
+ ],
+ "col": "ft_side",
+ "per_run_oof": {
+  "prod/t8_sl_s0": 0.8845770135392965,
+  "prod/t8_sl_s20": 0.879344098260925,
+  "prod/t8_s1l_s30": 0.8816602993832048
+ },
+ "oof_all": 0.8860449178420609,
+ "oof_overall_fx": 0.7622734139141338,
+ "n_train": 15053,
+ "n_val": 4956
+}

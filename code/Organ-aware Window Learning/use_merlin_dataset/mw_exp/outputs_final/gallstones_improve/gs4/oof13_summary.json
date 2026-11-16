@@ -1,0 +1,79 @@
+{
+ "findings": [
+  "hepatic_steatosis",
+  "surgically_absent_gallbladder",
+  "splenomegaly",
+  "biliary_ductal_dilation",
+  "hydronephrosis",
+  "abdominal_aortic_aneurysm",
+  "atherosclerosis",
+  "osteopenia",
+  "fracture",
+  "bowel_obstruction",
+  "appendicitis",
+  "ascites",
+  "free_air"
+ ],
+ "seeds": [
+  42,
+  43
+ ],
+ "hp": {
+  "lr": 0.001,
+  "wd": 0.0001
+ },
+ "auroc": {
+  "hepatic_steatosis": {
+   "oof": 0.820900022983551,
+   "val": 0.8171786069869995
+  },
+  "surgically_absent_gallbladder": {
+   "oof": 0.9570358991622925,
+   "val": 0.9556024670600891
+  },
+  "splenomegaly": {
+   "oof": 0.9655028581619263,
+   "val": 0.9791281223297119
+  },
+  "biliary_ductal_dilation": {
+   "oof": 0.8338389992713928,
+   "val": 0.8331282734870911
+  },
+  "hydronephrosis": {
+   "oof": 0.8854669332504272,
+   "val": 0.894167423248291
+  },
+  "abdominal_aortic_aneurysm": {
+   "oof": 0.9780548214912415,
+   "val": 0.9734188318252563
+  },
+  "atherosclerosis": {
+   "oof": 0.881019115447998,
+   "val": 0.887781023979187
+  },
+  "osteopenia": {
+   "oof": 0.9015887379646301,
+   "val": 0.8801336884498596
+  },
+  "fracture": {
+   "oof": 0.824883759021759,
+   "val": 0.8192027807235718
+  },
+  "bowel_obstruction": {
+   "oof": 0.942287266254425,
+   "val": 0.9504124522209167
+  },
+  "appendicitis": {
+   "oof": 0.8039290308952332,
+   "val": 0.8448938131332397
+  },
+  "ascites": {
+   "oof": 0.8835940957069397,
+   "val": 0.8830138444900513
+  },
+  "free_air": {
+   "oof": 0.8480468988418579,
+   "val": 0.8592954277992249
+  }
+ }
+}

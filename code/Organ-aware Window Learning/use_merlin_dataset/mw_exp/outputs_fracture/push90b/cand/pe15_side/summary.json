@@ -1,0 +1,17 @@
+{
+ "runs": [
+  "../push90/B/prod/pf_ctx",
+  "../push90/B/prod/pf_ctx_s5",
+  "B/prod/pe_ctx_s10"
+ ],
+ "col": "ft_side",
+ "per_run_oof": {
+  "../push90/B/prod/pf_ctx": 0.8018224449720097,
+  "../push90/B/prod/pf_ctx_s5": 0.769255546762801,
+  "B/prod/pe_ctx_s10": 0.7728517834637593
+ },
+ "oof_all": 0.7996975292359096,
+ "oof_overall_fx": 0.659926153983446,
+ "n_train": 15055,
+ "n_val": 4960
+}

@@ -1,0 +1,282 @@
+{
+ "split": "val",
+ "n_eval": 15,
+ "bootstrap_unit": "study (no patient id available)",
+ "n_boot": 200,
+ "included": [
+  "hepatic_steatosis",
+  "surgically_absent_gallbladder",
+  "gallstones",
+  "biliary_ductal_dilation",
+  "hydronephrosis",
+  "atherosclerosis",
+  "osteopenia",
+  "bowel_obstruction",
+  "ascites"
+ ],
+ "excluded_lt_min_pos": {
+  "splenomegaly": 0,
+  "abdominal_aortic_aneurysm": 0,
+  "fracture": 0,
+  "appendicitis": 0,
+  "free_air": 0
+ },
+ "subsets": {
+  "control": [
+   "hepatic_steatosis",
+   "surgically_absent_gallbladder"
+  ],
+  "low_contrast": [
+   "gallstones",
+   "biliary_ductal_dilation",
+   "osteopenia"
+  ],
+  "other": [
+   "hydronephrosis",
+   "atherosclerosis",
+   "bowel_obstruction",
+   "ascites"
+  ],
+  "main_all": [
+   "gallstones",
+   "biliary_ductal_dilation",
+   "osteopenia",
+   "hydronephrosis",
+   "atherosclerosis",
+   "bowel_obstruction",
+   "ascites"
+  ]
+ },
+ "test_pos": {
+  "hepatic_steatosis": 6,
+  "surgically_absent_gallbladder": 5,
+  "splenomegaly": 0,
+  "gallstones": 3,
+  "biliary_ductal_dilation": 2,
+  "hydronephrosis": 1,
+  "abdominal_aortic_aneurysm": 0,
+  "atherosclerosis": 4,
+  "osteopenia": 1,
+  "fracture": 0,
+  "bowel_obstruction": 2,
+  "appendicitis": 0,
+  "ascites": 3,
+  "free_air": 0
+ },
+ "per_finding_auroc": {
+  "E0": {
+   "hepatic_steatosis": 0.7777777910232544,
+   "surgically_absent_gallbladder": 1.0,
+   "splenomegaly": NaN,
+   "gallstones": 0.9444444179534912,
+   "biliary_ductal_dilation": 0.1538461595773697,
+   "hydronephrosis": 0.7857142686843872,
+   "abdominal_aortic_aneurysm": NaN,
+   "atherosclerosis": 0.6818181872367859,
+   "osteopenia": 0.8571428656578064,
+   "fracture": NaN,
+   "bowel_obstruction": 0.42307692766189575,
+   "appendicitis": NaN,
+   "ascites": 0.6388888955116272,
+   "free_air": NaN
+  },
+  "E3": {
+   "hepatic_steatosis": 0.6666666865348816,
+   "surgically_absent_gallbladder": 1.0,
+   "splenomegaly": NaN,
+   "gallstones": 0.9722222089767456,
+   "biliary_ductal_dilation": 0.11538461595773697,
+   "hydronephrosis": 0.7857142686843872,
+   "abdominal_aortic_aneurysm": NaN,
+   "atherosclerosis": 0.7045454382896423,
+   "osteopenia": 0.8571428656578064,
+   "fracture": NaN,
+   "bowel_obstruction": 0.38461539149284363,
+   "appendicitis": NaN,
+   "ascites": 0.6388888955116272,
+   "free_air": NaN
+  }
+ },
+ "per_finding_auroc_seedmean": {
+  "E0": {
+   "hepatic_steatosis": 0.7654321193695068,
+   "surgically_absent_gallbladder": 1.0,
+   "splenomegaly": NaN,
+   "gallstones": 0.935185174147288,
+   "biliary_ductal_dilation": 0.20512821276982626,
+   "hydronephrosis": 0.7857142686843872,
+   "abdominal_aortic_aneurysm": NaN,
+   "atherosclerosis": 0.6969696879386902,
+   "osteopenia": 0.8571428656578064,
+   "fracture": NaN,
+   "bowel_obstruction": 0.41025641560554504,
+   "appendicitis": NaN,
+   "ascites": 0.6296296318372091,
+   "free_air": NaN
+  },
+  "E3": {
+   "hepatic_steatosis": 0.6604938308397929,
+   "surgically_absent_gallbladder": 1.0,
+   "splenomegaly": NaN,
+   "gallstones": 0.9722222089767456,
+   "biliary_ductal_dilation": 0.1538461595773697,
+   "hydronephrosis": 0.8095238010088602,
+   "abdominal_aortic_aneurysm": NaN,
+   "atherosclerosis": 0.7045454382896423,
+   "osteopenia": 0.8571428656578064,
+   "fracture": NaN,
+   "bowel_obstruction": 0.41025641560554504,
+   "appendicitis": NaN,
+   "ascites": 0.6203703681627909,
+   "free_air": NaN
+  }
+ },
+ "subset_table": {
+  "E0": {
+   "control": {
+    "auroc": 0.8888888955116272,
+    "ci95": [
+     0.7158685091882944,
+     1.0
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.6518111477295557,
+    "ci95": [
+     0.41841666316613557,
+     0.9817129738628865
+    ],
+    "n_findings": 3
+   },
+   "other": {
+    "auroc": 0.632374569773674,
+    "ci95": [
+     0.4049857493489981,
+     0.881043952703476
+    ],
+    "n_findings": 4
+   },
+   "main_all": {
+    "auroc": 0.6407045317547662,
+    "ci95": [
+     0.4625549530982971,
+     0.7976729606091977
+    ],
+    "n_findings": 7
+   }
+  },
+  "E3": {
+   "control": {
+    "auroc": 0.8333333432674408,
+    "ci95": [
+     0.6596931781619787,
+     0.9902500092983246
+    ],
+    "n_findings": 2
+   },
+   "low_contrast": {
+    "auroc": 0.6482498968640963,
+    "ci95": [
+     0.47152776494622234,
+     1.0
+    ],
+    "n_findings": 3
+   },
+   "other": {
+    "auroc": 0.6284409984946251,
+    "ci95": [
+     0.4041319847106934,
+     0.8855464771389964
+    ],
+    "n_findings": 4
+   },
+   "main_all": {
+    "auroc": 0.6369305263672557,
+    "ci95": [
+     0.45904475480318074,
+     0.8134636603295803
+    ],
+    "n_findings": 7
+   }
+  }
+ },
+ "paired_diffs": {
+  "E3-E0": {
+   "control": {
+    "diff": -0.0555555522441864,
+    "ci95": [
+     -0.14330356307327746,
+     0.0
+    ],
+    "ci_excludes_0": false
+   },
+   "low_contrast": {
+    "diff": -0.003561250865459442,
+    "ci95": [
+     -0.09541396033018827,
+     0.06826298137505851
+    ],
+    "ci_excludes_0": false
+   },
+   "other": {
+    "diff": -0.00393357127904892,
+    "ci95": [
+     -0.07326007137695949,
+     0.04879122190177443
+    ],
+    "ci_excludes_0": false
+   },
+   "main_all": {
+    "diff": -0.0037740053875105722,
+    "ci95": [
+     -0.05773809431120753,
+     0.03742913343012339
+    ],
+    "ci_excludes_0": false
+   }
+  }
+ },
+ "win_rate_E3_vs_E0": {
+  "gallbladder": {
+   "win_rate": 1.0,
+   "n": 1
+  },
+  "liver": {
+   "win_rate": 0.0,
+   "n": 2
+  },
+  "pancreas": {
+   "win_rate": 0.0,
+   "n": 1
+  },
+  "lumbar_spine": {
+   "win_rate": 0.0,
+   "n": 1
+  },
+  "kidney_left": {
+   "win_rate": 0.0,
+   "n": 1
+  },
+  "kidney_right": {
+   "win_rate": 0.0,
+   "n": 1
+  },
+  "aorta": {
+   "win_rate": 1.0,
+   "n": 1
+  },
+  "small_bowel": {
+   "win_rate": 0.0,
+   "n": 1
+  },
+  "colon": {
+   "win_rate": 0.0,
+   "n": 1
+  },
+  "spleen": {
+   "win_rate": 0.0,
+   "n": 1
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "runs": [
+  "B/prod/pf_plain"
+ ],
+ "col": "ft_head",
+ "per_run_oof": {
+  "B/prod/pf_plain": 0.7870230663266802
+ },
+ "oof_all": 0.7870230663266802,
+ "oof_overall_fx": 0.6536746759476162,
+ "n_train": 15055,
+ "n_val": 4960
+}

@@ -1,0 +1,31 @@
+{
+ "oof_t_rib_head": 0.8311617161716172,
+ "oof_t_rib_side": 0.8434019801980198,
+ "oof_t_rib_mix": 0.8387287128712871,
+ "oof_t_rib": 0.8311617161716172,
+ "oof_t_rib_tier0": 0.760931228257961,
+ "n_train_scored": 2005,
+ "args": {
+  "labels": "in/labels_tier_probe.csv",
+  "feats": "feats",
+  "out": "runs/tprobe_tile_sl",
+  "side_csv": "in/rib_side.csv",
+  "ctx": false,
+  "ctxin": false,
+  "side": 0.5,
+  "lev": 0.3,
+  "hid": 512,
+  "wd": 0.01,
+  "drop": 0.3,
+  "epochs": 60,
+  "seeds": 3,
+  "lr": 0.0005,
+  "seed0": 0,
+  "bs": 256,
+  "ema": 0.0,
+  "out_mode": "head",
+  "sel": "head",
+  "rows": "all",
+  "nsec": 24
+ }
+}

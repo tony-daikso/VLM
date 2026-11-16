@@ -1,0 +1,13 @@
+{
+ "runs": [
+  "prod/f_a6"
+ ],
+ "col": "ft_head",
+ "per_run_oof": {
+  "prod/f_a6": 0.8922469134340555
+ },
+ "oof_all": 0.8922469134340555,
+ "oof_overall_fx": 0.744745193155169,
+ "n_train": 15053,
+ "n_val": 4956
+}

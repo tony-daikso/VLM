@@ -1,0 +1,28 @@
+{
+ "oof": 0.8394144736842104,
+ "oof_side": 0.8413070175438597,
+ "oof_mix": 0.8415219298245614,
+ "target": "t_pel",
+ "n_train_scored": 1804,
+ "n_pos": 304,
+ "args": {
+  "labels": "labels.csv",
+  "feats": "f_295",
+  "out": "runs/t295s_m200",
+  "ids": "ids_tier.txt",
+  "target": "t_pel",
+  "ctx": false,
+  "hid": 512,
+  "wd": 0.01,
+  "drop": 0.3,
+  "epochs": 60,
+  "seeds": 3,
+  "lr": 0.0005,
+  "seed0": 0,
+  "bs": 128,
+  "blocks": "all",
+  "side_csv": "pel_side.csv",
+  "side": 0.5,
+  "maxinst": 200
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "inner": {
+  "0": 0.9385109839655295,
+  "1": 0.9404711450165997
+ },
+ "train_resub_tier": 0.9678448296544957,
+ "args": {
+  "branch": "spine",
+  "labels": "ftsp/labels.csv",
+  "packs": [
+   "/media/daikso/Tony/VLM/data/CT/merlin/frac15_crops/pack_a6.npz",
+   "/media/daikso/Tony/VLM/data/CT/merlin/frac15_crops/pack_ct.npz"
+  ],
+  "out": "ftsp",
+  "src": "/home/daikso/OWL/mw_exp/src",
+  "enc": "297",
+  "train_from": 2,
+  "pool": "lse",
+  "epochs": 8,
+  "seeds": 2,
+  "seed0": 0,
+  "bs": 8,
+  "lr": 0.0001,
+  "limit": 0,
+  "vram_gb": 9.5,
+  "threads": 3,
+  "tune": false,
+  "folds": "",
+  "all_train": false,
+  "target": "",
+  "wins": "base,bone,soft",
+  "mode": "full",
+  "accum": 4,
+  "score_out": "",
+  "pred_bs": 2
+ }
+}

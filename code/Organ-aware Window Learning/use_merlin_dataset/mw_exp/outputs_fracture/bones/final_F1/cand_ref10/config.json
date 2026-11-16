@@ -1,0 +1,17 @@
+{
+ "members": {
+  "bone_ref10": [
+   "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/bones/final_F1/groups/ref__site_max__mean__all3.npz"
+  ]
+ },
+ "e3": true,
+ "feat": true,
+ "stacker_cv": {
+  "gb": 0.8299804816895942,
+  "lr": 0.8325584155147145
+ },
+ "stacker": "lr",
+ "n_train": 15057,
+ "n_val": 4946,
+ "val_auc": 0.8197489924172477
+}

@@ -1,0 +1,19 @@
+{
+ "runs": [
+  "runs/v3_side",
+  "runs/v3_side1",
+  "runs/v3_side_lev",
+  "runs/v3_side_s10"
+ ],
+ "col": "ft_side",
+ "per_run_oof": {
+  "runs/v3_side": 0.8489825174773421,
+  "runs/v3_side1": 0.8508236516580348,
+  "runs/v3_side_lev": 0.8544272479273641,
+  "runs/v3_side_s10": 0.8520770764473666
+ },
+ "oof_all": 0.8547751665583659,
+ "oof_overall_fx": 0.741064389518992,
+ "n_train": 15053,
+ "n_val": 4956
+}

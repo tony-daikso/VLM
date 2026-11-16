@@ -1,0 +1,111 @@
+{
+ "phase_crosstab": {
+  "arterial": {
+   "arterial_early": 3,
+   "arterial_late": 73,
+   "native": 6,
+   "portal_venous": 84,
+   "unknown": 1
+  },
+  "delayed": {
+   "arterial_early": 0,
+   "arterial_late": 11,
+   "native": 55,
+   "portal_venous": 785,
+   "unknown": 2
+  },
+  "native": {
+   "arterial_early": 5,
+   "arterial_late": 8,
+   "native": 17,
+   "portal_venous": 18,
+   "unknown": 3
+  },
+  "portal_venous": {
+   "arterial_early": 2,
+   "arterial_late": 37,
+   "native": 821,
+   "portal_venous": 13176,
+   "unknown": 42
+  },
+  "unknown": {
+   "arterial_early": 0,
+   "arterial_late": 0,
+   "native": 0,
+   "portal_venous": 2,
+   "unknown": 1
+  }
+ },
+ "subtype_counts_pos": {
+  "\u7030\u6f2b/steatosis": 1419,
+  "\u5c40\u90e8\u8102\u80aa\u6d78\u6f64(\u7121\u7030\u6f2b\u5b57\u773c)": 609,
+  "fatty \u5176\u4ed6\u63aa\u8fad": 124,
+  "\u7030\u6f2b+\u5c40\u90e8sparing": 30,
+  "\u5176\u4ed6": 20,
+  "\u50c5'\u4f4e\u5bc6\u5ea6'\u63aa\u8fad": 7
+ },
+ "median_liver_er_med_PV_\u7030\u6f2b/steatosis": 88.0,
+ "median_LS_diff_PV_\u7030\u6f2b/steatosis": -31.0,
+ "median_liver_er_med_PV_\u5c40\u90e8\u8102\u80aa\u6d78\u6f64(\u7121\u7030\u6f2b\u5b57\u773c)": 124.0,
+ "median_LS_diff_PV_\u5c40\u90e8\u8102\u80aa\u6d78\u6f64(\u7121\u7030\u6f2b\u5b57\u773c)": -1.0,
+ "median_liver_er_med_PV_neg": 116.0,
+ "median_LS_diff_PV_neg": -3.0,
+ "label_noise": {
+  "native_n": 51,
+  "native_HUcrit_pos_rate_in_labelpos": 0.5714285714285714,
+  "native_HUcrit_pos_rate_in_labelneg": 0.045454545454545456,
+  "native_HUcrit_pos_rate_in_neg_not_mentioned": 0.0,
+  "native_HUcrit_pos_rate_in_neg_no": 0.08333333333333333,
+  "native_HUcrit_auc(binary)": 0.762987012987013,
+  "native_liverHU_auc": 0.6136363636363635,
+  "neg_with_steatosis_word": 138,
+  "neg_with_fatty_word": 550,
+  "pos_uncertain_or_probably": 1032,
+  "pos_steat_only_history": 3,
+  "pos_quote_empty": 0,
+  "contrast_limit_any": 42,
+  "neg_iron_or_hyperatt": 109,
+  "n_pos": 2209,
+  "n_neg": 12943,
+  "native_very_low_HU_n": 1,
+  "native_very_low_HU_labelpos_rate": 1.0,
+  "native_normal_HU_n": 26,
+  "native_normal_HU_labelpos_rate": 0.038461538461538464,
+  "pv_n": 14078,
+  "pv_LSlt-25_n": 1840,
+  "pv_LSlt-25_labelpos_rate": 0.5010869565217392,
+  "pv_LSgt5_liver>100_n": 2622,
+  "pv_LSgt5_liver>100_labelpos_rate": 0.06750572082379863,
+  "pv_LSlt-25_rate_in_labelpos": 0.4497560975609756,
+  "pv_LSlt-25_rate_in_labelneg": 0.076321915530429,
+  "pv_LSlt-25_rate_in_neg_not_mentioned": 0.10307927495086264,
+  "pv_LSlt-25_rate_in_neg_no": 0.05989793177544991,
+  "pv_LSlt-25_neg_with_E3_top10pct": 262
+ },
+ "confounder_only_auc": 0.69675052928208,
+ "fat_area_auc": 0.6496916329204272,
+ "sens_at_spec90_E3_late": 0.583974649162517,
+ "sens_at_spec90_E3_late+HU_GBM": 0.6319601629696695,
+ "ceiling": {
+  "a_hat_pos_noise_upper": 0.2756903576278859,
+  "b_hat_neg_noise": 0.02654789941667675,
+  "ceiling_noise_model": 0.8488808714777185,
+  "clean_subset_auc_E3": 0.9092926996843764,
+  "clean_subset_auc_best": 0.9316166561576599,
+  "ceiling_b_only": 0.9867260502916616,
+  "ceiling_a_half": 0.9178034608846901
+ },
+ "oof": {
+  "E0": 0.8029013027731334,
+  "E3_late": 0.8190240895702916,
+  "HU_liver_only_LR": 0.7147657415053861,
+  "HU_LS_phase_LR": 0.7838574657899505,
+  "HU_all_LR": 0.8086009461619981,
+  "HU_all_GBM": 0.8345493474942033,
+  "E0+HU_LR": 0.8179172761077603,
+  "E3_late+HU_LR": 0.8264093631697178,
+  "E3_late+HU_GBM": 0.8396081093384103,
+  "E3_late_LSconcat+HU_GBM": 0.8404791325352547,
+  "E3_late+E1all+HU_GBM": 0.8409398005749134
+ }
+}

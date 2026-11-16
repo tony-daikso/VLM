@@ -1,0 +1,27 @@
+{
+ "members": {
+  "e3bone10": [
+   "../outputs_fracture/bones/rerun/std/oof/oof_bone_E_ref__E3_late_s0.npz",
+   "../outputs_fracture/bones/rerun/std/oof/oof_bone_E_ref__E3_late_s1.npz",
+   "../outputs_fracture/bones/rerun/std/oof/oof_bone_E_ref__E3_late_s2.npz",
+   "../outputs_fracture/bones/rerun/std/oof/oof_bone_E_ref__E3_late_s3.npz",
+   "../outputs_fracture/bones/rerun/std/oof/oof_bone_E_ref__E3_late_s4.npz",
+   "../outputs_fracture/bones/rerun/std/oof/oof_bone_E_ref__E3_late_s5.npz",
+   "../outputs_fracture/bones/rerun/std/oof/oof_bone_E_ref__E3_late_s6.npz",
+   "../outputs_fracture/bones/rerun/std/oof/oof_bone_E_ref__E3_late_s7.npz",
+   "../outputs_fracture/bones/rerun/std/oof/oof_bone_E_ref__E3_late_s8.npz",
+   "../outputs_fracture/bones/rerun/std/oof/oof_bone_E_ref__E3_late_s9.npz"
+  ]
+ },
+ "feat_extra": [],
+ "e3": true,
+ "feat": true,
+ "stacker_cv": {
+  "gb": 0.8359976979547041,
+  "lr": 0.839301891380045
+ },
+ "stacker": "lr",
+ "n_train": 15057,
+ "n_val": 4946,
+ "val_auc": 0.825371532633085
+}

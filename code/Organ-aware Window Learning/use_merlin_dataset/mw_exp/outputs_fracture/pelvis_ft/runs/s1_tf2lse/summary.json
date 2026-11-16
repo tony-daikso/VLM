@@ -1,0 +1,43 @@
+{
+ "oof": 0.8161947882478549,
+ "oof_all_train": 0.8190791935496577,
+ "inner": {
+  "f0_s1": 0.8677282768777614,
+  "f1_s1": 0.8600169779286927,
+  "f2_s1": 0.8361477572559367,
+  "f3_s1": 0.9130548302872062,
+  "f4_s1": 0.8796526054590571
+ },
+ "args": {
+  "branch": "pelvis",
+  "labels": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/spine_ft/in/labels.csv",
+  "packs": [
+   "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/spine_ft/in/pack_a6.npz",
+   "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/spine_ft/in/pack_ct.npz"
+  ],
+  "out": "runs/s1_tf2lse",
+  "src": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/src",
+  "enc": "297",
+  "train_from": 2,
+  "pool": "lse",
+  "epochs": 8,
+  "seeds": 1,
+  "seed0": 1,
+  "bs": 8,
+  "lr": 0.0001,
+  "limit": 0,
+  "vram_gb": 20,
+  "threads": 4,
+  "tune": false,
+  "folds": "",
+  "all_train": false,
+  "target": "",
+  "wins": "base,bone,soft"
+ },
+ "n_train_rows": 4297,
+ "target": "t_pel",
+ "n_pos": 304,
+ "oof_overall_label_all_train": 0.6976348506960036,
+ "val_site": 0.8659443741846825,
+ "val_overall_label": 0.7344181479064923
+}

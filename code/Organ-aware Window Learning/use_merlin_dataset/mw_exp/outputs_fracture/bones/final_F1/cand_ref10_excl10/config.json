@@ -1,0 +1,20 @@
+{
+ "members": {
+  "ref10": [
+   "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/bones/final_F1/groups/ref__site_max__mean__all3.npz"
+  ],
+  "excl10": [
+   "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/bones/final_F1/groups/excl_amb__site_max__mean__all3.npz"
+  ]
+ },
+ "e3": true,
+ "feat": true,
+ "stacker_cv": {
+  "gb": 0.828530059313357,
+  "lr": 0.8331731865258969
+ },
+ "stacker": "lr",
+ "n_train": 15057,
+ "n_val": 4946,
+ "val_auc": 0.8202865894244872
+}

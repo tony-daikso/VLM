@@ -1,0 +1,17 @@
+{
+ "runs": [
+  "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/push90/prod/f_a6",
+  "prod/f_a6_s5",
+  "prod/f_w2"
+ ],
+ "col": "ft_side",
+ "per_run_oof": {
+  "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/outputs_fracture/push90/prod/f_a6": 0.8995916896219446,
+  "prod/f_a6_s5": 0.9016268766957426,
+  "prod/f_w2": 0.8886319937121534
+ },
+ "oof_all": 0.9025804150156381,
+ "oof_overall_fx": 0.7533973130311962,
+ "n_train": 15053,
+ "n_val": 4956
+}

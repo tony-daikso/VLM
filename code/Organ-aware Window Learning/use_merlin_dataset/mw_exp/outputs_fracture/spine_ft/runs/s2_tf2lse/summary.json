@@ -1,0 +1,43 @@
+{
+ "oof": 0.9255152561632,
+ "oof_all_train": 0.9251253402409075,
+ "inner": {
+  "f0_s2": 0.9259034928326266,
+  "f1_s2": 0.9256634042982546,
+  "f2_s2": 0.9437512680056808,
+  "f3_s2": 0.9570639187574671,
+  "f4_s2": 0.9253341372726358
+ },
+ "args": {
+  "branch": "spine",
+  "labels": "in/labels.csv",
+  "packs": [
+   "in/pack_a6.npz",
+   "in/pack_ct.npz"
+  ],
+  "out": "runs/s2_tf2lse",
+  "src": "/home/advantech/Desktop/Tony/VLM/OWL/mw_exp/src",
+  "enc": "297",
+  "train_from": 2,
+  "pool": "lse",
+  "epochs": 8,
+  "seeds": 1,
+  "seed0": 2,
+  "bs": 8,
+  "lr": 0.0001,
+  "limit": 0,
+  "vram_gb": 20,
+  "threads": 4,
+  "tune": false,
+  "folds": "",
+  "all_train": false,
+  "target": "",
+  "wins": "base,bone,soft"
+ },
+ "n_train_rows": 5010,
+ "target": "t_vert",
+ "n_pos": 1011,
+ "oof_overall_label_all_train": 0.8174884768980211,
+ "val_site": 0.9277759913348115,
+ "val_overall_label": 0.8208773580590569
+}

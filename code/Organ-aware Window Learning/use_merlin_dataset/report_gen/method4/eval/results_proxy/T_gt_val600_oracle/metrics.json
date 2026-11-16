@@ -1,0 +1,1889 @@
+{
+ "name": "T_gt_val600_oracle",
+ "gen_file": "gen_f/T_gt_val600_oracle.jsonl",
+ "split": "val",
+ "n_cases": 600,
+ "dropped": {},
+ "time": "2026-11-11 14:51",
+ "qwen": {
+  "prompt_md5": "0162082769c4263823958d6cc6df7ec9",
+  "run_disease14_md5": "51a44dc38f23b5c36513513c29fb7bd0",
+  "url": "none://proxy",
+  "model_tag": "Qwen3.8-27B-FP8",
+  "max_tokens": 6000,
+  "temperature": 0,
+  "thinking": false,
+  "n_extracted_ok": 600,
+  "n_failed_or_unlabelled": 0,
+  "note": "PROXY: categories from targets/mt_lib.py rules, no Qwen"
+ },
+ "presence": [
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "hepatic_steatosis",
+   "疾病": "脂肪肝",
+   "N": 596,
+   "n_pos": 92,
+   "TP": 92,
+   "FP": 0,
+   "FN": 0,
+   "TN": 504,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "hepatic_steatosis",
+   "疾病": "脂肪肝",
+   "N": 596,
+   "n_pos": 92,
+   "TP": 92,
+   "FP": 0,
+   "FN": 0,
+   "TN": 504,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "surgically_absent_gallbladder",
+   "疾病": "膽囊切除術後",
+   "N": 598,
+   "n_pos": 160,
+   "TP": 160,
+   "FP": 0,
+   "FN": 0,
+   "TN": 438,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "surgically_absent_gallbladder",
+   "疾病": "膽囊切除術後",
+   "N": 598,
+   "n_pos": 160,
+   "TP": 160,
+   "FP": 0,
+   "FN": 0,
+   "TN": 438,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "splenomegaly",
+   "疾病": "脾腫大",
+   "N": 593,
+   "n_pos": 76,
+   "TP": 74,
+   "FP": 0,
+   "FN": 2,
+   "TN": 517,
+   "sens": 0.9736842105263158,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9866666666666667
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "splenomegaly",
+   "疾病": "脾腫大",
+   "N": 593,
+   "n_pos": 76,
+   "TP": 74,
+   "FP": 0,
+   "FN": 2,
+   "TN": 517,
+   "sens": 0.9736842105263158,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9866666666666667
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "hydronephrosis",
+   "疾病": "腎水腫",
+   "N": 598,
+   "n_pos": 70,
+   "TP": 70,
+   "FP": 0,
+   "FN": 0,
+   "TN": 528,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "hydronephrosis",
+   "疾病": "腎水腫",
+   "N": 598,
+   "n_pos": 70,
+   "TP": 70,
+   "FP": 0,
+   "FN": 0,
+   "TN": 528,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "abdominal_aortic_aneurysm",
+   "疾病": "腹主動脈瘤",
+   "N": 600,
+   "n_pos": 30,
+   "TP": 24,
+   "FP": 0,
+   "FN": 6,
+   "TN": 570,
+   "sens": 0.8,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.8888888888888888
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "abdominal_aortic_aneurysm",
+   "疾病": "腹主動脈瘤",
+   "N": 600,
+   "n_pos": 30,
+   "TP": 24,
+   "FP": 0,
+   "FN": 6,
+   "TN": 570,
+   "sens": 0.8,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.8888888888888888
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "atherosclerosis",
+   "疾病": "動脈粥狀硬化",
+   "N": 598,
+   "n_pos": 237,
+   "TP": 234,
+   "FP": 0,
+   "FN": 3,
+   "TN": 361,
+   "sens": 0.9873417721518988,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9936305732484076
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "atherosclerosis",
+   "疾病": "動脈粥狀硬化",
+   "N": 598,
+   "n_pos": 237,
+   "TP": 234,
+   "FP": 0,
+   "FN": 3,
+   "TN": 361,
+   "sens": 0.9873417721518988,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9936305732484076
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "osteopenia",
+   "疾病": "骨質減少",
+   "N": 598,
+   "n_pos": 56,
+   "TP": 55,
+   "FP": 0,
+   "FN": 1,
+   "TN": 542,
+   "sens": 0.9821428571428571,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.990990990990991
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "osteopenia",
+   "疾病": "骨質減少",
+   "N": 598,
+   "n_pos": 56,
+   "TP": 55,
+   "FP": 0,
+   "FN": 1,
+   "TN": 542,
+   "sens": 0.9821428571428571,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.990990990990991
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "bowel_obstruction",
+   "疾病": "腸阻塞",
+   "N": 588,
+   "n_pos": 76,
+   "TP": 75,
+   "FP": 0,
+   "FN": 1,
+   "TN": 512,
+   "sens": 0.9868421052631579,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9933774834437086
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "bowel_obstruction",
+   "疾病": "腸阻塞",
+   "N": 588,
+   "n_pos": 76,
+   "TP": 75,
+   "FP": 0,
+   "FN": 1,
+   "TN": 512,
+   "sens": 0.9868421052631579,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9933774834437086
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "appendicitis",
+   "疾病": "闌尾炎",
+   "N": 593,
+   "n_pos": 36,
+   "TP": 36,
+   "FP": 0,
+   "FN": 0,
+   "TN": 557,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "appendicitis",
+   "疾病": "闌尾炎",
+   "N": 593,
+   "n_pos": 36,
+   "TP": 36,
+   "FP": 0,
+   "FN": 0,
+   "TN": 557,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "ascites",
+   "疾病": "腹水",
+   "N": 587,
+   "n_pos": 155,
+   "TP": 78,
+   "FP": 0,
+   "FN": 77,
+   "TN": 432,
+   "sens": 0.5032258064516129,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.6695278969957081
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "ascites",
+   "疾病": "腹水",
+   "N": 587,
+   "n_pos": 155,
+   "TP": 78,
+   "FP": 0,
+   "FN": 77,
+   "TN": 432,
+   "sens": 0.5032258064516129,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.6695278969957081
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "free_air",
+   "疾病": "腹腔游離氣體",
+   "N": 592,
+   "n_pos": 56,
+   "TP": 56,
+   "FP": 0,
+   "FN": 0,
+   "TN": 536,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "free_air",
+   "疾病": "腹腔游離氣體",
+   "N": 592,
+   "n_pos": 56,
+   "TP": 56,
+   "FP": 0,
+   "FN": 0,
+   "TN": 536,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "gallstones",
+   "疾病": "膽結石",
+   "N": 592,
+   "n_pos": 82,
+   "TP": 80,
+   "FP": 0,
+   "FN": 2,
+   "TN": 510,
+   "sens": 0.975609756097561,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9876543209876543
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "gallstones",
+   "疾病": "膽結石",
+   "N": 592,
+   "n_pos": 82,
+   "TP": 80,
+   "FP": 0,
+   "FN": 2,
+   "TN": 510,
+   "sens": 0.975609756097561,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9876543209876543
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "biliary_ductal_dilation",
+   "疾病": "膽管擴張",
+   "N": 590,
+   "n_pos": 96,
+   "TP": 96,
+   "FP": 0,
+   "FN": 0,
+   "TN": 494,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "biliary_ductal_dilation",
+   "疾病": "膽管擴張",
+   "N": 590,
+   "n_pos": 96,
+   "TP": 96,
+   "FP": 0,
+   "FN": 0,
+   "TN": 494,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "fracture",
+   "疾病": "骨折",
+   "N": 588,
+   "n_pos": 103,
+   "TP": 102,
+   "FP": 0,
+   "FN": 1,
+   "TN": 485,
+   "sens": 0.9902912621359223,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9951219512195122
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "fracture",
+   "疾病": "骨折",
+   "N": 588,
+   "n_pos": 103,
+   "TP": 102,
+   "FP": 0,
+   "FN": 1,
+   "TN": 485,
+   "sens": 0.9902912621359223,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9951219512195122
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "ALL_micro",
+   "疾病": "合計（micro）",
+   "N": 8311,
+   "n_pos": 1325,
+   "TP": 1232,
+   "FP": 0,
+   "FN": 93,
+   "TN": 6986,
+   "sens": 0.929811320754717,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9636292530308955
+  },
+  {
+   "definition": "owl",
+   "mode": "strict",
+   "disease": "ALL_macro",
+   "疾病": "平均（macro）",
+   "sens": 0.9427955549835233,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9647041980315384
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "ALL_micro",
+   "疾病": "合計（micro）",
+   "N": 8311,
+   "n_pos": 1325,
+   "TP": 1232,
+   "FP": 0,
+   "FN": 93,
+   "TN": 6986,
+   "sens": 0.929811320754717,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9636292530308955
+  },
+  {
+   "definition": "owl",
+   "mode": "lenient",
+   "disease": "ALL_macro",
+   "疾病": "平均（macro）",
+   "sens": 0.9427955549835233,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9647041980315384
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "hepatic_steatosis",
+   "疾病": "脂肪肝",
+   "N": 381,
+   "n_pos": 92,
+   "TP": 92,
+   "FP": 0,
+   "FN": 0,
+   "TN": 289,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "hepatic_steatosis",
+   "疾病": "脂肪肝",
+   "N": 381,
+   "n_pos": 92,
+   "TP": 92,
+   "FP": 0,
+   "FN": 0,
+   "TN": 289,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "surgically_absent_gallbladder",
+   "疾病": "膽囊切除術後",
+   "N": 591,
+   "n_pos": 160,
+   "TP": 160,
+   "FP": 0,
+   "FN": 0,
+   "TN": 431,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "surgically_absent_gallbladder",
+   "疾病": "膽囊切除術後",
+   "N": 591,
+   "n_pos": 160,
+   "TP": 160,
+   "FP": 0,
+   "FN": 0,
+   "TN": 431,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "splenomegaly",
+   "疾病": "脾腫大",
+   "N": 555,
+   "n_pos": 76,
+   "TP": 74,
+   "FP": 0,
+   "FN": 2,
+   "TN": 479,
+   "sens": 0.9736842105263158,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9866666666666667
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "splenomegaly",
+   "疾病": "脾腫大",
+   "N": 555,
+   "n_pos": 76,
+   "TP": 74,
+   "FP": 0,
+   "FN": 2,
+   "TN": 479,
+   "sens": 0.9736842105263158,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9866666666666667
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "hydronephrosis",
+   "疾病": "腎水腫",
+   "N": 592,
+   "n_pos": 70,
+   "TP": 70,
+   "FP": 0,
+   "FN": 0,
+   "TN": 522,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "hydronephrosis",
+   "疾病": "腎水腫",
+   "N": 592,
+   "n_pos": 70,
+   "TP": 70,
+   "FP": 0,
+   "FN": 0,
+   "TN": 522,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "abdominal_aortic_aneurysm",
+   "疾病": "腹主動脈瘤",
+   "N": 321,
+   "n_pos": 30,
+   "TP": 24,
+   "FP": 0,
+   "FN": 6,
+   "TN": 291,
+   "sens": 0.8,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.8888888888888888
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "abdominal_aortic_aneurysm",
+   "疾病": "腹主動脈瘤",
+   "N": 321,
+   "n_pos": 30,
+   "TP": 24,
+   "FP": 0,
+   "FN": 6,
+   "TN": 291,
+   "sens": 0.8,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.8888888888888888
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "atherosclerosis",
+   "疾病": "動脈粥狀硬化",
+   "N": 248,
+   "n_pos": 237,
+   "TP": 234,
+   "FP": 0,
+   "FN": 3,
+   "TN": 11,
+   "sens": 0.9873417721518988,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9936305732484076
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "atherosclerosis",
+   "疾病": "動脈粥狀硬化",
+   "N": 248,
+   "n_pos": 237,
+   "TP": 234,
+   "FP": 0,
+   "FN": 3,
+   "TN": 11,
+   "sens": 0.9873417721518988,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9936305732484076
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "osteopenia",
+   "疾病": "骨質減少",
+   "N": 59,
+   "n_pos": 56,
+   "TP": 55,
+   "FP": 0,
+   "FN": 1,
+   "TN": 3,
+   "sens": 0.9821428571428571,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.990990990990991
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "osteopenia",
+   "疾病": "骨質減少",
+   "N": 59,
+   "n_pos": 56,
+   "TP": 55,
+   "FP": 0,
+   "FN": 1,
+   "TN": 3,
+   "sens": 0.9821428571428571,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.990990990990991
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "bowel_obstruction",
+   "疾病": "腸阻塞",
+   "N": 534,
+   "n_pos": 76,
+   "TP": 75,
+   "FP": 0,
+   "FN": 1,
+   "TN": 458,
+   "sens": 0.9868421052631579,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9933774834437086
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "bowel_obstruction",
+   "疾病": "腸阻塞",
+   "N": 534,
+   "n_pos": 76,
+   "TP": 75,
+   "FP": 0,
+   "FN": 1,
+   "TN": 458,
+   "sens": 0.9868421052631579,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9933774834437086
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "appendicitis",
+   "疾病": "闌尾炎",
+   "N": 282,
+   "n_pos": 36,
+   "TP": 36,
+   "FP": 0,
+   "FN": 0,
+   "TN": 246,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "appendicitis",
+   "疾病": "闌尾炎",
+   "N": 282,
+   "n_pos": 36,
+   "TP": 36,
+   "FP": 0,
+   "FN": 0,
+   "TN": 246,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "ascites",
+   "疾病": "腹水",
+   "N": 561,
+   "n_pos": 155,
+   "TP": 78,
+   "FP": 0,
+   "FN": 77,
+   "TN": 406,
+   "sens": 0.5032258064516129,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.6695278969957081
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "ascites",
+   "疾病": "腹水",
+   "N": 561,
+   "n_pos": 155,
+   "TP": 78,
+   "FP": 0,
+   "FN": 77,
+   "TN": 406,
+   "sens": 0.5032258064516129,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.6695278969957081
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "free_air",
+   "疾病": "腹腔游離氣體",
+   "N": 357,
+   "n_pos": 56,
+   "TP": 56,
+   "FP": 0,
+   "FN": 0,
+   "TN": 301,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "free_air",
+   "疾病": "腹腔游離氣體",
+   "N": 357,
+   "n_pos": 56,
+   "TP": 56,
+   "FP": 0,
+   "FN": 0,
+   "TN": 301,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "gallstones",
+   "疾病": "膽結石",
+   "N": 562,
+   "n_pos": 82,
+   "TP": 80,
+   "FP": 0,
+   "FN": 2,
+   "TN": 480,
+   "sens": 0.975609756097561,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9876543209876543
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "gallstones",
+   "疾病": "膽結石",
+   "N": 562,
+   "n_pos": 82,
+   "TP": 80,
+   "FP": 0,
+   "FN": 2,
+   "TN": 480,
+   "sens": 0.975609756097561,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9876543209876543
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "biliary_ductal_dilation",
+   "疾病": "膽管擴張",
+   "N": 515,
+   "n_pos": 96,
+   "TP": 96,
+   "FP": 0,
+   "FN": 0,
+   "TN": 419,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "biliary_ductal_dilation",
+   "疾病": "膽管擴張",
+   "N": 515,
+   "n_pos": 96,
+   "TP": 96,
+   "FP": 0,
+   "FN": 0,
+   "TN": 419,
+   "sens": 1.0,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 1.0
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "fracture",
+   "疾病": "骨折",
+   "N": 555,
+   "n_pos": 103,
+   "TP": 102,
+   "FP": 0,
+   "FN": 1,
+   "TN": 452,
+   "sens": 0.9902912621359223,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9951219512195122
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "fracture",
+   "疾病": "骨折",
+   "N": 555,
+   "n_pos": 103,
+   "TP": 102,
+   "FP": 0,
+   "FN": 1,
+   "TN": 452,
+   "sens": 0.9902912621359223,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9951219512195122
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "ALL_micro",
+   "疾病": "合計（micro）",
+   "N": 6113,
+   "n_pos": 1325,
+   "TP": 1232,
+   "FP": 0,
+   "FN": 93,
+   "TN": 4788,
+   "sens": 0.929811320754717,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9636292530308955
+  },
+  {
+   "definition": "B",
+   "mode": "strict",
+   "disease": "ALL_macro",
+   "疾病": "平均（macro）",
+   "sens": 0.9427955549835233,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9647041980315384
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "ALL_micro",
+   "疾病": "合計（micro）",
+   "N": 6113,
+   "n_pos": 1325,
+   "TP": 1232,
+   "FP": 0,
+   "FN": 93,
+   "TN": 4788,
+   "sens": 0.929811320754717,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9636292530308955
+  },
+  {
+   "definition": "B",
+   "mode": "lenient",
+   "disease": "ALL_macro",
+   "疾病": "平均（macro）",
+   "sens": 0.9427955549835233,
+   "spec": 1.0,
+   "PPV": 1.0,
+   "F1": 0.9647041980315384
+  }
+ ],
+ "critical": [
+  {
+   "disease": "hepatic_steatosis",
+   "疾病": "脂肪肝",
+   "ref_pos": 92,
+   "critical": 0,
+   "critical_rate": 0.0,
+   "omitted": 0,
+   "omission_rate": 0.0
+  },
+  {
+   "disease": "surgically_absent_gallbladder",
+   "疾病": "膽囊切除術後",
+   "ref_pos": 160,
+   "critical": 0,
+   "critical_rate": 0.0,
+   "omitted": 0,
+   "omission_rate": 0.0
+  },
+  {
+   "disease": "splenomegaly",
+   "疾病": "脾腫大",
+   "ref_pos": 76,
+   "critical": 0,
+   "critical_rate": 0.0,
+   "omitted": 2,
+   "omission_rate": 0.02631578947368421
+  },
+  {
+   "disease": "hydronephrosis",
+   "疾病": "腎水腫",
+   "ref_pos": 70,
+   "critical": 0,
+   "critical_rate": 0.0,
+   "omitted": 0,
+   "omission_rate": 0.0
+  },
+  {
+   "disease": "abdominal_aortic_aneurysm",
+   "疾病": "腹主動脈瘤",
+   "ref_pos": 30,
+   "critical": 6,
+   "critical_rate": 0.2,
+   "omitted": 0,
+   "omission_rate": 0.0
+  },
+  {
+   "disease": "atherosclerosis",
+   "疾病": "動脈粥狀硬化",
+   "ref_pos": 237,
+   "critical": 0,
+   "critical_rate": 0.0,
+   "omitted": 3,
+   "omission_rate": 0.012658227848101266
+  },
+  {
+   "disease": "osteopenia",
+   "疾病": "骨質減少",
+   "ref_pos": 56,
+   "critical": 0,
+   "critical_rate": 0.0,
+   "omitted": 1,
+   "omission_rate": 0.017857142857142856
+  },
+  {
+   "disease": "bowel_obstruction",
+   "疾病": "腸阻塞",
+   "ref_pos": 76,
+   "critical": 1,
+   "critical_rate": 0.013157894736842105,
+   "omitted": 0,
+   "omission_rate": 0.0
+  },
+  {
+   "disease": "appendicitis",
+   "疾病": "闌尾炎",
+   "ref_pos": 36,
+   "critical": 0,
+   "critical_rate": 0.0,
+   "omitted": 0,
+   "omission_rate": 0.0
+  },
+  {
+   "disease": "ascites",
+   "疾病": "腹水",
+   "ref_pos": 155,
+   "critical": 76,
+   "critical_rate": 0.49032258064516127,
+   "omitted": 1,
+   "omission_rate": 0.0064516129032258064
+  },
+  {
+   "disease": "free_air",
+   "疾病": "腹腔游離氣體",
+   "ref_pos": 56,
+   "critical": 0,
+   "critical_rate": 0.0,
+   "omitted": 0,
+   "omission_rate": 0.0
+  },
+  {
+   "disease": "gallstones",
+   "疾病": "膽結石",
+   "ref_pos": 82,
+   "critical": 2,
+   "critical_rate": 0.024390243902439025,
+   "omitted": 0,
+   "omission_rate": 0.0
+  },
+  {
+   "disease": "biliary_ductal_dilation",
+   "疾病": "膽管擴張",
+   "ref_pos": 96,
+   "critical": 0,
+   "critical_rate": 0.0,
+   "omitted": 0,
+   "omission_rate": 0.0
+  },
+  {
+   "disease": "fracture",
+   "疾病": "骨折",
+   "ref_pos": 103,
+   "critical": 0,
+   "critical_rate": 0.0,
+   "omitted": 1,
+   "omission_rate": 0.009708737864077669
+  },
+  {
+   "disease": "ALL",
+   "疾病": "合計",
+   "ref_pos": 1325,
+   "critical": 85,
+   "critical_rate": 0.06415094339622641,
+   "omitted": 8,
+   "omission_rate": 0.0060377358490566035
+  }
+ ],
+ "category_agreement_6way": {
+  "hepatic_steatosis": 0.6416666666666667,
+  "surgically_absent_gallbladder": 0.985,
+  "splenomegaly": 0.9133333333333333,
+  "hydronephrosis": 0.96,
+  "abdominal_aortic_aneurysm": 0.73,
+  "atherosclerosis": 0.9716666666666667,
+  "osteopenia": 0.99,
+  "bowel_obstruction": 0.8116666666666666,
+  "appendicitis": 0.6166666666666667,
+  "ascites": 0.59,
+  "free_air": 0.4716666666666667,
+  "gallstones": 0.91,
+  "biliary_ductal_dilation": 0.8033333333333333,
+  "fracture": 0.4583333333333333
+ },
+ "category_agreement_6way_all": 0.7752380952380953,
+ "binary_agreement_owl": {
+  "hepatic_steatosis": 1.0,
+  "surgically_absent_gallbladder": 1.0,
+  "splenomegaly": 0.9966273187183811,
+  "hydronephrosis": 1.0,
+  "abdominal_aortic_aneurysm": 0.99,
+  "atherosclerosis": 0.9949832775919732,
+  "osteopenia": 0.9983277591973244,
+  "bowel_obstruction": 0.9982993197278912,
+  "appendicitis": 1.0,
+  "ascites": 0.868824531516184,
+  "free_air": 1.0,
+  "gallstones": 0.9966216216216216,
+  "biliary_ductal_dilation": 1.0,
+  "fracture": 0.9982993197278912
+ },
+ "attributes": [
+  {
+   "disease": "hydronephrosis",
+   "疾病": "腎水腫",
+   "field": "side",
+   "屬性": "側別",
+   "kind": "cat",
+   "both_pos": 70,
+   "ref_stated": 69,
+   "gen_stated": 69,
+   "acc": 0.36231884057971014,
+   "acc_if_stated": 0.36231884057971014,
+   "within": 0.36231884057971014,
+   "gen_only_stated": 1,
+   "gen_only_rate": 1.0
+  },
+  {
+   "disease": "hydronephrosis",
+   "疾病": "腎水腫",
+   "field": "grade",
+   "屬性": "程度",
+   "kind": "ord",
+   "both_pos": 70,
+   "ref_stated": 66,
+   "gen_stated": 66,
+   "acc": 0.6060606060606061,
+   "acc_if_stated": 0.6060606060606061,
+   "within": 0.8333333333333334,
+   "gen_only_stated": 4,
+   "gen_only_rate": 1.0
+  },
+  {
+   "disease": "hepatic_steatosis",
+   "疾病": "脂肪肝",
+   "field": "grade",
+   "屬性": "程度",
+   "kind": "ord",
+   "both_pos": 92,
+   "ref_stated": 22,
+   "gen_stated": 4,
+   "acc": 0.18181818181818182,
+   "acc_if_stated": 1.0,
+   "within": 0.18181818181818182,
+   "gen_only_stated": 3,
+   "gen_only_rate": 0.04285714285714286
+  },
+  {
+   "disease": "splenomegaly",
+   "疾病": "脾腫大",
+   "field": "length_cm",
+   "屬性": "脾臟長度(±1 cm)",
+   "kind": "num",
+   "both_pos": 74,
+   "ref_stated": 49,
+   "gen_stated": 37,
+   "acc": 0.5306122448979592,
+   "acc_if_stated": 0.7027027027027027,
+   "within": 0.5306122448979592,
+   "gen_only_stated": 13,
+   "gen_only_rate": 0.52
+  },
+  {
+   "disease": "abdominal_aortic_aneurysm",
+   "疾病": "腹主動脈瘤",
+   "field": "diameter_cm",
+   "屬性": "直徑(±0.3 cm)",
+   "kind": "num",
+   "both_pos": 24,
+   "ref_stated": 21,
+   "gen_stated": 21,
+   "acc": 0.7142857142857143,
+   "acc_if_stated": 0.7142857142857143,
+   "within": 0.7142857142857143,
+   "gen_only_stated": 3,
+   "gen_only_rate": 1.0
+  },
+  {
+   "disease": "abdominal_aortic_aneurysm",
+   "疾病": "腹主動脈瘤",
+   "field": "repaired",
+   "屬性": "已修補",
+   "kind": "cat",
+   "both_pos": 24,
+   "ref_stated": 24,
+   "gen_stated": 24,
+   "acc": 0.75,
+   "acc_if_stated": 0.75,
+   "within": 0.75,
+   "gen_only_stated": 0,
+   "gen_only_rate": NaN
+  },
+  {
+   "disease": "biliary_ductal_dilation",
+   "疾病": "膽管擴張",
+   "field": "site",
+   "屬性": "部位",
+   "kind": "cat",
+   "both_pos": 96,
+   "ref_stated": 94,
+   "gen_stated": 94,
+   "acc": 0.40425531914893614,
+   "acc_if_stated": 0.40425531914893614,
+   "within": 0.40425531914893614,
+   "gen_only_stated": 2,
+   "gen_only_rate": 1.0
+  },
+  {
+   "disease": "biliary_ductal_dilation",
+   "疾病": "膽管擴張",
+   "field": "cbd_mm",
+   "屬性": "總膽管徑(±2 mm)",
+   "kind": "num",
+   "both_pos": 96,
+   "ref_stated": 48,
+   "gen_stated": 0,
+   "acc": 0.0,
+   "acc_if_stated": NaN,
+   "within": 0.0,
+   "gen_only_stated": 0,
+   "gen_only_rate": 0.0
+  },
+  {
+   "disease": "ascites",
+   "疾病": "腹水",
+   "field": "amount",
+   "屬性": "量",
+   "kind": "ord",
+   "both_pos": 78,
+   "ref_stated": 74,
+   "gen_stated": 74,
+   "acc": 0.5,
+   "acc_if_stated": 0.5,
+   "within": 0.8108108108108109,
+   "gen_only_stated": 4,
+   "gen_only_rate": 1.0
+  },
+  {
+   "disease": "ascites",
+   "疾病": "腹水",
+   "field": "hemorrhagic",
+   "屬性": "出血性",
+   "kind": "cat",
+   "both_pos": 78,
+   "ref_stated": 33,
+   "gen_stated": 0,
+   "acc": 0.0,
+   "acc_if_stated": NaN,
+   "within": 0.0,
+   "gen_only_stated": 0,
+   "gen_only_rate": 0.0
+  },
+  {
+   "disease": "bowel_obstruction",
+   "疾病": "腸阻塞",
+   "field": "type",
+   "屬性": "類型(SBO/LBO)",
+   "kind": "cat",
+   "both_pos": 75,
+   "ref_stated": 75,
+   "gen_stated": 59,
+   "acc": 0.6133333333333333,
+   "acc_if_stated": 0.7796610169491526,
+   "within": 0.6133333333333333,
+   "gen_only_stated": 0,
+   "gen_only_rate": NaN
+  },
+  {
+   "disease": "appendicitis",
+   "疾病": "闌尾炎",
+   "field": "perforated",
+   "屬性": "穿孔",
+   "kind": "cat",
+   "both_pos": 36,
+   "ref_stated": 34,
+   "gen_stated": 0,
+   "acc": 0.0,
+   "acc_if_stated": NaN,
+   "within": 0.0,
+   "gen_only_stated": 0,
+   "gen_only_rate": 0.0
+  },
+  {
+   "disease": "appendicitis",
+   "疾病": "闌尾炎",
+   "field": "appendicolith",
+   "屬性": "糞石",
+   "kind": "cat",
+   "both_pos": 36,
+   "ref_stated": 15,
+   "gen_stated": 0,
+   "acc": 0.0,
+   "acc_if_stated": NaN,
+   "within": 0.0,
+   "gen_only_stated": 0,
+   "gen_only_rate": 0.0
+  },
+  {
+   "disease": "free_air",
+   "疾病": "腹腔游離氣體",
+   "field": "postoperative",
+   "屬性": "術後",
+   "kind": "cat",
+   "both_pos": 56,
+   "ref_stated": 50,
+   "gen_stated": 28,
+   "acc": 0.46,
+   "acc_if_stated": 0.8214285714285714,
+   "within": 0.46,
+   "gen_only_stated": 1,
+   "gen_only_rate": 0.16666666666666666
+  },
+  {
+   "disease": "gallstones",
+   "疾病": "膽結石",
+   "field": "calcified",
+   "屬性": "鈣化",
+   "kind": "cat",
+   "both_pos": 80,
+   "ref_stated": 14,
+   "gen_stated": 0,
+   "acc": 0.0,
+   "acc_if_stated": NaN,
+   "within": 0.0,
+   "gen_only_stated": 0,
+   "gen_only_rate": 0.0
+  },
+  {
+   "disease": "atherosclerosis",
+   "疾病": "動脈粥狀硬化",
+   "field": "grade",
+   "屬性": "程度",
+   "kind": "ord",
+   "both_pos": 234,
+   "ref_stated": 82,
+   "gen_stated": 7,
+   "acc": 0.04878048780487805,
+   "acc_if_stated": 0.5714285714285714,
+   "within": 0.08536585365853659,
+   "gen_only_stated": 3,
+   "gen_only_rate": 0.019736842105263157
+  },
+  {
+   "disease": "atherosclerosis",
+   "疾病": "動脈粥狀硬化",
+   "field": "aortoiliac",
+   "屬性": "主髂動脈",
+   "kind": "cat",
+   "both_pos": 234,
+   "ref_stated": 109,
+   "gen_stated": 29,
+   "acc": 0.26605504587155965,
+   "acc_if_stated": 1.0,
+   "within": 0.26605504587155965,
+   "gen_only_stated": 17,
+   "gen_only_rate": 0.136
+  },
+  {
+   "disease": "fracture",
+   "疾病": "骨折",
+   "field": "sites",
+   "屬性": "骨折部位",
+   "kind": "set",
+   "both_pos": 102,
+   "ref_stated": 102,
+   "gen_stated": 85,
+   "acc": 0.22549019607843138,
+   "acc_if_stated": 0.27058823529411763,
+   "within": 0.35294117647058826,
+   "gen_only_stated": 0,
+   "gen_only_rate": NaN
+  },
+  {
+   "disease": "fracture",
+   "疾病": "骨折",
+   "field": "vertebral_compression",
+   "屬性": "椎體壓迫性",
+   "kind": "cat",
+   "both_pos": 102,
+   "ref_stated": 101,
+   "gen_stated": 84,
+   "acc": 0.42574257425742573,
+   "acc_if_stated": 0.5119047619047619,
+   "within": 0.42574257425742573,
+   "gen_only_stated": 1,
+   "gen_only_rate": 1.0
+  },
+  {
+   "disease": "fracture",
+   "疾病": "骨折",
+   "field": "acute",
+   "屬性": "急性/陳舊",
+   "kind": "cat",
+   "both_pos": 102,
+   "ref_stated": 80,
+   "gen_stated": 34,
+   "acc": 0.275,
+   "acc_if_stated": 0.6470588235294118,
+   "within": 0.275,
+   "gen_only_stated": 8,
+   "gen_only_rate": 0.36363636363636365
+  },
+  {
+   "disease": "fracture",
+   "疾病": "骨折",
+   "field": "levels",
+   "屬性": "椎體節段",
+   "kind": "levels",
+   "both_pos": 102,
+   "ref_stated": 68,
+   "gen_stated": 44,
+   "acc": 0.07352941176470588,
+   "acc_if_stated": 0.11363636363636363,
+   "within": 0.19117647058823528,
+   "gen_only_stated": 21,
+   "gen_only_rate": 0.6176470588235294
+  }
+ ],
+ "cue_test": {
+  "cue_log": "gen_f/T_gt_val600_oracle.cues.jsonl",
+  "p_pos2neg": 0.0,
+  "p_neg2pos": 0.0,
+  "seed": 20261109,
+  "n_flips": {
+   "pos2neg": 0,
+   "neg2pos": 0
+  },
+  "cue_gt_md5": "39a022ec2351be9c3646a0c8ff09187b",
+  "rows": [
+   {
+    "disease": "hepatic_steatosis",
+    "疾病": "脂肪肝（分類器較弱）",
+    "weak_clf_auroc": ".832",
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "surgically_absent_gallbladder",
+    "疾病": "膽囊切除術後",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "splenomegaly",
+    "疾病": "脾腫大",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "hydronephrosis",
+    "疾病": "腎水腫",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "abdominal_aortic_aneurysm",
+    "疾病": "腹主動脈瘤",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "atherosclerosis",
+    "疾病": "動脈粥狀硬化",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "osteopenia",
+    "疾病": "骨質減少",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "bowel_obstruction",
+    "疾病": "腸阻塞",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "appendicitis",
+    "疾病": "闌尾炎",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "ascites",
+    "疾病": "腹水",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "free_air",
+    "疾病": "腹腔游離氣體",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "gallstones",
+    "疾病": "膽結石（分類器較弱）",
+    "weak_clf_auroc": ".936／保守 .881",
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "biliary_ductal_dilation",
+    "疾病": "膽管擴張",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "fracture",
+    "疾病": "骨折（分類器較弱）",
+    "weak_clf_auroc": ".897",
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   },
+   {
+    "disease": "ALL",
+    "疾病": "合計",
+    "weak_clf_auroc": null,
+    "pos2neg": {
+     "rate": NaN
+    },
+    "neg2pos": {
+     "rate": NaN
+    },
+    "nat_fn": {
+     "rate": NaN
+    },
+    "nat_fp": {
+     "rate": NaN
+    }
+   }
+  ]
+ },
+ "style": {
+  "n_pairs": 600,
+  "n_no_target": 0,
+  "BLEU-1": 0.38881219882526163,
+  "BLEU-2": 0.31354146907161384,
+  "BLEU-3": 0.2650857623122071,
+  "BLEU-4": 0.22863141944534734,
+  "ROUGE-L": 0.4759801651457857,
+  "mean_words_gen": 52.72833333333333,
+  "mean_words_ref": 78.86666666666666,
+  "per_disease": [
+   {
+    "disease": "hepatic_steatosis",
+    "疾病": "脂肪肝",
+    "n": 292,
+    "BLEU-4": 0.42570489176494675,
+    "ROUGE-L": 0.7097519020066758
+   },
+   {
+    "disease": "surgically_absent_gallbladder",
+    "疾病": "膽囊切除術後",
+    "n": 574,
+    "BLEU-4": 0.34560113057121944,
+    "ROUGE-L": 0.7669778118359291
+   },
+   {
+    "disease": "splenomegaly",
+    "疾病": "脾腫大",
+    "n": 542,
+    "BLEU-4": 0.43788656725675795,
+    "ROUGE-L": 0.8194733331788046
+   },
+   {
+    "disease": "hydronephrosis",
+    "疾病": "腎水腫",
+    "n": 494,
+    "BLEU-4": 0.22461200329061864,
+    "ROUGE-L": 0.5036983788858853
+   },
+   {
+    "disease": "abdominal_aortic_aneurysm",
+    "疾病": "腹主動脈瘤",
+    "n": 171,
+    "BLEU-4": 0.2841817300295215,
+    "ROUGE-L": 0.6702520482136295
+   },
+   {
+    "disease": "atherosclerosis",
+    "疾病": "動脈粥狀硬化",
+    "n": 233,
+    "BLEU-4": 0.21564526310266513,
+    "ROUGE-L": 0.5534927088834286
+   },
+   {
+    "disease": "osteopenia",
+    "疾病": "骨質減少",
+    "n": 55,
+    "BLEU-4": 0.18948179747895086,
+    "ROUGE-L": 0.5446611202226175
+   },
+   {
+    "disease": "bowel_obstruction",
+    "疾病": "腸阻塞",
+    "n": 470,
+    "BLEU-4": 0.07426614921084847,
+    "ROUGE-L": 0.40183097665477385
+   },
+   {
+    "disease": "appendicitis",
+    "疾病": "闌尾炎",
+    "n": 73,
+    "BLEU-4": 0.0639616665905264,
+    "ROUGE-L": 0.4646523345952627
+   },
+   {
+    "disease": "ascites",
+    "疾病": "腹水",
+    "n": 508,
+    "BLEU-4": 0.2463124783149977,
+    "ROUGE-L": 0.6482396698754338
+   },
+   {
+    "disease": "free_air",
+    "疾病": "腹腔游離氣體",
+    "n": 73,
+    "BLEU-4": 0.05300110858608196,
+    "ROUGE-L": 0.33826866469868466
+   },
+   {
+    "disease": "gallstones",
+    "疾病": "膽結石",
+    "n": 519,
+    "BLEU-4": 0.4304361267836351,
+    "ROUGE-L": 0.8045025350585451
+   },
+   {
+    "disease": "biliary_ductal_dilation",
+    "疾病": "膽管擴張",
+    "n": 450,
+    "BLEU-4": 0.23769414349818554,
+    "ROUGE-L": 0.5354913484603381
+   },
+   {
+    "disease": "fracture",
+    "疾病": "骨折",
+    "n": 183,
+    "BLEU-4": 0.10359539997242655,
+    "ROUGE-L": 0.53376729890116
+   }
+  ]
+ },
+ "proxy": "mt_lib"
+}

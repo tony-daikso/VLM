@@ -1,0 +1,100 @@
+{
+ "n_train": 15053,
+ "n_pos": 1675,
+ "oof_auroc": 0.8870945615769262,
+ "fn_threshold_oof": 0.589113772742748,
+ "n_fn": 268,
+ "n_fp": 168,
+ "fn_category": {
+  "no": 240,
+  "not_mentioned": 28
+ },
+ "fp_category": {
+  "yes": 163,
+  "probably_yes": 5
+ },
+ "all_category": {
+  "no": 12685,
+  "yes": 1641,
+  "not_mentioned": 691,
+  "probably_yes": 34,
+  "probably_no": 2
+ },
+ "fn_patterns": {
+  "壓迫變形/高度減少（未稱骨折）": 14,
+  "Schmorl 結節": 16,
+  "陳舊/癒合骨折": 14,
+  "術後/骨水泥/內固定": 68,
+  "不確定措辭（possible/cannot exclude）": 3,
+  "FOV/ROI 外部位（上肢、胸骨、鎖骨、肩胛、頭頸、股骨幹以下）": 0,
+  "橫突/棘突/後方附件": 21,
+  "肋骨": 4,
+  "骨盆/薦椎/髖": 44,
+  "椎體": 96,
+  "報告未提及任何骨折相關字": 158
+ },
+ "fp_patterns": {
+  "壓迫變形/高度減少（未稱骨折）": 28,
+  "Schmorl 結節": 1,
+  "陳舊/癒合骨折": 49,
+  "術後/骨水泥/內固定": 16,
+  "不確定措辭（possible/cannot exclude）": 25,
+  "FOV/ROI 外部位（上肢、胸骨、鎖骨、肩胛、頭頸、股骨幹以下）": 4,
+  "橫突/棘突/後方附件": 51,
+  "肋骨": 54,
+  "骨盆/薦椎/髖": 49,
+  "椎體": 26,
+  "報告未提及任何骨折相關字": 12
+ },
+ "fp_sites": {
+  "vertebra": 56,
+  "rib": 44,
+  "pelvis": 19,
+  "other": 16,
+  "sacrum": 7,
+  "hip_femur": 7,
+  "rib;other": 6,
+  "sacrum;pelvis": 5,
+  "vertebra;rib": 2,
+  "pelvis;sacrum": 2,
+  "pelvis;hip_femur": 1,
+  "vertebra;pelvis": 1,
+  "pelvis;rib;sacrum": 1,
+  "pelvis;other": 1
+ },
+ "auroc_sensitivity": {
+  "全部": [
+   0.8870945615769262,
+   15053
+  ],
+  "去掉 probably_yes": [
+   0.888666386253218,
+   15019
+  ],
+  "去掉 probably_no": [
+   0.8871413714918233,
+   15051
+  ],
+  "去掉 probably_*": [
+   0.8887129285008266,
+   15017
+  ],
+  "去掉 not_mentioned 以外的陰性": [
+   0.8348955655874031,
+   2366
+  ]
+ },
+ "relabel_fn_cue_auroc": 0.8950558409479041,
+ "n_fn_cue": 81,
+ "drop_fp_outside_auroc": 0.9022746945879453,
+ "n_fp_outside": 55,
+ "pos_by_cat_auroc": {
+  "yes": 0.888666386253218,
+  "probably_yes": 0.8112309058770765
+ },
+ "neg_by_cat_auroc": {
+  "no": 0.8899873984433372,
+  "probably_no": 0.5740298507462687,
+  "not_mentioned": 0.8348955655874031
+ }
+}
