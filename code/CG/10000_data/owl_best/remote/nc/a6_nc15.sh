@@ -24,7 +24,7 @@ while [ ! -f $B/STOP15 ]; do
   comm -23 $D/round.txt <(ls $D/masks | sed 's/.nii.gz//' | sort) | sed 's/$/.nii.gz/' | rsync -a --files-from=- $CT:$CG/owl/nc/masks/ $D/masks/
   for k2 in v15 r15; do mkdir -p $B/nc15/$k2/claims; ls $B/nc15/$k2/claims | while read i; do [ -f $B/nc15/$k2/emb15/$i.npz ] || rm -f $B/nc15/$k2/claims/$i; done; done
   cd $SRC
-  for w in 0 1 2; do
+  for w in $(seq 0 $((${NW:-3}-1))); do
     OMP_NUM_THREADS=2 nice -n 5 $P vert15_full.py extract --ids $D/round.txt --out $B/nc15/v15 --mask-dirs $D/masks --ct-local $D/nifti15 --wid $w --threads 2 >> $B/nc15/v15_w$w.log 2>&1 &
     [ $RIBS = 1 ] && [ $w -lt 2 ] && OMP_NUM_THREADS=2 nice -n 5 $P rib15_full.py extract --ids $D/round.txt --out $B/nc15/r15 --mask-dirs $D/masks --ct-local $D/nifti15 --wid $w --threads 2 >> $B/nc15/r15_w$w.log 2>&1 &
   done; wait

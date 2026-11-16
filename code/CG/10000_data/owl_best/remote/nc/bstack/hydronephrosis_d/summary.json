@@ -1,0 +1,10 @@
+{
+ "finding": "hydronephrosis",
+ "selected": "REF\uff0b\u5168\u90e8\u55ae\u5143\u982d",
+ "cand": "GBM_lr.02_l15_m60_800",
+ "val_refit": 0.9565090190816935,
+ "val_stored": 0.9565090190816936,
+ "max_abs_diff": 8.881784197001252e-16,
+ "n_cg": 5944,
+ "cg_unit_head_missing": 0
+}

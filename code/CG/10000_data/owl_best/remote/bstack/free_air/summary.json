@@ -1,0 +1,10 @@
+{
+ "finding": "free_air",
+ "selected": "REF\uff0b\u5168\u90e8\u55ae\u5143\u982d",
+ "cand": "LR_C0.1",
+ "val_refit": 0.9117752576172067,
+ "val_stored": 0.9116844975875812,
+ "max_abs_diff": 0.45525902231338033,
+ "n_cg": 6970,
+ "cg_unit_head_missing": 0
+}

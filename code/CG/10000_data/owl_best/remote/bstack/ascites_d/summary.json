@@ -1,0 +1,10 @@
+{
+ "finding": "ascites",
+ "selected": "REF\uff0bU_org",
+ "cand": "LR_C0.1",
+ "val_refit": 0.915496214091671,
+ "val_stored": 0.915496214091671,
+ "max_abs_diff": 1.7763568394002505e-15,
+ "n_cg": 810,
+ "cg_unit_head_missing": 0
+}
