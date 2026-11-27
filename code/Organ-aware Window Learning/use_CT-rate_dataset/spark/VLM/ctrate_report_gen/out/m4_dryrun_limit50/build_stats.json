@@ -1,0 +1,40 @@
+{
+ "train": {
+  "rows": 50,
+  "written": 50,
+  "no_scores": 0,
+  "no_features": 0,
+  "empty_target": 0,
+  "target_words": {
+   "mean": 218.5,
+   "max": 451
+  }
+ },
+ "val": {
+  "rows": 50,
+  "written": 50,
+  "no_scores": 0,
+  "no_features": 0,
+  "empty_target": 0,
+  "target_words": {
+   "mean": 203.4,
+   "max": 604
+  }
+ },
+ "_args": {
+  "targets": [
+   "out/targets_train.jsonl",
+   "out/targets_dev.jsonl"
+  ],
+  "scores": [
+   "src/radar_organ_gate_oof_scores.csv",
+   "src/radar_organ_gate_dev_scores.csv"
+  ],
+  "manifest": "",
+  "feat_root": "/home/advantech/Desktop/Tony/VLM/ctrate_report_gen/features/",
+  "target_mode": "findings_full",
+  "drop_comparison": false,
+  "out": "out/m4_dryrun_limit50",
+  "limit": 50
+ }
+}

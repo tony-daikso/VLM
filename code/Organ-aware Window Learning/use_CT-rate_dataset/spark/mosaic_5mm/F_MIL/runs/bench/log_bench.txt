@@ -1,0 +1,3 @@
+[     0.6s] cohort hosts=spark: 13168 rows, 1880 with patches
+[    13.2s] BENCH bench: 12623 img/s train, 197.2 bags/s, est epoch (750 steps) 30 s; peak mem 0.76 GB
+[    14.8s] BENCH predict: 80.6 bags/s (128 inst)

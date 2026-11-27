@@ -1,0 +1,29 @@
+# all5mm (nano5): = config_full.yaml with nano5 paths; input = 5 mm-sim volumes (a5_gpu.py), masks = TS fast on that input.
+# output_dir/masks is a symlink to the existing TS masks (/media/daikso/Tony/A6000/ctrate_radar/masks); no segmentation is run.
+# emb/<window>/<id>.npz has the same format as Merlin outputs_final/emb.
+ct_dir: /media/daikso/CTDATA/CT-RATE/dataset   # not used by run_full.py (it resolves the nested path itself)
+labels_file: null
+split_file: /work/james128333/Tony/all5mm/lists/split_traindev.csv
+mask_source: totalsegmentator
+mask_dir: null
+ts_task: total
+ts_fast: true
+ts_model_dir: /work/james128333/Tony/all5mm/ts_home/nnunet/results/Dataset297_TotalSegmentator_total_3mm_1559subj/nnUNetTrainer_4000epochs_NoMirroring__nnUNetPlans__3d_fullres
+output_dir: /work/james128333/Tony/all5mm/out/owl
+subset_size: null
+device: cuda
+amp: true
+seed: 42
+
+organ_map_file: config/organ_map_chest.yaml
+windows_file: config/windows_chest.yaml
+finding_map_file: config/finding_organ_map_chest.yaml
+
+# patching / pooling (same as Merlin)
+stages_used: [1, 2, 3]
+min_organ_voxels: 100
+min_stage_weight: 1.0
+tile_overlap: 0.25
+pad_hu: -1024
+extract_tiles_per_batch: 1
+cudnn_benchmark: false

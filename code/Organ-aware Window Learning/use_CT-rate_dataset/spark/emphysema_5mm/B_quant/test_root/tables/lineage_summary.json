@@ -1,0 +1,15 @@
+{
+ "n": 366,
+ "img_npz_simT5": 0,
+ "img_legacy_niigz": 366,
+ "img_dirs": {
+  "/home/daikso_spark/Desktop/Tony/all5mm/vol5": 366
+ },
+ "mask_dirs": {
+  "/home/daikso_spark/Desktop/Tony/nod5/masks5": 366
+ },
+ "hosts": {
+  "spark": 366
+ },
+ "sec_median": 3.3
+}

@@ -1,0 +1,5 @@
+Spark GB10 GPU coordination (mosaic_5mm)
+2026-11-27 14:30:38 J1_seeds (seeds 3,4,5 of I2 fV1 recipe, cv+final, serial) has PRIORITY. ~1 h per seed, ETA ~3 h.
+Queue: ~/Desktop/Tony/mosaic_5mm/J1_seeds/src/j1_queue.sh ; status: J1_seeds/logs/queue.log
+Other jobs (J2 etc.): please wait until J1_seeds/logs/queue.log shows "all done" (or pgrep -f train.py is empty between J1 steps J1 will re-check).
+2026-11-27 14:35:39 J2_contrast (contrast-instance MIL pilot: arms jC, jW, 5-fold each, ~1 h/arm) queued BEHIND J1: J2_contrast/src/j2_queue.sh starts a fold only when j1_queue.sh is not running and no other non-root GPU process exists; pauses 120 s between folds. status: J2_contrast/logs/queue.log

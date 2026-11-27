@@ -1,0 +1,5 @@
+8c7ce5c0659c2367f4142b410229126a  runs/jC/fold0.pt
+b8c48bd3e3da30b5cfd19b881e21ced6  runs/jC/fold1.pt
+2ef463e1044d735c9e432b74d696923b  runs/jC/fold2.pt
+c1123b32c3ddfac5be31953f136282d7  runs/jC/fold3.pt
+4cea88471003b7af0b039853b4055af8  runs/jC/fold4.pt

@@ -1,0 +1,17 @@
+{
+ "channel_names": {
+  "0": "CT"
+ },
+ "labels": {
+  "background": 0,
+  "lung": 1,
+  "lung_nodule": 2
+ },
+ "numTraining": 2,
+ "file_ending": ".nii.gz",
+ "overwrite_image_reader_writer": "NibabelIOWithReorient",
+ "name": "Dataset951_CTRATE5mmNod",
+ "description": "CT-RATE train, TS lung crop (ft_cache C, 1.5 mm iso). image = simulated 5 mm (z boxcar 5 mm slabs, back to 1.5 mm); label = Dataset913 on the thin 1.5 mm crop: 1 lung (argmax bg/lung), 2 lung_nodule (P>.5)",
+ "reference": "det5mm on Spark; labels by TotalSegmentator 2.18.0 lung_nodules (Dataset913), no TTA",
+ "release": "0.1"
+}

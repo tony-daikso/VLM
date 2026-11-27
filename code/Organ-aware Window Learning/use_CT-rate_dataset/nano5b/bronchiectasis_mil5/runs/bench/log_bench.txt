@@ -1,0 +1,4 @@
+[     1.5s] loaded 800 cases from /work/u3254574/Tony/bronchiectasis_mil5/cases to CPU RAM in 1 s (4.2 GB)
+[     1.9s] moved to GPU
+[     4.3s] BENCH bench: 54780 img/s train, 428.0 bags/s, est epoch 1 s for 600 bags; mem 7.2 GB
+[     5.0s] BENCH predict: 82.7 bags/s (192 inst)

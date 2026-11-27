@@ -1,0 +1,4 @@
+[     2.5s] train: 21167 cohort rows, 21167 with patches, missing []
+[     4.1s] loaded 3000 cases to CPU RAM in 2 s (15.9 GB)
+[     7.3s] BENCH bench: 54047 img/s train, 422.2 bags/s, est epoch 5 s for 1934 bags; mem 2.7 GB
+[     8.6s] BENCH predict: 187.8 bags/s (192 inst)

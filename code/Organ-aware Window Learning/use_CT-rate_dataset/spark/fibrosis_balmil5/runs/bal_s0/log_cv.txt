@@ -1,0 +1,16 @@
+[     0.4s] cohort hosts=all: 23523 rows, 23523 with patches
+[    54.8s] fold0 {"epoch": 1, "train_loss_sampled": 0.6959, "epoch_sec": 48.3829, "img_per_s": 14550.5815, "val_loss_bal": 0.6888, "val_auc": 0.5581, "val_auc_bal": 0.5749, "pred_sec": 5.3944}
+[   106.6s] fold0 {"epoch": 2, "train_loss_sampled": 0.6955, "epoch_sec": 47.5416, "img_per_s": 14808.096, "val_loss_bal": 0.6846, "val_auc": 0.5877, "val_auc_bal": 0.5759, "pred_sec": 4.3263}
+[   158.6s] fold0 {"epoch": 3, "train_loss_sampled": 0.6941, "epoch_sec": 47.6674, "img_per_s": 14769.0068, "val_loss_bal": 0.7131, "val_auc": 0.6027, "val_auc_bal": 0.5655, "pred_sec": 4.3027}
+[   210.5s] fold0 {"epoch": 4, "train_loss_sampled": 0.6894, "epoch_sec": 47.5696, "img_per_s": 14799.3714, "val_loss_bal": 0.6828, "val_auc": 0.6193, "val_auc_bal": 0.6093, "pred_sec": 4.302}
+[   262.2s] fold0 {"epoch": 5, "train_loss_sampled": 0.6743, "epoch_sec": 47.4256, "img_per_s": 14844.2923, "val_loss_bal": 0.6773, "val_auc": 0.6353, "val_auc_bal": 0.6133, "pred_sec": 4.296}
+[   314.3s] fold0 {"epoch": 6, "train_loss_sampled": 0.6819, "epoch_sec": 47.8628, "img_per_s": 14708.7224, "val_loss_bal": 0.6671, "val_auc": 0.6493, "val_auc_bal": 0.6317, "pred_sec": 4.263}
+[   366.5s] fold0 {"epoch": 7, "train_loss_sampled": 0.6745, "epoch_sec": 47.8636, "img_per_s": 14708.4757, "val_loss_bal": 0.666, "val_auc": 0.6482, "val_auc_bal": 0.6371, "pred_sec": 4.2621}
+[   416.4s] fold0 {"epoch": 8, "train_loss_sampled": 0.6792, "epoch_sec": 45.6447, "img_per_s": 15423.4676, "val_loss_bal": 0.6613, "val_auc": 0.6584, "val_auc_bal": 0.6376, "pred_sec": 4.2509}
+[   465.5s] fold0 {"epoch": 9, "train_loss_sampled": 0.6626, "epoch_sec": 44.8993, "img_per_s": 15679.5179, "val_loss_bal": 0.6664, "val_auc": 0.6602, "val_auc_bal": 0.6368, "pred_sec": 4.2848}
+[   514.6s] fold0 {"epoch": 10, "train_loss_sampled": 0.638, "epoch_sec": 44.7587, "img_per_s": 15728.7931, "val_loss_bal": 0.6553, "val_auc": 0.6596, "val_auc_bal": 0.6462, "pred_sec": 4.2702}
+[   563.6s] fold0 {"epoch": 11, "train_loss_sampled": 0.6371, "epoch_sec": 44.8079, "img_per_s": 15711.5317, "val_loss_bal": 0.6559, "val_auc": 0.6609, "val_auc_bal": 0.6485, "pred_sec": 4.2678}
+[   613.2s] fold0 {"epoch": 12, "train_loss_sampled": 0.6439, "epoch_sec": 45.2316, "img_per_s": 15564.3532, "val_loss_bal": 0.6547, "val_auc": 0.6618, "val_auc_bal": 0.6494, "pred_sec": 4.275}
+[   624.2s] fold0 done best_epoch 12 fold AUROC 0.6574
+[   673.8s] fold1 {"epoch": 1, "train_loss_sampled": 0.6953, "epoch_sec": 44.7642, "img_per_s": 15726.8566, "val_loss_bal": 0.6895, "val_auc": 0.5695, "val_auc_bal": 0.5791, "pred_sec": 4.6248}
+[   722.9s] fold1 {"epoch": 2, "train_loss_sampled": 0.6903, "epoch_sec": 44.8811, "img_per_s": 15685.874, "val_loss_bal": 0.6959, "val_auc": 0.592, "val_auc_bal": 0.5945, "pred_sec": 4.2674}

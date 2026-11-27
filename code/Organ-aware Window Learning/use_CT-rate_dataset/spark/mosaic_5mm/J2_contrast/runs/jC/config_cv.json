@@ -1,0 +1,29 @@
+{
+ "mode": "cv",
+ "cfg": "jC",
+ "variant": "C",
+ "hosts": "spark",
+ "folds": "4",
+ "epochs": 12,
+ "draws": 6000,
+ "n_train": 64,
+ "bs": 8,
+ "lr": 0.0001,
+ "lr_head": 0.001,
+ "wd": 0.0001,
+ "drop": 0.25,
+ "seed": 0,
+ "io_threads": 8,
+ "pred_nb": 16,
+ "init": "torchvision ImageNet ResNet18 f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+ "patches_dir": "/home/daikso_spark/Desktop/Tony/mosaic_5mm/J2_contrast/work/patches_C",
+ "NI": 128,
+ "PS": 64,
+ "labels": "/home/daikso_spark/Desktop/Tony/CT-rate/label_v6_1/in/labels_disease18.csv",
+ "labels_md5": "9f639f477e75c686e84e176466bbe6a6",
+ "channels": [
+  "R fine 0.75mm slab k (=v1 ch0)",
+  "contrast C fine 0.75mm",
+  "contrast C coarse 2.0mm"
+ ]
+}
