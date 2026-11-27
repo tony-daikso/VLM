@@ -1,0 +1,8 @@
+{
+ "exp": "lin_gate",
+ "chosen": {
+  "wd": 0.0,
+  "epochs": 40
+ },
+ "note": "baseline 0 (radar_probe.py organ_gate); OOF / dev copied, test_locked = inference of model_full.pt"
+}

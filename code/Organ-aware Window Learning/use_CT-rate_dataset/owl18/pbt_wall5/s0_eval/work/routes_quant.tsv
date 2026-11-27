@@ -1,0 +1,5 @@
+#name	role	kind	path	variant	fused	primary	feat_regex
+定量 5mm GBM 堆疊（H·B＋定量・GBM 主）	s0	wide	/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/quant5_hb/oof_scores_thickening.csv;/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/quant5_hb/oof_scores_bronchiectasis.csv	H·B＋定量・GBM（主）;現行最佳 opt6＋定量・GBM（主）	1	1	
+定量 薄切 GBM 堆疊（同病例）	other	wide	/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/quantthin_hb/oof_scores_thickening.csv;/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/quantthin_hb/oof_scores_bronchiectasis.csv	H·B＋定量・GBM（主）;現行最佳 opt6＋定量・GBM（主）	1		
+定量 5mm 特徵 LR（compare 特徵路線）	other	feature	/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/quant5_hb/quant_features.csv				
+定量 薄切 特徵 LR（compare 特徵路線）	other	feature	/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/quantthin_hb/quant_features.csv				

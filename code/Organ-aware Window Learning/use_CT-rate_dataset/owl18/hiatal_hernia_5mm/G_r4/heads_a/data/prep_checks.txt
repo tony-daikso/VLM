@@ -1,0 +1,29 @@
+rows 23868 (train 21484, dev 2384); order = U5_opt6 data5mm/split_used.csv
+fold/age from A_baseline/baseline_scores.csv == split_used.csv (train folds, ages): OK
+labels_traindev.csv hiatal_hernia == baseline label: OK
+opt6_aux st_hiatal_hernia == owl18/labels_disease18_status.csv (v6) hiatal_hernia: OK
+status x label (train):
+  ('absent', 0): 9
+  ('absent', 1): 0
+  ('present', 0): 0
+  ('present', 1): 3011
+  ('probable', 0): 0
+  ('probable', 1): 2
+  ('unmentioned', 0): 18462
+  ('unmentioned', 1): 0
+status x label (dev):
+  ('present', 0): 0
+  ('present', 1): 353
+  ('unmentioned', 0): 2031
+  ('unmentioned', 1): 0
+kgroup (train):
+  Philips:YA: 10413
+  Siemens:Br40f: 3876
+  Siemens:Bl56f: 2320
+  PNMS:EA: 1727
+  Philips:A: 1247
+  Philips:B: 888
+  Siemens:Bl57d: 885
+  Siemens:other: 96
+  Philips:other: 19
+  PNMS:other: 13

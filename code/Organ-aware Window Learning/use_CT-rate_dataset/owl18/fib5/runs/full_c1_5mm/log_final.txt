@@ -1,0 +1,16 @@
+[     1.8s] train: 21167 cohort rows, 21167 with patches, missing []
+[    10.5s] loaded 21167 cases to CPU RAM in 9 s (112.4 GB)
+[    10.5s] best epochs [9, 12, 8, 12, 10] -> E* 10
+[    57.1s] final {"epoch": 1, "train_loss_sampled": 1.03372086458287, "epoch_sec": 46.32588815689087, "img_per_s": 52563.95714968691}
+[   102.3s] final {"epoch": 2, "train_loss_sampled": 1.034497016314733, "epoch_sec": 45.21922278404236, "img_per_s": 53850.37269723541}
+[   147.5s] final {"epoch": 3, "train_loss_sampled": 1.0183519645262573, "epoch_sec": 45.209903955459595, "img_per_s": 53861.47253042192}
+[   192.7s] final {"epoch": 4, "train_loss_sampled": 0.9809320940304611, "epoch_sec": 45.20981216430664, "img_per_s": 53861.58188736074}
+[   238.0s] final {"epoch": 5, "train_loss_sampled": 0.9998053095098269, "epoch_sec": 45.23048543930054, "img_per_s": 53836.96363966455}
+[   283.2s] final {"epoch": 6, "train_loss_sampled": 0.9785788695690996, "epoch_sec": 45.22469162940979, "img_per_s": 53843.86078193761}
+[   328.4s] final {"epoch": 7, "train_loss_sampled": 0.9687665289236327, "epoch_sec": 45.19644546508789, "img_per_s": 53877.51127200871}
+[   373.6s] final {"epoch": 8, "train_loss_sampled": 0.9542429694684885, "epoch_sec": 45.22508263587952, "img_per_s": 53843.395259340556}
+[   418.8s] final {"epoch": 9, "train_loss_sampled": 0.9636431422273991, "epoch_sec": 45.19632363319397, "img_per_s": 53877.6565050434}
+[   464.0s] final {"epoch": 10, "train_loss_sampled": 0.9287457743943748, "epoch_sec": 45.14854288101196, "img_per_s": 53934.67528769602}
+[   464.2s] dev: 2357 cohort rows, 2357 with patches, missing []
+[   465.9s] loaded 2357 cases to CPU RAM in 1 s (12.5 GB)
+[   470.3s] final done

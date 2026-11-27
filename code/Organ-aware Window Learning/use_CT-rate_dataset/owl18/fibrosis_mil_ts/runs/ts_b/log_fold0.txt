@@ -1,0 +1,100 @@
+[     1.3s] encoder {"n_avgpool_even": 5, "mean": -199105.703125, "std": 13220217.0, "clip": [-1024.0, 100.0], "stem_w_absmax_orig": 1.9698646068572998, "stem_w_absmax_reparam": 1.0, "alpha": 11941.692698932982, "stem_norm_eps": 1426.0402451574932, "pad_value": -353.4585464857651, "reparam_rel_err_fp64": 3.391207501976583e-13, "epoch_ckpt": 175, "trainer": "nnUNetTrainer_D5FT", "n_params": 90296576}
+[    21.5s] loaded 21166 cases to CPU RAM in 20 s (112.4 GB)
+[    21.5s] fold 0: train 13730 inner-val 1499 test(all fold-0) 4237  class counts train [9306, 3350, 1074]
+[   193.4s] fold0 ep1 step 200/17160 loss~1.0448 0.825 s/step
+[   282.5s] fold0 ep1 step 400/17160 loss~1.0663 0.635 s/step
+[   371.5s] fold0 ep1 step 600/17160 loss~1.0807 0.572 s/step
+[   460.5s] fold0 ep1 step 800/17160 loss~1.1000 0.540 s/step
+[   549.5s] fold0 ep1 step 1000/17160 loss~1.1036 0.521 s/step
+[   638.6s] fold0 ep1 step 1200/17160 loss~1.0957 0.508 s/step
+[   727.6s] fold0 ep1 step 1400/17160 loss~1.0924 0.499 s/step
+[   816.6s] fold0 ep1 step 1600/17160 loss~1.0898 0.493 s/step
+[   953.6s] fold0 {"epoch": 1, "train_loss_sampled": 1.0925, "val_loss": 1.109, "val_M1": 0.5614, "epoch_sec": 840.1629, "val_sec": 85.0471, "inst_per_s": 1045.74}
+[   991.2s] fold0 ep2 step 1800/17160 loss~1.0651 0.444 s/step
+[  1080.4s] fold0 ep2 step 2000/17160 loss~1.0535 0.445 s/step
+[  1169.9s] fold0 ep2 step 2200/17160 loss~1.0640 0.446 s/step
+[  1259.0s] fold0 ep2 step 2400/17160 loss~1.0851 0.446 s/step
+[  1348.2s] fold0 ep2 step 2600/17160 loss~1.0792 0.446 s/step
+[  1437.3s] fold0 ep2 step 2800/17160 loss~1.0793 0.446 s/step
+[  1526.4s] fold0 ep2 step 3000/17160 loss~1.0791 0.446 s/step
+[  1615.5s] fold0 ep2 step 3200/17160 loss~1.0905 0.446 s/step
+[  1704.6s] fold0 ep2 step 3400/17160 loss~1.0907 0.446 s/step
+[  1802.1s] fold0 {"epoch": 2, "train_loss_sampled": 1.0935, "val_loss": 1.1173, "val_M1": 0.5167, "epoch_sec": 765.1813, "val_sec": 82.8993, "inst_per_s": 1148.2142}
+[  1877.2s] fold0 ep3 step 3600/17160 loss~1.1405 0.444 s/step
+[  1966.2s] fold0 ep3 step 3800/17160 loss~1.0801 0.445 s/step
+[  2055.2s] fold0 ep3 step 4000/17160 loss~1.0656 0.445 s/step
+[  2144.3s] fold0 ep3 step 4200/17160 loss~1.0747 0.445 s/step
+[  2233.3s] fold0 ep3 step 4400/17160 loss~1.0732 0.445 s/step
+[  2322.3s] fold0 ep3 step 4600/17160 loss~1.0757 0.445 s/step
+[  2411.4s] fold0 ep3 step 4800/17160 loss~1.0791 0.445 s/step
+[  2500.4s] fold0 ep3 step 5000/17160 loss~1.0878 0.445 s/step
+[  2649.4s] fold0 {"epoch": 3, "train_loss_sampled": 1.0889, "val_loss": 1.1116, "val_M1": 0.4858, "epoch_sec": 764.0291, "val_sec": 82.8204, "inst_per_s": 1149.9458}
+[  2672.9s] fold0 ep4 step 5200/17160 loss~1.0980 0.441 s/step
+[  2761.8s] fold0 ep4 step 5400/17160 loss~1.0890 0.444 s/step
+[  2850.8s] fold0 ep4 step 5600/17160 loss~1.1005 0.444 s/step
+[  2939.8s] fold0 ep4 step 5800/17160 loss~1.0840 0.445 s/step
+[  3028.8s] fold0 ep4 step 6000/17160 loss~1.0746 0.445 s/step
+[  3118.1s] fold0 ep4 step 6200/17160 loss~1.0767 0.445 s/step
+[  3207.1s] fold0 ep4 step 6400/17160 loss~1.0850 0.445 s/step
+[  3296.1s] fold0 ep4 step 6600/17160 loss~1.0780 0.445 s/step
+[  3385.0s] fold0 ep4 step 6800/17160 loss~1.0784 0.445 s/step
+[  3496.6s] fold0 {"epoch": 4, "train_loss_sampled": 1.083, "val_loss": 1.127, "val_M1": 0.5267, "epoch_sec": 763.9045, "val_sec": 82.8307, "inst_per_s": 1150.1334}
+[  3557.3s] fold0 ep5 step 7000/17160 loss~1.0959 0.443 s/step
+[  3646.3s] fold0 ep5 step 7200/17160 loss~1.1187 0.444 s/step
+[  3735.2s] fold0 ep5 step 7400/17160 loss~1.1095 0.444 s/step
+[  3824.2s] fold0 ep5 step 7600/17160 loss~1.0988 0.445 s/step
+[  3913.2s] fold0 ep5 step 7800/17160 loss~1.1065 0.445 s/step
+[  4002.1s] fold0 ep5 step 8000/17160 loss~1.1175 0.445 s/step
+[  4091.1s] fold0 ep5 step 8200/17160 loss~1.1044 0.445 s/step
+[  4180.1s] fold0 ep5 step 8400/17160 loss~1.1089 0.445 s/step
+[  4343.3s] fold0 {"epoch": 5, "train_loss_sampled": 1.1103, "val_loss": 1.11, "val_M1": 0.491, "epoch_sec": 763.4938, "val_sec": 82.8302, "inst_per_s": 1150.752}
+[  4352.4s] fold0 ep6 step 8600/17160 loss~1.1634 0.434 s/step
+[  4441.4s] fold0 ep6 step 8800/17160 loss~1.0793 0.444 s/step
+[  4530.5s] fold0 ep6 step 9000/17160 loss~1.0733 0.445 s/step
+[  4619.6s] fold0 ep6 step 9200/17160 loss~1.0580 0.445 s/step
+[  4708.6s] fold0 ep6 step 9400/17160 loss~1.0555 0.445 s/step
+[  4797.6s] fold0 ep6 step 9600/17160 loss~1.0645 0.445 s/step
+[  4886.6s] fold0 ep6 step 9800/17160 loss~1.0680 0.445 s/step
+[  4975.9s] fold0 ep6 step 10000/17160 loss~1.0738 0.445 s/step
+[  5065.0s] fold0 ep6 step 10200/17160 loss~1.0705 0.445 s/step
+[  5191.0s] fold0 {"epoch": 6, "train_loss_sampled": 1.0687, "val_loss": 1.1165, "val_M1": 0.4976, "epoch_sec": 764.3981, "val_sec": 82.8983, "inst_per_s": 1149.3906}
+[  5237.4s] fold0 ep7 step 10400/17160 loss~0.9907 0.443 s/step
+[  5326.4s] fold0 ep7 step 10600/17160 loss~1.0190 0.444 s/step
+[  5415.3s] fold0 ep7 step 10800/17160 loss~1.0247 0.444 s/step
+[  5504.3s] fold0 ep7 step 11000/17160 loss~1.0448 0.445 s/step
+[  5593.3s] fold0 ep7 step 11200/17160 loss~1.0528 0.445 s/step
+[  5682.2s] fold0 ep7 step 11400/17160 loss~1.0530 0.445 s/step
+[  5771.2s] fold0 ep7 step 11600/17160 loss~1.0498 0.445 s/step
+[  5860.2s] fold0 ep7 step 11800/17160 loss~1.0599 0.445 s/step
+[  5949.2s] fold0 ep7 step 12000/17160 loss~1.0646 0.445 s/step
+[  6037.7s] fold0 {"epoch": 7, "train_loss_sampled": 1.0646, "val_loss": 1.1118, "val_M1": 0.5355, "epoch_sec": 763.4479, "val_sec": 82.8711, "inst_per_s": 1150.8212}
+[  6121.6s] fold0 ep8 step 12200/17160 loss~1.0268 0.444 s/step
+[  6210.6s] fold0 ep8 step 12400/17160 loss~1.0543 0.444 s/step
+[  6299.5s] fold0 ep8 step 12600/17160 loss~1.0560 0.444 s/step
+[  6388.5s] fold0 ep8 step 12800/17160 loss~1.0502 0.445 s/step
+[  6477.5s] fold0 ep8 step 13000/17160 loss~1.0477 0.445 s/step
+[  6566.5s] fold0 ep8 step 13200/17160 loss~1.0647 0.445 s/step
+[  6655.5s] fold0 ep8 step 13400/17160 loss~1.0748 0.445 s/step
+[  6744.4s] fold0 ep8 step 13600/17160 loss~1.0728 0.445 s/step
+[  6884.5s] fold0 {"epoch": 8, "train_loss_sampled": 1.073, "val_loss": 1.1081, "val_M1": 0.5071, "epoch_sec": 763.4851, "val_sec": 82.8275, "inst_per_s": 1150.7651}
+[  6916.8s] fold0 ep9 step 13800/17160 loss~1.1313 0.442 s/step
+[  7006.2s] fold0 ep9 step 14000/17160 loss~1.1028 0.446 s/step
+[  7095.1s] fold0 ep9 step 14200/17160 loss~1.1041 0.445 s/step
+[  7184.1s] fold0 ep9 step 14400/17160 loss~1.0948 0.445 s/step
+[  7273.1s] fold0 ep9 step 14600/17160 loss~1.1059 0.445 s/step
+[  7362.2s] fold0 ep9 step 14800/17160 loss~1.0976 0.445 s/step
+[  7451.3s] fold0 ep9 step 15000/17160 loss~1.0923 0.445 s/step
+[  7540.3s] fold0 ep9 step 15200/17160 loss~1.0911 0.445 s/step
+[  7629.3s] fold0 ep9 step 15400/17160 loss~1.0863 0.445 s/step
+[  7732.0s] fold0 {"epoch": 9, "train_loss_sampled": 1.0838, "val_loss": 1.1095, "val_M1": 0.4997, "epoch_sec": 764.2367, "val_sec": 82.7905, "inst_per_s": 1149.6334}
+[  7801.8s] fold0 ep10 step 15600/17160 loss~1.0797 0.444 s/step
+[  7890.8s] fold0 ep10 step 15800/17160 loss~1.0622 0.445 s/step
+[  7979.9s] fold0 ep10 step 16000/17160 loss~1.0739 0.445 s/step
+[  8068.9s] fold0 ep10 step 16200/17160 loss~1.0625 0.445 s/step
+[  8157.9s] fold0 ep10 step 16400/17160 loss~1.0729 0.445 s/step
+[  8246.9s] fold0 ep10 step 16600/17160 loss~1.0857 0.445 s/step
+[  8335.9s] fold0 ep10 step 16800/17160 loss~1.0868 0.445 s/step
+[  8424.9s] fold0 ep10 step 17000/17160 loss~1.0901 0.445 s/step
+[  8579.3s] fold0 {"epoch": 10, "train_loss_sampled": 1.0973, "val_loss": 1.1099, "val_M1": 0.5037, "epoch_sec": 763.8975, "val_sec": 82.8738, "inst_per_s": 1150.1438}
+[  9065.8s] predicted fold 0 (4237 cases, 192 inst) in 486 s
+[  9066.1s] fold0 done best_epoch 8 fold-0 M1 0.4502

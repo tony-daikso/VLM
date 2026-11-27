@@ -1,0 +1,2 @@
+lr,wd,epochs,oof_macro_auroc
+0.001,0.001,20,0.8181054360336728

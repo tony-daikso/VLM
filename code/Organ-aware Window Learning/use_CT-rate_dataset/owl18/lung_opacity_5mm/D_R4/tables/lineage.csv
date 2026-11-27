@@ -1,0 +1,31 @@
+項目,路徑,類型,驗證,依據
+標籤,owl18/labels_disease18.csv＋B_fusion/work/master.pkl（v6 pattern）,報告文字衍生,通過,train 陽 8873／陰 12259；pattern 來自 full_v6_merged.jsonl（只取 train／dev text_id）
+base radar:lin_gate,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/lin_gate,5 mm base（在 5 mm 特徵上重新訓練）,通過,OOF 21484／dev 2384；OOF fold 與 split.csv 逐列一致
+base radar:mlp_gate,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/mlp_gate,5 mm base（在 5 mm 特徵上重新訓練）,通過,OOF 21484／dev 2384；OOF fold 與 split.csv 逐列一致
+base radar:shared_mlp,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/shared_mlp,5 mm base（在 5 mm 特徵上重新訓練）,通過,OOF 21484／dev 2384；OOF fold 與 split.csv 逐列一致
+base radar:organ_attn,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/organ_attn,5 mm base（在 5 mm 特徵上重新訓練）,通過,OOF 21484／dev 2384；OOF fold 與 split.csv 逐列一致
+base radar:xgb,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/xgb,5 mm base（在 5 mm 特徵上重新訓練）,通過,OOF 21484／dev 2384；OOF fold 與 split.csv 逐列一致
+base owl:E2__sel__stdunit,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm/E2__sel__stdunit,5 mm base（在 5 mm 特徵上重新訓練）,通過,OOF 21484／dev 2384；OOF fold 與 split.csv 逐列一致
+base owl:E3_late__sel__stdunit,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm/E3_late__sel__stdunit,5 mm base（在 5 mm 特徵上重新訓練）,通過,OOF 21484／dev 2384；OOF fold 與 split.csv 逐列一致
+base owl:E0__sel__stdunit,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm/E0__sel__stdunit,5 mm base（在 5 mm 特徵上重新訓練）,通過,OOF 21484／dev 2384；OOF fold 與 split.csv 逐列一致
+U3 lin_gate 輸入,U3_radar_base/out5mm/logs,5 mm 特徵,通過,log args：h5＝all5mm/features/radar5/ctrate_radar5.h5、organs＝rule
+U3 mlp_gate 輸入,U3_radar_base/out5mm/logs,5 mm 特徵,通過,log args：h5＝all5mm/features/radar5/ctrate_radar5.h5、organs＝rule
+U3 shared_mlp 輸入,U3_radar_base/out5mm/logs,5 mm 特徵,通過,log args：h5＝all5mm/features/radar5/ctrate_radar5.h5、organs＝rule
+U3 organ_attn 輸入,U3_radar_base/out5mm/logs,5 mm 特徵,通過,log args：h5＝all5mm/features/radar5/ctrate_radar5.h5、organs＝rule
+U3 xgb 輸入,U3_radar_base/out5mm/logs,5 mm 特徵,通過,log args：h5＝all5mm/features/radar5/ctrate_radar5.h5、organs＝rule
+U4 E0_max 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix＝emb_matrix_5mm.npz
+U4 E0_mean 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix＝emb_matrix_5mm.npz
+U4 E2_max 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix＝emb_matrix_5mm.npz
+U4 E2_mean 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix＝emb_matrix_5mm.npz
+U4 E3_late_max 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix＝emb_matrix_5mm.npz
+U4 E3_late_mean 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix＝emb_matrix_5mm.npz
+5 mm mask／RADAR／OWL 萃取,all5mm/features（nano5 job 482364）,5 mm 影像上萃取,通過,a5_gpu：輸入 vol5，TotalSegmentator 在 5 mm 影像上重跑
+vol5,all5mm/src/a5_prep.py,薄切→模擬 5 mm（唯一允許的薄切使用）,通過,原始 CT → canonical → 5 mm boxcar slab；不讀 ft_cache 或任何 mask
+U5 5 mm 資料,U5_opt6/src/run5mm.sh,5 mm 特徵,通過,radar5.h5、owl5 emb → emb_matrix_5mm
+opt6 head mt11_age,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt11_age,5 mm head（opt6_u5，5 mm emb／radar5.h5）,通過,OOF／dev 列完整；fold 與 split.csv 一致
+opt6 head mt11_age_s1,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt11_age_s1,5 mm head（opt6_u5，5 mm emb／radar5.h5）,通過,OOF／dev 列完整；fold 與 split.csv 一致
+opt6 head mt11_age_s2,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt11_age_s2,5 mm head（opt6_u5，5 mm emb／radar5.h5）,通過,OOF／dev 列完整；fold 與 split.csv 一致
+opt6 head mt11_w0,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt11_w0,5 mm head（opt6_u5，5 mm emb／radar5.h5）,通過,OOF／dev 列完整；fold 與 split.csv 一致
+opt6 head mt11_w0_s1,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt11_w0_s1,5 mm head（opt6_u5，5 mm emb／radar5.h5）,通過,OOF／dev 列完整；fold 與 split.csv 一致
+opt6 head mt11_w0_s2,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt11_w0_s2,5 mm head（opt6_u5，5 mm emb／radar5.h5）,通過,OOF／dev 列完整；fold 與 split.csv 一致
+s5（現行最佳）,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/final,純 5 mm opt6 final＋Platt（redo5mm atel5_pure.py）,通過,肺浸潤欄＝stack_radar5_owl3（kind=same，C=0.1）＋Platt；8 個 5 mm base

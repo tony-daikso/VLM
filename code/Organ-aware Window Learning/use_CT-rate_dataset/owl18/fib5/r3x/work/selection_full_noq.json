@@ -1,0 +1,31 @@
+{
+ "selection": {
+  "R3": {
+   "set": "A+Xm",
+   "C": 0.01,
+   "oof_M1": 0.8204671210821716,
+   "rule": "max train 5-fold OOF M1 AUROC (明顯 vs 陰性, grey removed); dev not used"
+  },
+  "R2": {
+   "set": "A+Xm",
+   "C": 0.1,
+   "oof_M1": 0.8097672378388092,
+   "rule": "max train 5-fold OOF M1 AUROC (明顯 vs 陰性, grey removed); dev not used"
+  }
+ },
+ "sanity": {
+  "R3_A_C0.01_max_abs_dP_vs_U6": 3.7536640462576543e-13,
+  "n_train_rows": 21484,
+  "U6_R3_oof_M1": 0.8198958222126138,
+  "U6_R2_oof_M1": 0.8087380778608433,
+  "R2_A_C0.01_spearman_vs_U6_uncal": 0.9999999998481274
+ },
+ "sets": [
+  "A",
+  "A+Xov",
+  "A+Xm",
+  "A+Xov+Xm",
+  "A+B",
+  "A+Xov+B"
+ ]
+}

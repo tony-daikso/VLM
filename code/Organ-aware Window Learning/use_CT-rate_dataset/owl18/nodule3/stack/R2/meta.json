@@ -1,0 +1,31 @@
+{
+ "set": "R2",
+ "blocks": "base_radar+opt6_radar",
+ "n_feat": 14,
+ "C_A": 0.01,
+ "C_B": 0.1,
+ "C_soft": 0.03,
+ "oof_A": 0.7034705709195797,
+ "oof_B": 0.7350900140610322,
+ "oof_cum_ovr": 0.6872420508684548,
+ "oof_soft_ovr": 0.6876244752750132,
+ "oof_soft_A": 0.7036334569680169,
+ "oof_soft_B": 0.7355319187749528,
+ "sec": 7,
+ "features": [
+  "radar:lin_gate",
+  "radar:mlp_gate",
+  "radar:shared_mlp",
+  "radar:organ_attn",
+  "radar:xgb",
+  "nod_rflat2_age",
+  "nod_rflat2_kg_age",
+  "nod_rflat2_nodmass_weak",
+  "nod_rflat2_nodsmall_dw",
+  "nod_rflat2_nodsmall_dw_nodmass_weak",
+  "nod_rflat2_unm05",
+  "nod_rflat2_w0",
+  "nod_rflat_lb_kg",
+  "nod_rflat_lb_w0"
+ ]
+}

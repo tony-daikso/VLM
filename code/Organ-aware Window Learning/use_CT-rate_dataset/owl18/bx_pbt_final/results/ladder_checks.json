@@ -1,0 +1,30 @@
+{
+ "oof/bronchiectasis: old-final reproduction max|diff| over 9 numbers": 2.957382205792669e-08,
+ "oof/bronchiectasis: n mismatch": false,
+ "oof/bronchiectasis: rows dropped in graded-only subset (pos, neg)": [
+  33,
+  15
+ ],
+ "oof/bronchiectasis: spearman(new, old)": 0.9873548120360467,
+ "oof/peribronchial_thickening: old-final reproduction max|diff| over 9 numbers": 1.237487790017866e-08,
+ "oof/peribronchial_thickening: n mismatch": false,
+ "oof/peribronchial_thickening: rows dropped in graded-only subset (pos, neg)": [
+  0,
+  3
+ ],
+ "oof/peribronchial_thickening: spearman(new, old)": 0.9952483354301164,
+ "dev/bronchiectasis: old-final reproduction max|diff| over 9 numbers": 2.0328521754819917e-08,
+ "dev/bronchiectasis: n mismatch": false,
+ "dev/bronchiectasis: rows dropped in graded-only subset (pos, neg)": [
+  6,
+  0
+ ],
+ "dev/bronchiectasis: spearman(new, old)": 0.9889926727089667,
+ "dev/peribronchial_thickening: old-final reproduction max|diff| over 9 numbers": 2.6944732667288918e-08,
+ "dev/peribronchial_thickening: n mismatch": false,
+ "dev/peribronchial_thickening: rows dropped in graded-only subset (pos, neg)": [
+  1,
+  0
+ ],
+ "dev/peribronchial_thickening: spearman(new, old)": 0.9950286351306573
+}

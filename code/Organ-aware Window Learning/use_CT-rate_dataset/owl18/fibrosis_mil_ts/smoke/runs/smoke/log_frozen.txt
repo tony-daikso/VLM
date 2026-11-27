@@ -1,0 +1,8 @@
+[     2.3s] encoder {"n_avgpool_even": 5, "mean": -199105.703125, "std": 13220217.0, "clip": [-1024.0, 100.0], "stem_w_absmax_orig": 1.9698646068572998, "stem_w_absmax_reparam": 1.0, "alpha": 11941.692698932982, "stem_norm_eps": 1426.0402451574932, "pad_value": -353.4585464857651, "reparam_rel_err_fp64": 3.0981776606807584e-13, "epoch_ckpt": 175, "trainer": "nnUNetTrainer_D5FT", "n_params": 90296576}
+[     2.6s] loaded 200 cases to CPU RAM in 0 s (1.1 GB)
+[     2.6s] fold 0: train 138 inner-val 15 test(all fold-0) 28  class counts train [92, 33, 13]
+[     6.1s] extract 1/200 62 inst/s
+[    89.0s] frozen {"epoch": 1, "train_loss": 1.1085, "val_loss": 1.1015, "val_M1": 0.7727}
+[    89.1s] frozen {"epoch": 2, "train_loss": 1.095, "val_loss": 1.1058, "val_M1": 0.7273}
+[    89.2s] frozen {"epoch": 3, "train_loss": 1.0952, "val_loss": 1.1067, "val_M1": 0.6818}
+[    89.2s] frozen done best_epoch 1 fold-0 M1 0.4167

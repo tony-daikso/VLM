@@ -1,0 +1,28 @@
+{
+ "name": "at_mean_lb_atelpe_mask_unm05",
+ "tasks": [
+  "atelectasis"
+ ],
+ "head": "mean",
+ "w": "atelpe_mask+unm0.5",
+ "std": "unit",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "hid": 128,
+ "solver": "lbfgs (full-batch weighted logistic regression)",
+ "lam": 0.03,
+ "selection": "train 5-fold OOF AUROC (original labels) over L2 lam",
+ "oof_auroc": {
+  "atelectasis": 0.7577881217002869
+ },
+ "oof_age_matched": {
+  "atelectasis": 0.679829831619683
+ },
+ "note": "weights / label rules change the TRAINING loss only; OOF AUROC uses the original v6 labels; dev not evaluated here",
+ "sec": 121
+}

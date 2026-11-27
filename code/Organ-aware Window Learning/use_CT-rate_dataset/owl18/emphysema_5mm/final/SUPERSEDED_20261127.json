@@ -1,0 +1,8 @@
+{
+ "status": "前一版 (superseded)",
+ "superseded_on": "2026-11-27",
+ "superseded_by": "D0 + 平衡抽樣 MIL",
+ "new_official_record": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/official/OFFICIAL_emphysema_20261127.json",
+ "new_model": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/models/D0_plus_MIL_refit_full_train.joblib",
+ "note": "this folder's emph5_official.joblib (D0 F_D_nk) is kept unchanged and is still the D0 input of the new official stack; final_config.json / scores / macro18_before_after.csv here are NOT overwritten"
+}

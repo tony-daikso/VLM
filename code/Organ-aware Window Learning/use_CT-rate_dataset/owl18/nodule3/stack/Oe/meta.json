@@ -1,0 +1,25 @@
+{
+ "set": "Oe",
+ "blocks": "emb_owl",
+ "n_feat": 8,
+ "C_A": 0.003,
+ "C_B": 1.0,
+ "C_soft": 1.0,
+ "oof_A": 0.6584071886367335,
+ "oof_B": 0.6600310922260096,
+ "oof_cum_ovr": 0.642907879892117,
+ "oof_soft_ovr": 0.6425978884329091,
+ "oof_soft_A": 0.658743236086286,
+ "oof_soft_B": 0.6590490133823037,
+ "sec": 58,
+ "features": [
+  "lin_m_cum:A",
+  "lin_m_cum:B",
+  "lin_m_soft:ge1",
+  "lin_m_soft:ge2",
+  "mt_cum:A",
+  "mt_cum:B",
+  "mt_soft:ge1",
+  "mt_soft:ge2"
+ ]
+}

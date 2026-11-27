@@ -1,0 +1,26 @@
+{
+ "status": "final",
+ "file": "/media/daikso/Tony/CT-rate/owl18/pbt_wall5/baseline/scores_train_oof_and_dev.csv",
+ "md5": "bfb0c461f33b5d60b69cae8e0ec171be",
+ "variant": "d5enc_pbt-stack_brx-stack",
+ "columns": [
+  "volume",
+  "split",
+  "fold",
+  "score_pbt",
+  "score_bronchiectasis",
+  "variant"
+ ],
+ "rows": {
+  "train": 21484,
+  "dev": 2384
+ },
+ "train_rows": "5-fold OOF (split.csv folds)",
+ "dev_rows": "full-train refit",
+ "oof_auroc": {
+  "pbt_確定vs陰性_L1": 0.8117940861098393,
+  "brx_v6": 0.7479580729647375
+ },
+ "input": "simulated 5 mm (nodule_enc cases_t5 encoder features; NOT the OWL/RADAR H.B stack, which has no 5 mm features)",
+ "time": "2026-11-19 16:48:53"
+}

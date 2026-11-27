@@ -1,0 +1,48 @@
+{
+ "n": 23868,
+ "n_train": 21484,
+ "n_dev": 2384,
+ "dim": 2083,
+ "features": "nodule_enc cases_t5 (5 mm boxcar sim) lung[1984] + S5[99]",
+ "fit_pos_neg_train": {
+  "pbt": [
+   2385,
+   15082
+  ],
+  "brx": [
+   2279,
+   19202
+  ]
+ },
+ "variant": "d5enc_pbt-stack_brx-stack",
+ "selection": {
+  "pbt": {
+   "oof_primary": {
+    "LR": 0.8066288913408934,
+    "HGB": 0.800887419910221,
+    "stack": 0.8117940861098393
+   },
+   "chosen": "stack",
+   "LR_C": 0.0003,
+   "HGB_iter": 300
+  },
+  "brx": {
+   "oof_primary": {
+    "LR": 0.7432028046296004,
+    "HGB": 0.7345374656791958,
+    "stack": 0.7479580729647375
+   },
+   "chosen": "stack",
+   "LR_C": 0.0003,
+   "HGB_iter": 200
+  }
+ },
+ "rule": "per target max train-OOF AUROC (pbt: 確定 vs 陰性 L1 = H.B target; brx: v6 binary) among LR / HGB / stack",
+ "models": {
+  "pbt": "/media/daikso/Tony/CT-rate/owl18/pbt_wall5/baseline/models/stack_pbt.pkl",
+  "brx": "/media/daikso/Tony/CT-rate/owl18/pbt_wall5/baseline/models/stack_brx.pkl"
+ },
+ "input_resolution": "simulated 5 mm (nodule_enc cases_t5, --thick 5, DONE_t5*.json thick=5.0)",
+ "protocol": "train 5-fold OOF (split.csv folds, patient-grouped); dev = full-train refit; test_locked never read",
+ "time": "2026-11-19 16:48:45"
+}

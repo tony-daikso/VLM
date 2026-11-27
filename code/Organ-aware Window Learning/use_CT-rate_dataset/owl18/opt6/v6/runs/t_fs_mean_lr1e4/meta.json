@@ -1,0 +1,28 @@
+{
+ "name": "t_fs_mean_lr1e4",
+ "tasks": [
+  "pulmonary_fibrotic_sequela"
+ ],
+ "head": "mean",
+ "w": "w0",
+ "std": "unit",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "wd": 0.001,
+ "epochs": 60,
+ "lr": 0.0001,
+ "selection": "train 5-fold OOF AUROC (original labels), mean over tasks",
+ "oof_auroc": {
+  "pulmonary_fibrotic_sequela": 0.6888422966003418
+ },
+ "oof_age_matched": {
+  "pulmonary_fibrotic_sequela": 0.645021000076986
+ },
+ "note": "weights / label rules change the TRAINING loss only; OOF AUROC uses the original v6 labels; dev not evaluated here",
+ "sec": 541
+}

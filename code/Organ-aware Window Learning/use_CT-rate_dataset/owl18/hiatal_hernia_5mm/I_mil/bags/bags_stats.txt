@@ -1,0 +1,32 @@
+N 23868  ok 23868  K 64  parts {'spark': 13168, 'ct': 10700}
+n_patches: mean 56.0 median 57 min 31 p5 43 max 64;  full (=K) 7148
+n_cand (before cap): median 57 p95 85 max 160; trimmed cases 6614
+z_cov (designed slab span inside image): mean 0.993; <1 5074; <0.75 0; <0.5 0
+cov_mean (patch voxel inside image, per bag): mean 0.998; bags with cov_mean<0.9 44
+anchor flag: {'eso': 23867, 'fb_none': 1}
+flag zcut: 5074
+flag trim: 6614
+flag no_sto: 31
+flag eso_edge: 37
+flag fb_sto: 0
+flag fb_none: 1
+-- by y
+       n  n_patches  z_cov   zcut   trim
+y                                       
+0  20502     56.079  0.993  0.211  0.280
+1   3366     55.196  0.993  0.224  0.261
+-- by sizeg
+              n  n_patches  z_cov   zcut   trim
+sizeg                                          
+large        22     50.455  0.999  0.045  0.182
+moderate      1     64.000  1.000  0.000  1.000
+na        20502     56.079  0.993  0.211  0.280
+nosize     2491     55.325  0.993  0.222  0.267
+small       852     54.932  0.993  0.232  0.245
+-- by typeg
+             n  n_patches  z_cov   zcut   trim
+typeg                                         
+na       20502     56.079  0.993  0.211  0.280
+notype     818     54.770  0.994  0.219  0.253
+parae      136     52.294  0.994  0.213  0.199
+sliding   2412     55.504  0.993  0.226  0.267

@@ -1,0 +1,17 @@
+{
+    "channel_names": {
+        "0": "CT"
+    },
+    "labels": {
+        "background": 0,
+        "lung": 1,
+        "lung_nodule": 2
+    },
+    "numTraining": 1352,
+    "file_ending": ".nii.gz",
+    "name": "Dataset913_lung_nodules",
+    "reference": "BlueMindAI Inc",
+    "release": "1.0.0",
+    "description": "lung_nodules",
+    "overwrite_image_reader_writer": "NibabelIOWithReorient"
+}

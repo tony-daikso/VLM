@@ -1,0 +1,11 @@
+項目,來源路徑（CT-rate owl18/）,血統,程式內核對
+影像 patch,fib5/work/patches（23524 例，每例 192 個 96x96x3 uint8，胸膜下 20 mm 帶，上葉 x2／肺尖 x1.5 取樣權重）,all5mm vol5（5 mm boxcar 模擬，唯一碰薄切的步驟）,fib5_extract.py guard＋逐例 assert mask 與 vol5 同網格；emil_embed.py 逐例 assert meta src 的 vol5 在 all5mm/vol5、mask 在 all5mm/features/masks 或 Spark 副本 nod5/masks5
+patch 位置／肺葉／胸膜距離,fib5/work/meta,TotalSegmentator total 跑在 5 mm 影像上（all5mm a5_gpu thin=False）,同上；舊 fibrosis_mil（薄切 mask 取位置）未讀，guard 擋 /fibrosis_mil/
+encoder imnet,fib5/weights/resnet18-f37072fd.pth,torchvision ImageNet,sha256 前綴 f37072fd assert
+encoder f0–f4／ffinal,fib5/runs/full_c1_5mm/fold<k>.pt／final.pt,只在 fib5 5 mm patch 上以報告衍生纖維化標籤訓練（ImageNet 初始化）,fold<k> 只用 fold≠k；本實驗 fold k head 一律用 f<k> embedding、dev 用 ffinal（巢狀一致）
+標籤,septal_5mm/D3_main/labels_septal_3class.csv,報告衍生，無影像；fold＝split.csv（patient-grouped）,fib5 cohort fold 與標籤檔 fold 23524/23524 相同（已核對）
+G_noCOVID 標籤,D3_greyvariants/src/gv_common.variant_labels,報告衍生,只 import，不寫入
+比較分數 arm C,D3_main/scores/oof_scores.csv＋dev_scores.csv,D3_main 已核對純 5 mm base,唯讀
+比較分數 fusion,D3_fusion/work/pred_stack.pkl［e1_int_a_ALL］,D3_fusion 已核對純 5 mm,唯讀
+防護,E_MIL/src/emil_common.py,重用 D3_main/src/d3_common.FORBID（只移除兩個 sibling 輸出目錄以便唯讀）＋/fibrosis_mil/、fibrosis_mil_ts、fibrosis_analysis、/owl18/masks/、/masks_thin；寫入 septal_5mm 其他子目錄一律拒絕,已實測：開 ft_cache 與寫 E_R4 皆被擋
+未使用,ft_cache、thin TS masks、owl18/masks、opt6 v6、owl_probe/full、radar_probe、septal_thickening_analysis、airway_emb_5mm、airway_5mm_restack、pbt_wall5、test_locked、官方 valid,—,guard 擋

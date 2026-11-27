@@ -1,0 +1,76 @@
+{
+ "grade_md5": "8ac4f8f5f55ca1bd49cdb3f4735e8548",
+ "prereg_md5": "f5a2de2088a6021200f219cc9283f56d",
+ "selection": {
+  "bronchiectasis": {
+   "selected": "b",
+   "rule": {
+    "b": {
+     "Δ M1 AUROC": 0.0065708160400390625,
+     "Δ M1 CI 低": 0.004248640034347773,
+     "Δ M3 AUROC": 0.0003534555435180664,
+     "Δ M3 CI 高": 0.0020075649954378605,
+     "採用": true
+    },
+    "c": {
+     "Δ M1 AUROC": 0.0026172995567321777,
+     "Δ M1 CI 低": 0.0014530301559716463,
+     "Δ M3 AUROC": -0.00013637542724609375,
+     "Δ M3 CI 高": 0.0006887748604640365,
+     "採用": true
+    }
+   }
+  },
+  "peribronchial_thickening": {
+   "selected": "c",
+   "rule": {
+    "b": {
+     "Δ M1 AUROC": 0.002316117286682129,
+     "Δ M1 CI 低": 0.0010226175654679537,
+     "Δ M3 AUROC": 0.0012780427932739258,
+     "Δ M3 CI 高": 0.0024477452971041203,
+     "採用": true
+    },
+    "c": {
+     "Δ M1 AUROC": 0.003938078880310059,
+     "Δ M1 CI 低": 0.002868743147701025,
+     "Δ M3 AUROC": 0.0008357763290405273,
+     "Δ M3 CI 高": 0.0019361957674846053,
+     "採用": true
+    }
+   }
+  }
+ },
+ "rows": {
+  "bronchiectasis": {
+   "train rows": 21433,
+   "eval rows (with a score)": 21433,
+   "masked 不確定": 48,
+   "missing (no label row)": 0
+  },
+  "peribronchial_thickening": {
+   "train rows": 21477,
+   "eval rows (with a score)": 21475,
+   "masked 不確定": 4,
+   "missing (no label row)": 0
+  }
+ },
+ "methods": {
+  "a": "(a) 二元・v6 標籤（現狀）",
+  "ap": "(a′) 二元・v2 確定＋可能",
+  "b": "(b) 三類 multinomial",
+  "c": "(c) 二元・可能權重 0.5"
+ },
+ "nboot": 1000,
+ "reads": [
+  "/media/daikso/Tony/CT-rate/owl18/airway_5mm_restack/s0_5mm/oof_scores.csv",
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/data5mm/labels_traindev.csv",
+  "/media/daikso/Tony/CT-rate/owl18/bronchiectasis_mil5/runs/full_c2/oof.csv",
+  "/media/daikso/Tony/CT-rate/owl18/bx_pbt_grade/labels/grade_labels.csv",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_full/results/frozen_full.json",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_full/work/emb5_matrix.pkl",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_full/work/quant5_raw.pkl",
+  "/media/daikso/Tony/CT-rate/owl18/split.csv"
+ ],
+ "time": "2026-11-26 11:26:13"
+}

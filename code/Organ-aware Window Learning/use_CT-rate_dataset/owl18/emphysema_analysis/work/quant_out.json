@@ -1,0 +1,36 @@
+{
+ "main_fusion": "融合：現行＋Q GBM 分數（logistic）",
+ "gain": 0.0019463517617305248,
+ "gain_ci1000": [
+  -0.0010603668424347152,
+  0.004769559041840304
+ ],
+ "p_gain_le0": 0.094,
+ "dev_gain": 0.005077231121281445,
+ "dev_gain_ci1000": [
+  -0.001721119531286244,
+  0.012912982582981075
+ ],
+ "underreport": {
+  "kn_laa950_pos_median_ge50": 0.5703324808184144,
+  "陽性 ≥50": {
+   "n": 875,
+   "frac_ge_pos_median": 0.5005714285714286,
+   "frac_top_decile_kernel": 0.15657142857142858
+  },
+  "unmentioned ≥50": {
+   "n": 1930,
+   "frac_ge_pos_median": 0.3217616580310881,
+   "frac_top_decile_kernel": 0.05595854922279793
+  },
+  "absent 整體正常句 ≥50": {
+   "n": 136,
+   "frac_ge_pos_median": 0.4632352941176471,
+   "frac_top_decile_kernel": 0.13970588235294118
+  },
+  "neg_ge50_top5pct_n": 55,
+  "neg_ge50_top5pct_with_hyperinf_or_cyst_or_bulla_words": 0.03636363636363636,
+  "neg_ge50_top5pct_mean_score": 0.3017416545454546,
+  "pos_ge50_mean_score": 0.42648521142857143
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "lineage": {
+  "n": 23868,
+  "img_z_5mm": 23868,
+  "mask_z_5mm": 23868,
+  "img_dirs": {
+   "/home/daikso_spark/Desktop/Tony/all5mm/vol5": 13092,
+   "/media/daikso/Tony/CT-rate/owl18/all5mm/vol5": 10700,
+   "/home/daikso_spark/Desktop/Tony/all5mm/vol5_redo": 71,
+   "/home/daikso_spark/Desktop/Tony/all5mm/vol5_rerun": 5
+  },
+  "mask_dirs": {
+   "/home/daikso_spark/Desktop/Tony/nod5/masks5": 13168,
+   "/media/daikso/Tony/CT-rate/owl18/all5mm/features/masks": 10700
+  }
+ },
+ "mask_qc_flagged": {
+  "all": 337,
+  "train": 299,
+  "dev": 38
+ },
+ "neg_type_source": "final/work/neg_type.csv (e5_negtype.py; master.pkl not read)",
+ "repro_vs_B_alltrain_maxabs": {
+  "laa950_c": 0.0,
+  "laa950_ec": 0.0,
+  "p15_c": 0.0,
+  "p15_ec": 0.0,
+  "upper_laa950_c": 0.0
+ },
+ "t5b_corr_vs_partC": 0.9999999999999999,
+ "young_normals_alltrain_by_kgroup": {
+  "A": 167,
+  "B": 132,
+  "Bl56f": 184,
+  "Bl57d": 47,
+  "Br40f": 405,
+  "EA": 201,
+  "YA": 1148,
+  "其他": 21
+ },
+ "minutes": 4.847080449263255
+}

@@ -1,0 +1,4 @@
+route,role,kind,variant,fused,path,primary,n_case_set,n_covered,n確定,n陰性,has_bx,status
+S0 5mm 凍結嵌入（H·B＋嵌入・LR 主）,s0,score,H·B＋嵌入・LR（主）,True,/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/emb5_hb/oof_scores_thickening.csv;/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/emb5_hb/oof_scores_bronchiectasis.csv,True,3567,3567,805,1893,True,ok
+S0 5mm（H·B＋嵌入・MLP）,other,score,H·B＋嵌入・MLP,True,/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/emb5_hb/oof_scores_thickening.csv;/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/emb5_hb/oof_scores_bronchiectasis.csv,False,3567,3567,805,1893,True,ok
+S0 薄切同病例（H·B＋嵌入・LR）,other,score,H·B＋嵌入・LR（主）,True,/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/embthin_all3567_hb/oof_scores_thickening.csv;/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/embthin_all3567_hb/oof_scores_bronchiectasis.csv,False,3567,3567,805,1893,True,ok

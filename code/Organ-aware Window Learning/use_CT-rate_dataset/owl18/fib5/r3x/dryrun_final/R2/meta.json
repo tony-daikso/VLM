@@ -1,0 +1,50 @@
+{
+ "finding": "pulmonary_fibrotic_sequela",
+ "selection": {
+  "set": "A+Qs",
+  "C": 0.03,
+  "oof_M1": 0.8160686760040545,
+  "rule": "max train 5-fold OOF M1 AUROC (明顯 vs 陰性, grey removed); dev not used"
+ },
+ "C": 0.03,
+ "n_train": 21484,
+ "n_dev": 2384,
+ "inputs": [
+  "radar:lin_gate",
+  "radar:mlp_gate",
+  "radar:shared_mlp",
+  "radar:organ_attn",
+  "radar:xgb",
+  "owl:E2__sel__stdunit",
+  "owl:E3_late__sel__stdunit",
+  "owl:E0__sel__stdunit",
+  "ens8_mt_age",
+  "mt6_rules",
+  "fs_meanr2_w0",
+  "cross17:medical_material",
+  "cross17:arterial_wall_calcification",
+  "cross17:cardiomegaly",
+  "cross17:pericardial_effusion",
+  "cross17:coronary_artery_wall_calcification",
+  "cross17:hiatal_hernia",
+  "cross17:lymphadenopathy",
+  "cross17:emphysema",
+  "cross17:atelectasis",
+  "cross17:lung_nodule",
+  "cross17:lung_opacity",
+  "cross17:pleural_effusion",
+  "cross17:mosaic_attenuation_pattern",
+  "cross17:peribronchial_thickening",
+  "cross17:consolidation",
+  "cross17:bronchiectasis",
+  "cross17:interlobular_septal_thickening",
+  "Qs_ov",
+  "Qs_mild"
+ ],
+ "platt": {
+  "a": 0.9813926288274378,
+  "b": -0.9101021444120299
+ },
+ "target": "y_v6 binary (as U6 R2); selection on OOF M1",
+ "protocol": "C / block set on train nested OOF M1; dev = full-train refit; test_locked never read"
+}

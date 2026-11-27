@@ -1,0 +1,8 @@
+v1,llm_category,n
+none,none,1155
+none,weak_hint,110
+possible_fibrosis_miss,none,6
+possible_fibrosis_miss,possible_fibrosis_miss,9
+possible_fibrosis_miss,weak_hint,50
+weak_hint,none,18
+weak_hint,weak_hint,9

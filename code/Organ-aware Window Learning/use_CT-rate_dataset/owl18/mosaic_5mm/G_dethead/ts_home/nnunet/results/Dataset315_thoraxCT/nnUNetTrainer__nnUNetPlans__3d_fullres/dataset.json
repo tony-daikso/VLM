@@ -1,0 +1,19 @@
+{
+    "description": "thorax CT segmentation",
+    "labels": {
+        "background": 0,
+        "lung": 1,
+        "pleural effusion": 2,
+        "pericardial effusion": 3
+    },
+    "licence": "-",
+    "name": "thorax CT segmentation",
+    "numTraining": 600,
+    "reference": "Shan",
+    "release": "0.0",
+    "channel_names": {
+        "0": "CT"
+    },
+    "file_ending": ".nii.gz",
+    "overwrite_image_reader_writer": "NibabelIOWithReorient"
+}

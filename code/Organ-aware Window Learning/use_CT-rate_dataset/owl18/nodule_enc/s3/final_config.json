@@ -1,0 +1,20 @@
+{
+ "config": "f3b 堆疊[b＋attention-MIL]",
+ "rule": {
+  "kind": "youden",
+  "tA": 0.5095647675960253,
+  "tB": 0.1712147727140704,
+  "qwk_oof_argmax": 0.4390548687118674,
+  "qwk_oof_youden": 0.4398729353990841
+ },
+ "info": {
+  "C": 0.003,
+  "oof_main": 0.8775562001893993,
+  "parts": [
+   "S5gbm|v2",
+   "M5lr|v2",
+   "MIL|v2"
+  ],
+  "cross": false
+ }
+}

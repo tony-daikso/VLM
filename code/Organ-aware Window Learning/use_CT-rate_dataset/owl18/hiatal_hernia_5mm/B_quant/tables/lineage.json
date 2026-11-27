@@ -1,0 +1,19 @@
+{
+ "n": 23868,
+ "lineage_ok": 23868,
+ "err_counts": {
+  "no organs": 1,
+  "no heart/eso": 1
+ },
+ "img_src": {
+  "vol5": 23728,
+  "vol5_redo": 133,
+  "vol5_rerun": 7
+ },
+ "sim_T_npz": 23008,
+ "md5_ok": 23868,
+ "shape_eq": 23868,
+ "aff_eq": 23868,
+ "img_dz_5": 23868,
+ "mask_dz_5": 23868
+}

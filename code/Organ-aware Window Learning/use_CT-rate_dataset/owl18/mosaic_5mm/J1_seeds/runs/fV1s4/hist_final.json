@@ -1,0 +1,90 @@
+{
+ "hist": [
+  {
+   "epoch": 1,
+   "train_loss_sampled": 0.6676260379777439,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 46.85235118865967,
+   "img_per_s": 15025.926813474389
+  },
+  {
+   "epoch": 2,
+   "train_loss_sampled": 0.6187456237233203,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 45.22686314582825,
+   "img_per_s": 15565.970112276898
+  },
+  {
+   "epoch": 3,
+   "train_loss_sampled": 0.5655510606973068,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 45.16107487678528,
+   "img_per_s": 15588.64579553854
+  },
+  {
+   "epoch": 4,
+   "train_loss_sampled": 0.591621045185172,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 48.297189474105835,
+   "img_per_s": 14576.41754449178
+  },
+  {
+   "epoch": 5,
+   "train_loss_sampled": 0.5802196903505187,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 47.981136322021484,
+   "img_per_s": 14672.432834336423
+  },
+  {
+   "epoch": 6,
+   "train_loss_sampled": 0.5100879105536834,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 47.570067167282104,
+   "img_per_s": 14799.222324499879
+  },
+  {
+   "epoch": 7,
+   "train_loss_sampled": 0.5138482000084891,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 47.58138036727905,
+   "img_per_s": 14795.703583331295
+  },
+  {
+   "epoch": 8,
+   "train_loss_sampled": 0.5060783695915471,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 47.7680561542511,
+   "img_per_s": 14737.882523975131
+  },
+  {
+   "epoch": 9,
+   "train_loss_sampled": 0.49250392421432165,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 47.571165800094604,
+   "img_per_s": 14798.880543696912
+  }
+ ],
+ "best_epoch": 9,
+ "best_val_loss": NaN,
+ "n_tr": 21140,
+ "n_tr_pos": 1605,
+ "n_va": 0,
+ "propensity_auc_tr": 0.7946425100087948,
+ "draw_diag": {
+  "pos_age": 61.71464174454829,
+  "neg_age_w": 61.49520571605703,
+  "pos_lung": 3223.359495327103,
+  "neg_lung_w": 3239.675937204139,
+  "neg_hard_w": 1.7919234303417633,
+  "neg_hard_raw": 1.1516252879447146,
+  "pos_hard": 1.6728971962616823
+ },
+ "E_star": 9,
+ "best_epochs_cv": [
+  9,
+  9,
+  8,
+  9,
+  9
+ ]
+}

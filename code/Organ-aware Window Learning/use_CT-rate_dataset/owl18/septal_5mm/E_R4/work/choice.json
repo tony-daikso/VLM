@@ -1,0 +1,16 @@
+{
+ "rule": "train OOF M1（陽性 vs 陰性，標準 y3）最大；dev 未參與",
+ "choice": {
+  "R4 系（只有 RADAR）": "R4x|cum",
+  "F4 系（RADAR＋OWL）": "F4|cum",
+  "疊在 arm C 上": "C+F4|cum",
+  "疊在 D3_fusion 上": "Fu+R4|soft",
+  "overall": "Fu+R4|soft"
+ },
+ "oof_M1": {
+  "R4x|cum": 0.9196000099182129,
+  "F4|cum": 0.9251000285148621,
+  "C+F4|cum": 0.9254999756813049,
+  "Fu+R4|soft": 0.9280999898910522
+ }
+}

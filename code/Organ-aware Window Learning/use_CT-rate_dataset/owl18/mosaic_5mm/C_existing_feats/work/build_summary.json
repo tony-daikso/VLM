@@ -1,0 +1,48 @@
+{
+ "dens": {
+  "n_rows": 23868,
+  "n_aligned": 23868,
+  "n_cols": 249,
+  "lineage_5mm_rows": 23868
+ },
+ "lobe5": {
+  "n_rows": 23868,
+  "n_aligned": 23868,
+  "n_cols": 131,
+  "lineage_keys": [
+   "volume",
+   "lineage"
+  ]
+ },
+ "d117q": {
+  "n_aligned": 23868,
+  "n_cols": 291
+ },
+ "d117e": {
+  "dim": 16022,
+  "missing": 3,
+  "note": "built in first run"
+ },
+ "owl": {
+  "dim": 640,
+  "missing_lobes": 32
+ },
+ "radar": {
+  "dim": 1024,
+  "organ_absent": {
+   "lung": 0,
+   "trachea": 3,
+   "pulmonary_artery": 23868
+  }
+ },
+ "s17": {
+  "n_cols": 17
+ },
+ "mil": {
+  "n_bx": 23865,
+  "n_fib": 23524
+ },
+ "disp": {
+  "n_cols": 123
+ }
+}

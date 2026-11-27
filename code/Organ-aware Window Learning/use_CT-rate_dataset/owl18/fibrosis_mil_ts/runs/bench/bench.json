@@ -1,0 +1,26 @@
+[
+ {
+  "cfg": "8x64",
+  "compile": 0,
+  "freeze": 0,
+  "s_per_step": 0.8272361969947815,
+  "inst_per_s": 618.9284292201129,
+  "est_epoch_s_fold0": 1419.537314043045,
+  "mem_gb": 55.19811584,
+  "pred_bags_per_s": 6.809304685268529,
+  "pred_inst_per_s": 1307.3864995715576,
+  "n_train_bags_fold0": 13730
+ },
+ {
+  "cfg": "8x64",
+  "compile": 1,
+  "freeze": 0,
+  "s_per_step": 0.4718304738402367,
+  "inst_per_s": 1085.1355060490748,
+  "est_epoch_s_fold0": 809.6610931098462,
+  "mem_gb": 42.374016,
+  "pred_bags_per_s": 8.186384685065573,
+  "pred_inst_per_s": 1571.78585953259,
+  "n_train_bags_fold0": 13730
+ }
+]

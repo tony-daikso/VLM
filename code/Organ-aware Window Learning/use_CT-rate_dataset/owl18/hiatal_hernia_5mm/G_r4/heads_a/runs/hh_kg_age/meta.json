@@ -1,0 +1,28 @@
+{
+ "name": "hh_kg_age",
+ "tasks": [
+  "hiatal_hernia"
+ ],
+ "head": "rflat",
+ "w": "age",
+ "std": "kgroup",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "hid": 128,
+ "solver": "lbfgs (full-batch weighted logistic regression)",
+ "lam": 0.3,
+ "selection": "train 5-fold OOF AUROC (original labels) over L2 lam",
+ "oof_auroc": {
+  "hiatal_hernia": 0.7739500403404236
+ },
+ "oof_age_matched": {
+  "hiatal_hernia": 0.7551485102207931
+ },
+ "note": "weights / label rules change the TRAINING loss only; OOF AUROC uses the original v6 labels; dev not evaluated here",
+ "sec": 506
+}

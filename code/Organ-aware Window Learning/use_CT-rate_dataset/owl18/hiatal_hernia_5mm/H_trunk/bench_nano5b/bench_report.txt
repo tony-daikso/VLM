@@ -1,0 +1,82 @@
+H_trunk｜TotalSegmentator trunk_cavities（task 343）nano5b 1×H100 速度 benchmark
+日期 2026-11-25；只用模擬 5 mm 影像（vol5，a5_prep.load_vol5），未讀任何薄切資產，未碰 test_locked
+==========================================================================================
+
+資料
+- 30 例：split_traindev.csv 的 train 中、Spark vol5 已有的 11,803 例裡以 random.seed(1) 抽 30 例（bench_ids.txt）
+- Spark 上用 a5_prep.load_vol5 轉 NIfTI（int16，z spacing 5.0 mm，affine 照 vol5），從 Spark 直接 rsync 到 nano5b（605 MB）
+- 模型：TOTALSEG_HOME_DIR=/work/u3254574/Tony/totalseg_home，task 343 權重（Dataset343_mediastinum_1786subj, fold 0，233 MB）
+  在 login node 只下載權重；config.json 已設 send_usage_stats=false（compute node 不連網）
+- 環境：/work/u3254574/Tony/envs/nod5（torch 2.6.0+cu124、nnunetv2 2.8.1、TotalSegmentator 2.18.0）
+
+Slurm job（全部在 dev partition，1×H100、12 CPU，account MST113181）
+- 499495（hgpn01，5:09）：A = CLI 每例呼叫一次（15 例）。同一 job 的 python_api 段因為腳本少了 __main__ guard
+  （nnU-Net 用 spawn 開 worker）而失敗，那約 30 秒白跑
+- 499518（hgpn03，9:37）：B = python_api 單一 process 迴圈（30 例）；C = 模型只載入一次（pred）單 process；D = pred 3 個 process
+- 499557（hgpn01，2:00）：E = pred 6 個 process、F = pred 10 個 process，同一張 GPU（各 30 例）
+  （C/D 的 pred 第一版把結果用 order 1 重取樣回原網格，和 TS 預設的 nearest 不同 → 與 CLI 有 0.33% 體素不一致；
+   E/F 已改成和 TS 完全相同的流程，與 CLI 體素 100% 一致。C/D 的秒數仍可參考，因為重取樣方式只影響最後 1 秒左右）
+
+各模式結果（per-case wall = 單例從讀檔到寫出 mask；throughput = 該段總牆鐘 / 例數 = 1 張 GPU 每例實際花幾秒）
+模式                          每例中位數  p90    throughput   GPU 平均使用率   GPU 記憶體峰值  實際用到的 CPU
+A  CLI 每例一次                18.0 s     19.6 s  18.2 s/例    4.1%             2.7 GB          1.1 / 12 核
+B  python_api 單 process 迴圈  10.6 s     12.3 s  11.2 s/例    0.6%             2.4 GB          0.7 / 12 核
+C  pred 單 process             4.7 s      6.1 s   5.1 s/例     11.5%            2.4 GB          1.1 / 12 核
+D  pred 3 process              5.3 s      7.1 s   2.1 s/例     53.2%            5.9 GB          3.3 / 12 核
+E  pred 6 process              5.6 s      10.0 s  1.5 s/例     50.6%（7 個取樣）9.0 GB          5.0 / 12 核
+F  pred 10 process             6.8 s      11.7 s  1.2 s/例     98.8%（5 個取樣）16.5 GB         9.4 / 12 核
+   扣掉每個 process 載模型的 5.6 s 後，F 的穩態約 1.0 s/例、E 約 1.3 s/例
+
+各階段（中位數）：CLI 每例 18 s 裡只有約 1 s 是真的在 GPU 上算；
+  CLI = 重取樣到 1.5 mm 1.8 s + 「predict」7.6 s（其中大部分是每次重新建立 nnU-Net predictor、載 checkpoint、開/關
+  前處理與輸出的 worker pool）+ 重取樣回原網格 1.8 s + python/torch import 與存檔約 7 s
+  pred（模型只載一次、直接 predict_single_npy_array）= 讀檔+重取樣 2.5–3 s（CPU）+ 推論 1.0 s（GPU）+ 回原網格 0.5–1 s（CPU）
+  → 每例約 1 GPU 秒、約 4–5 CPU 核秒
+
+python_api 有沒有避免重載模型？沒有。TS 2.18 的 python_api 每次呼叫都重新建立 nnUNetPredictor 並重開 worker pool，
+  只省掉 python/torch import（18 → 11 s/例）。真正只載一次模型要用本次寫的 pred 模式（bench/src/bench_ts.py 的 Pred 類別：
+  TS 的 as_closest_canonical + change_spacing(1.5 mm, order 1) → nnUNetPredictor（step 0.5、gaussian、無 TTA、fold 0）
+  → change_spacing 回原網格（order 0）+ undo_canonical），輸出與 CLI 逐體素完全相同（E/F 各 15 例 agreement = 1.00000）。
+
+輸出 mask 檢查（check_masks.txt）
+- 全部 165 個輸出：形狀與 affine 都和 5 mm 輸入相同；標籤只有 {0,1,2,3,4}，30 例每例 4 類都有
+  1 abdominal_cavity、2 thoracic_cavity、3 pericardium、4 mediastinum（ml 數值見 check_masks.txt）
+- CLI vs python_api：100% 一致；CLI vs pred（E/F 修正版）：100% 一致
+
+CPU 是否瓶頸
+- 單 process 時不是：GPU 幾乎閒置（0.6–11%），瓶頸是每例重建 predictor／啟動 process 的固定開銷與單執行緒重取樣。
+  TS 的 -nr 6/8 幾乎沒有平行效果（每個 process 實測只用 0.7–1.3 核）。
+- 解法是同一張 GPU 跑多個 process：10 個 process 時 GPU 98.8%、CPU 9.4/12 核，GPU 先滿，CPU 也接近上限。
+  12 CPU 對 1 張 H100 剛好夠；再多 process 只會變成 CPU 不足。
+- 重取樣搬到 Spark／CT-rate 省不了錢：10 個 process 時是 GPU 先滿（每例約 1 GPU 秒），費用由 GPU 秒決定；
+  把 CPU 前處理移走只會讓 nano5b 的 12 核比較空，NT 不會變少，反而多一條「先在 Spark 重取樣再傳」的流程。
+  只有在要用更少 CPU（例如每卡 <8 核）時才值得考慮。
+
+本次 benchmark 實際花費（sacct Elapsed × 1 GPU × 25 NT/GPU-h）
+- 499495 5:09 + 499518 9:37 + 499557 2:00 = 16:46 = 0.279 GPU-h ≈ 7.0 NT
+
+全量 23,868 例預估（建議用 pred 模式、每張 GPU 開 10 個 process、每張 GPU 配 12 CPU；1.0–1.2 s/例）
+GPU 數   牆鐘時間          GPU-h      費用（25 NT/GPU-h）    備註
+1 H100   6.6–8.0 h        6.6–8.0    約 166–199 NT          GPU 98.8%，符合 ≥70% 原則；normal partition（dev 2 h 不夠）
+2 H100   3.3–4.0 h        6.6–8.0    約 166–199 NT          2 個 1-GPU job 各跑一半（剛好用滿每人 2 個 running job）
+4 H100   1.7–2.0 h        6.6–8.0    約 166–199 NT          需單一 4-GPU、48 CPU 的 job；費用一樣，只是更快
+（每個 job 另加 1–2 分鐘啟動；多卡只要每卡都開 10 個 process，使用率就和 1 卡一樣，總費用不變）
+
+對照：照 CLI 原樣跑要 23,868 × 18.2 s = 121 GPU-h ≈ 3,020 NT；python_api 迴圈 74 GPU-h ≈ 1,860 NT；
+      pred 單 process 34 GPU-h ≈ 845 NT（GPU 11%，違反使用率原則）；pred 3 process 14 GPU-h ≈ 350 NT。
+
+建議配置
+- 1 張 H100、12 CPU、pred 模式 10 個 process、normal partition，約 8 小時、約 200 NT。
+  不急就用 1 卡；要當天拿到結果就開 2 個 1-GPU job（費用相同、約 4 小時）。不需要 4 卡。
+- 正式跑之前，sbatch 裡同樣背景記 nvidia-smi，只 wait worker 的 pid；前 500 例確認穩態約 1.0–1.2 s/例、GPU ≥70%。
+- 資料搬運（GPU 以外的時間成本，不收 NT）：vol5 全量約 483 GB（Spark 13,168 例 260 GB + CT-rate 10,700 例 223 GB）。
+  Spark→nano5b 實測約 57 MB/s → 約 2.4 小時。nano5b 上的 nod5 env 有 blosc2 4.15，可以直接傳 vol5 .npz，
+  在 worker 裡用 a5_prep.load_vol5 讀，不用先轉成 NIfTI（省 Spark 的轉檔時間；NIfTI 平均也約 20 MB/例，不會更小）。
+  CT-rate 那一半目前沒有通到 nano5b 的 ControlMaster，要經 Spark 分批中繼（每批傳完即刪 Spark 暫存），不走 Mac。
+- 輸出只有 mask（約 0.24 MB/例，全量約 6 GB），跑完 rsync 回 CT-rate 即可。
+
+檔案
+- nano5b /work/u3254574/Tony/hiatal_hernia_5mm/H_trunk/bench/：src/（bench_ts.py、bench*_1gpu.sbatch、check_masks.py、analyze.py、
+  mk_bench_nii.py）、times_<mode>_s*.csv（每例秒數）、gpu.csv／gpu_<job>.csv、cpu_top*.txt、phases*.txt、log_*.txt、
+  slurm_*.out、check_masks.txt、out_<mode>/（mask）、nii/（30 例 5 mm 輸入）
+- 小檔複本：CT-rate /media/daikso/Tony/CT-rate/owl18/hiatal_hernia_5mm/H_trunk/bench_nano5b/

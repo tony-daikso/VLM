@@ -1,0 +1,58 @@
+{
+ "preset": "5mm",
+ "radar_root": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm",
+ "owl_root": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm",
+ "opt6_runs": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm",
+ "emb_runs": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/nodule3_emb/runs",
+ "radar_h5": "/media/daikso/Tony/CT-rate/owl18/all5mm/features/radar5/ctrate_radar5.h5",
+ "out": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm",
+ "sets": [
+  "R4"
+ ],
+ "opt6_runs_used": {
+  "opt6": [
+   "ens8_mt_age",
+   "mt11_age",
+   "mt11_age_s1",
+   "mt11_age_s2",
+   "mt6_age",
+   "mt6_age_s1",
+   "mt6_age_s2",
+   "mt6_age_s3",
+   "mt6_age_s4",
+   "mt6_rules",
+   "nod_rflat2_age",
+   "nod_rflat2_kg_age",
+   "nod_rflat2_nodmass_weak",
+   "nod_rflat2_nodsmall_dw",
+   "nod_rflat2_nodsmall_dw_nodmass_weak",
+   "nod_rflat2_unm05",
+   "nod_rflat2_w0",
+   "nod_rflat_lb_kg",
+   "nod_rflat_lb_w0"
+  ],
+  "opt6_radar": [
+   "nod_rflat2_age",
+   "nod_rflat2_kg_age",
+   "nod_rflat2_nodmass_weak",
+   "nod_rflat2_nodsmall_dw",
+   "nod_rflat2_nodsmall_dw_nodmass_weak",
+   "nod_rflat2_unm05",
+   "nod_rflat2_w0",
+   "nod_rflat_lb_kg",
+   "nod_rflat_lb_w0"
+  ],
+  "opt6_owl": [
+   "ens8_mt_age",
+   "mt11_age",
+   "mt11_age_s1",
+   "mt11_age_s2",
+   "mt6_age",
+   "mt6_age_s1",
+   "mt6_age_s2",
+   "mt6_age_s3",
+   "mt6_age_s4",
+   "mt6_rules"
+  ]
+ }
+}

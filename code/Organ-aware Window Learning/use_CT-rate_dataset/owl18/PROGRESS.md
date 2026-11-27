@@ -1,0 +1,7 @@
+- [2026-11-13 16:59] patches.py shard=0/4: 15/15 cases preprocessed+patched in 228s; stats -> /media/daikso/Tony/CT-rate/owl18/pilot/pilot/out/mask_stats.csv
+- [2026-11-13 16:59] patches.py shard=2/4: 15/15 cases preprocessed+patched in 239s; stats -> /media/daikso/Tony/CT-rate/owl18/pilot/pilot/out/mask_stats.csv
+- [2026-11-13 16:59] patches.py shard=3/4: 15/15 cases preprocessed+patched in 254s; stats -> /media/daikso/Tony/CT-rate/owl18/pilot/pilot/out/mask_stats.csv
+- [2026-11-13 16:59] patches.py shard=1/4: 15/15 cases preprocessed+patched in 261s; stats -> /media/daikso/Tony/CT-rate/owl18/pilot/pilot/out/mask_stats.csv
+- [2026-11-13 17:25] extract.py shard=0/2 out=/media/daikso/Tony/CT-rate/owl18/pilot/pilot/out: 30 cases embedded in 22s
+- [2026-11-13 17:27] extract.py shard=1/2 out=/media/daikso/Tony/CT-rate/owl18/pilot/pilot/out: 30 cases embedded in 91s
+- [2026-11-14 06:58] run_full.py test_locked (official CT-RATE valid): 1552/1552 ids (ids_test_locked.txt, from split.csv volume+split only; no labels/reports read), 0 failed, 4 windows x 1552 emb/<window>/valid_*.npz, shape/dtype identical to train (emb 16x448 float16), all finite. Pilot 3 cases 06:18 (tag test_locked_pilot3), full 06:19-06:58 (2332 s, 1.51 s/case, workers=3). run_full.py gained --allow-test-locked and --tag (default behaviour unchanged; backup src/run_full.py.bak_traindev_20261114); logs: logs/run_full_test_locked.log, logs/full_log_test_locked.csv, logs/FULL_DONE_test_locked.json. Train/dev files and logs/FULL_DONE.json untouched (23868 per window). Not evaluated.

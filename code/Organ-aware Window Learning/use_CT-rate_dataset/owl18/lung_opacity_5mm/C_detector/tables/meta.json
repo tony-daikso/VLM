@@ -1,0 +1,50 @@
+{
+ "n_train": 15420,
+ "n_train_labeled": 15166,
+ "n_pos_train": 6408,
+ "n_dev": 2384,
+ "n_pos_dev": 988,
+ "meta": {
+  "B0 基準 s5（opt6 5 mm final）": {},
+  "B1 s5＋年齡性別（對照）": {
+   "C": 0.01,
+   "n_feat": 3,
+   "kind": "lr"
+  },
+  "M1 s5＋nod5 三類 log-prob": {
+   "C": 0.1,
+   "n_feat": 4,
+   "kind": "lr"
+  },
+  "M2 s5＋det5v2 統計（精簡）": {
+   "C": 0.1,
+   "n_feat": 15,
+   "kind": "lr"
+  },
+  "M3 s5＋兩偵測器統計（精簡）": {
+   "C": 0.1,
+   "n_feat": 29,
+   "kind": "lr"
+  },
+  "M4 s5＋兩偵測器統計（全部）": {
+   "C": 0.01,
+   "n_feat": 135,
+   "kind": "lr"
+  },
+  "M5 s5＋nod5 log-prob＋統計（精簡）": {
+   "C": 0.1,
+   "n_feat": 32,
+   "kind": "lr"
+  },
+  "M6 GBM s5＋nod5 log-prob＋統計（全部）": {
+   "C": null,
+   "n_feat": 138,
+   "kind": "hgb"
+  },
+  "M7 GBM s5＋det5v2 統計（全部）": {
+   "C": null,
+   "n_feat": 68,
+   "kind": "hgb"
+  }
+ }
+}

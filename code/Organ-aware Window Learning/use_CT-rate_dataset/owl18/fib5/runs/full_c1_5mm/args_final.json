@@ -1,0 +1,21 @@
+{
+ "mode": "final",
+ "root": "/work/u3254574/Tony/fib5",
+ "cfg": "full_c1_5mm",
+ "folds": "0,1,2,3,4",
+ "epochs": 12,
+ "n_train": 128,
+ "bs": 8,
+ "lr": 0.0001,
+ "lr_head": 0.001,
+ "wd": 0.0001,
+ "drop": 0.25,
+ "bench_steps": 60,
+ "seed": 0,
+ "io_threads": 12,
+ "ahead": 24,
+ "cases_dir": "/work/u3254574/Tony/fib5/work/patches",
+ "ram": 1,
+ "max_cases": 0,
+ "init_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+}

@@ -1,0 +1,18 @@
+{
+ "n_avgpool_even": 5,
+ "mean": -199105.703125,
+ "std": 13220217.0,
+ "clip": [
+  -1024.0,
+  100.0
+ ],
+ "stem_w_absmax_orig": 1.9698646068572998,
+ "stem_w_absmax_reparam": 1.0,
+ "alpha": 11941.692698932982,
+ "stem_norm_eps": 1426.0402451574932,
+ "pad_value": -353.4585464857651,
+ "reparam_rel_err_fp64": 3.0981776606807584e-13,
+ "epoch_ckpt": 175,
+ "trainer": "nnUNetTrainer_D5FT",
+ "n_params": 90296576
+}

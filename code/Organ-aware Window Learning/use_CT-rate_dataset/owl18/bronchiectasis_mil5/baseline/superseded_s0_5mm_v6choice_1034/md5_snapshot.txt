@@ -1,0 +1,8 @@
+9d878ed60fb0e4996952c0c0352ae458  bronchiectasis_mil5/baseline/dev_scores.csv
+ba98995c58d65eece1f8997671052108  bronchiectasis_mil5/baseline/meta.json
+b3298786cfbdae860b8e0e5f5e243208  bronchiectasis_mil5/baseline/oof_scores.csv
+78d33aca594c78ddb3492d1065cf26fb  bronchiectasis_mil5/baseline/per_finding.csv
+9d878ed60fb0e4996952c0c0352ae458  airway_5mm_restack/s0_5mm/dev_scores.csv
+b3298786cfbdae860b8e0e5f5e243208  airway_5mm_restack/s0_5mm/oof_scores.csv
+78d33aca594c78ddb3492d1065cf26fb  airway_5mm_restack/s0_5mm/per_finding.csv
+2026-11-23 10:41:42

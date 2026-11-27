@@ -1,0 +1,41 @@
+part,subgroup,kind,npos,nneg,evaluated
+OOF,大小：小,陽性子群 對 全部陰性,759,18471,True
+OOF,大小：大（large／moderate）,陽性子群 對 全部陰性,22,18471,True
+OOF,大小：未寫,陽性子群 對 全部陰性,2232,18471,True
+OOF,型別：滑動,陽性子群 對 全部陰性,2167,18471,True
+OOF,型別：食道旁,陽性子群 對 全部陰性,121,18471,True
+OOF,型別：未寫,陽性子群 對 全部陰性,725,18471,True
+OOF,小 × 滑動,陽性子群 對 全部陰性,381,18471,True
+OOF,大型或混合／食道旁（tier T1）,陽性子群 對 全部陰性,134,18471,True
+OOF,CNN crop 部分超出（z_cov<1）,陽性子群 對 全部陰性,24,18471,True
+OOF,CNN crop 部分超出（z_cov<1）群內,群內陽 對 群內陰,24,151,True
+OOF,CNN crop 覆蓋<75%,陽性子群 對 全部陰性,2,18471,False
+OOF,CNN crop 覆蓋<75% 群內,群內陽 對 群內陰,2,30,False
+OOF,無食道 mask,陽性子群 對 全部陰性,0,18471,False
+OOF,無食道 mask 群內,群內陽 對 群內陰,0,1,False
+OOF,全部陽性 對 高通報群陰性,全部陽性 對 高通報群陰性,3013,6429,True
+OOF,全部陽性 對 全部陰性,全部,3013,18471,True
+OOF,MIL bag 退路錨點（無食道）,陽性子群 對 全部陰性,0,18471,False
+OOF,MIL bag 退路錨點（無食道）群內,群內陽 對 群內陰,0,1,False
+OOF,MIL bag z 部分超出（bag z_cov<1）,陽性子群 對 全部陰性,24,18471,True
+OOF,MIL bag z 部分超出（bag z_cov<1）群內,群內陽 對 群內陰,24,151,True
+dev,大小：小,陽性子群 對 全部陰性,93,2031,True
+dev,大小：大（large／moderate）,陽性子群 對 全部陰性,1,2031,False
+dev,大小：未寫,陽性子群 對 全部陰性,259,2031,True
+dev,型別：滑動,陽性子群 對 全部陰性,245,2031,True
+dev,型別：食道旁,陽性子群 對 全部陰性,15,2031,True
+dev,型別：未寫,陽性子群 對 全部陰性,93,2031,True
+dev,小 × 滑動,陽性子群 對 全部陰性,51,2031,True
+dev,大型或混合／食道旁（tier T1）,陽性子群 對 全部陰性,16,2031,True
+dev,CNN crop 部分超出（z_cov<1）,陽性子群 對 全部陰性,2,2031,False
+dev,CNN crop 部分超出（z_cov<1）群內,群內陽 對 群內陰,2,17,False
+dev,CNN crop 覆蓋<75%,陽性子群 對 全部陰性,1,2031,False
+dev,CNN crop 覆蓋<75% 群內,群內陽 對 群內陰,1,4,False
+dev,無食道 mask,陽性子群 對 全部陰性,0,2031,False
+dev,無食道 mask 群內,群內陽 對 群內陰,0,0,False
+dev,全部陽性 對 高通報群陰性,全部陽性 對 高通報群陰性,353,715,True
+dev,全部陽性 對 全部陰性,全部,353,2031,True
+dev,MIL bag 退路錨點（無食道）,陽性子群 對 全部陰性,0,2031,False
+dev,MIL bag 退路錨點（無食道）群內,群內陽 對 群內陰,0,0,False
+dev,MIL bag z 部分超出（bag z_cov<1）,陽性子群 對 全部陰性,2,2031,False
+dev,MIL bag z 部分超出（bag z_cov<1）群內,群內陽 對 群內陰,2,17,False

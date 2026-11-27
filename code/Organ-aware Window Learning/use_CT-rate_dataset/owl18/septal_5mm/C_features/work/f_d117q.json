@@ -1,0 +1,14 @@
+{
+ "set": "d117q",
+ "kind": "hgb",
+ "dim": 291,
+ "n_keep_all": 291,
+ "n_train_all": 21406,
+ "oof_auc_all_allrows": 0.8311338637419727,
+ "oof_auc_all_op": 0.7185983540600756,
+ "n_keep_op": 291,
+ "n_train_op": 8808,
+ "oof_auc_op_allrows": 0.8081638846332785,
+ "oof_auc_op_op": 0.7122224471110716,
+ "sec": 28
+}

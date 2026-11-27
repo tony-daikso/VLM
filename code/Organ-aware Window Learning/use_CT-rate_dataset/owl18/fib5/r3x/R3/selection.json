@@ -1,0 +1,8 @@
+{
+ "selection": {
+  "set": "A+Xm+Qn",
+  "C": 0.01,
+  "oof_M1": 0.8253512640347119,
+  "rule": "max train 5-fold OOF M1 AUROC (明顯 vs 陰性, grey removed); dev not used"
+ }
+}

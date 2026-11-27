@@ -1,0 +1,151 @@
+{
+ "hist": [
+  {
+   "epoch": 1,
+   "train_loss_sampled": 0.7015312063066583,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 44.32973766326904,
+   "img_per_s": 8662.35669872183,
+   "val_loss_bal": 0.6527420712277863,
+   "val_auc": 0.7797001153402537,
+   "val_auc_bal": 0.6774672730161893,
+   "pred_sec": 5.020583868026733
+  },
+  {
+   "epoch": 2,
+   "train_loss_sampled": 0.6507656158585298,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 39.67620372772217,
+   "img_per_s": 9678.345303275457,
+   "val_loss_bal": 0.6755245920310042,
+   "val_auc": 0.8030977096721041,
+   "val_auc_bal": 0.7411491480597053,
+   "pred_sec": 4.053979873657227
+  },
+  {
+   "epoch": 3,
+   "train_loss_sampled": 0.5456930438154622,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 40.61279368400574,
+   "img_per_s": 9455.148616166933,
+   "val_loss_bal": 0.6106140986460598,
+   "val_auc": 0.8068691528899141,
+   "val_auc_bal": 0.7550645968090967,
+   "pred_sec": 4.030916213989258
+  },
+  {
+   "epoch": 4,
+   "train_loss_sampled": 0.5423553013487866,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 40.67017388343811,
+   "img_per_s": 9441.808660581464,
+   "val_loss_bal": 0.5954454449553341,
+   "val_auc": 0.8563556141410813,
+   "val_auc_bal": 0.7895572985720818,
+   "pred_sec": 4.021430015563965
+  },
+  {
+   "epoch": 5,
+   "train_loss_sampled": 0.47259830408974696,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 40.85131049156189,
+   "img_per_s": 9399.9432424406,
+   "val_loss_bal": 0.592753004200232,
+   "val_auc": 0.8737573460756852,
+   "val_auc_bal": 0.8138395231361134,
+   "pred_sec": 4.034284830093384
+  },
+  {
+   "epoch": 6,
+   "train_loss_sampled": 0.5021241797428382,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 39.39737939834595,
+   "img_per_s": 9746.841182439708,
+   "val_loss_bal": 0.6022086970862905,
+   "val_auc": 0.8716885446989253,
+   "val_auc_bal": 0.7856710348663991,
+   "pred_sec": 4.008319139480591
+  },
+  {
+   "epoch": 7,
+   "train_loss_sampled": 0.447857599117254,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 40.537949323654175,
+   "img_per_s": 9472.605457522079,
+   "val_loss_bal": 0.5694198781443727,
+   "val_auc": 0.8772267076765347,
+   "val_auc_bal": 0.8055870537175426,
+   "pred_sec": 4.031753778457642
+  },
+  {
+   "epoch": 8,
+   "train_loss_sampled": 0.45168477139974894,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 40.69363617897034,
+   "img_per_s": 9436.364897724317,
+   "val_loss_bal": 0.63505419366169,
+   "val_auc": 0.868356492923967,
+   "val_auc_bal": 0.7985509183174493,
+   "pred_sec": 4.026182651519775
+  },
+  {
+   "epoch": 9,
+   "train_loss_sampled": 0.4110300686014326,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 40.86495041847229,
+   "img_per_s": 9396.805723919819,
+   "val_loss_bal": 0.6036740623084041,
+   "val_auc": 0.859852437707109,
+   "val_auc_bal": 0.8041716968237402,
+   "pred_sec": 4.040646553039551
+  },
+  {
+   "epoch": 10,
+   "train_loss_sampled": 0.4125100409514026,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 42.857059717178345,
+   "img_per_s": 8960.017381828968,
+   "val_loss_bal": 0.653661986501914,
+   "val_auc": 0.8668918547811282,
+   "val_auc_bal": 0.8081895683389781,
+   "pred_sec": 4.089443922042847
+  },
+  {
+   "epoch": 11,
+   "train_loss_sampled": 0.3667498221130748,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 41.79596424102783,
+   "img_per_s": 9187.489916144996,
+   "val_loss_bal": 0.5821412603939172,
+   "val_auc": 0.8638069606927739,
+   "val_auc_bal": 0.8206519446342387,
+   "pred_sec": 4.048608303070068
+  },
+  {
+   "epoch": 12,
+   "train_loss_sampled": 0.4129645202897097,
+   "aux_loss_sampled": 0.0,
+   "epoch_sec": 40.530280113220215,
+   "img_per_s": 9474.397880481127,
+   "val_loss_bal": 0.6458062439014371,
+   "val_auc": 0.8670932425257685,
+   "val_auc_bal": 0.814199544961234,
+   "pred_sec": 4.0388994216918945
+  }
+ ],
+ "best_epoch": 7,
+ "best_val_loss": 0.5694198781443727,
+ "n_tr": 8423,
+ "n_tr_pos": 661,
+ "n_va": 930,
+ "propensity_auc_tr": 0.7994186737747535,
+ "draw_diag": {
+  "pos_age": 62.03328290468986,
+  "neg_age_w": 61.75836260318511,
+  "pos_lung": 3200.9789258698947,
+  "neg_lung_w": 3215.1088883127154,
+  "neg_hard_w": 1.7809392980881507,
+  "neg_hard_raw": 1.137335738211801,
+  "pos_hard": 1.6717095310136156
+ }
+}

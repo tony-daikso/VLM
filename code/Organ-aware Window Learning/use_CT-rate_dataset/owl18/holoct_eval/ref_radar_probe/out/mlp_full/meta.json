@@ -1,0 +1,61 @@
+{
+ "model": "mlp",
+ "feat": "full",
+ "d": 9508,
+ "n_train": 21484,
+ "n_dev": 2384,
+ "h5": "/media/daikso/Tony/CT-rate/owl18/all5mm/features/radar5.h5",
+ "labels": "/media/daikso/Tony/CT-rate/owl18/labels_disease18_v6_1.csv (v6_1 binary, NaN masked)",
+ "split": "/media/daikso/Tony/CT-rate/owl18/split.csv",
+ "selection": "train-only 5-fold patient-level CV (split.csv fold), pooled OOF AUROC",
+ "chosen": {
+  "h": 256,
+  "wd": 0.01,
+  "epochs": 16
+ },
+ "oof_macro_chosen": 0.8346717605350619,
+ "grid": [
+  {
+   "h": 256,
+   "wd": 0.01
+  },
+  {
+   "h": 256,
+   "wd": 0.1
+  },
+  {
+   "h": 1024,
+   "wd": 0.01
+  },
+  {
+   "h": 1024,
+   "wd": 0.1
+  }
+ ],
+ "max_epochs": 30,
+ "oof_macro": 0.8346717605350619,
+ "dev_macro": 0.8344231866264562,
+ "dev_auroc": {
+  "medical_material": 0.90072,
+  "arterial_wall_calcification": 0.94665,
+  "cardiomegaly": 0.93683,
+  "pericardial_effusion": 0.86765,
+  "coronary_artery_wall_calcification": 0.92336,
+  "hiatal_hernia": 0.81423,
+  "lymphadenopathy": 0.87161,
+  "emphysema": 0.75481,
+  "atelectasis": 0.74281,
+  "lung_nodule": 0.67992,
+  "lung_opacity": 0.86575,
+  "pulmonary_fibrotic_sequela": 0.70279,
+  "pleural_effusion": 0.98274,
+  "mosaic_attenuation_pattern": 0.81251,
+  "peribronchial_thickening": 0.75237,
+  "consolidation": 0.88669,
+  "bronchiectasis": 0.71982,
+  "interlobular_septal_thickening": 0.85838
+ },
+ "sec": 5287,
+ "threads": 2,
+ "device": "cpu"
+}

@@ -1,0 +1,7 @@
+route,role,kind,variant,fused,path,primary,n_case_set,n_covered,n確定,n陰性,has_bx,status,n_feat,inner_choice_pbt,inner_choice_bx
+H_B_p（自己對自己）,val,score,H_B_p,True,/media/daikso/Tony/CT-rate/owl18/pbt_wall/compare/work/validation_inputs/train3_H_B_p.csv,False,2699,2699,700,1300,False,ok,,,
+H_A_p2,val,score,H_A_p2,True,/media/daikso/Tony/CT-rate/owl18/pbt_wall/compare/work/validation_inputs/train3_H_A_p2.csv,False,2699,2699,700,1300,False,ok,,,
+H_A_p2h,val,score,H_A_p2h,True,/media/daikso/Tony/CT-rate/owl18/pbt_wall/compare/work/validation_inputs/train3_H_A_p2h.csv,False,2699,2699,700,1300,False,ok,,,
+H_L0_p,val,score,H_L0_p,True,/media/daikso/Tony/CT-rate/owl18/pbt_wall/compare/work/validation_inputs/train3_H_L0_p.csv,False,2699,2699,700,1300,False,ok,,,
+H_L0_p 堆疊路徑測試,val,score,H_L0_p,False,/media/daikso/Tony/CT-rate/owl18/pbt_wall/compare/work/validation_inputs/train3_H_L0_p.csv,False,2699,2699,700,1300,False,ok,,,
+noise50 特徵（洩漏檢查）+HB,val,feature,,,/media/daikso/Tony/CT-rate/owl18/pbt_wall/compare/work/validation_inputs/noise50.csv,False,2699,2699,700,1300,True,ok,50.0,"['HB_only', 'HB_only', 'HB_only', 'HB_only', 'HB_only']","['HB_only', 'HB_only', 'HB_only', 'HB_only', 'HB_only']"

@@ -1,0 +1,163 @@
+{
+ "exp": "E1_bone",
+ "agg": "sel",
+ "std": "pooled",
+ "name": "E1_bone__sel",
+ "candidates": [
+  "E1_bone__mean",
+  "E1_bone__max"
+ ],
+ "choice": {
+  "medical_material": {
+   "run": "E1_bone__max",
+   "oof": {
+    "E1_bone__mean": 0.8569219031906766,
+    "E1_bone__max": 0.8578764919894457
+   }
+  },
+  "arterial_wall_calcification": {
+   "run": "E1_bone__max",
+   "oof": {
+    "E1_bone__mean": 0.914787707423818,
+    "E1_bone__max": 0.9202143970852987
+   }
+  },
+  "cardiomegaly": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.949736355043417,
+    "E1_bone__max": 0.949137891401294
+   }
+  },
+  "pericardial_effusion": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.8468742525593161,
+    "E1_bone__max": 0.8483683419369861
+   }
+  },
+  "coronary_artery_wall_calcification": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.8823695417360201,
+    "E1_bone__max": 0.8814743104496464
+   }
+  },
+  "hiatal_hernia": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.7996914348809738,
+    "E1_bone__max": 0.7958244568429765
+   }
+  },
+  "lymphadenopathy": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.8457438257097306,
+    "E1_bone__max": 0.8281076772163696
+   }
+  },
+  "emphysema": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.7570050820804785,
+    "E1_bone__max": 0.7419091523143359
+   }
+  },
+  "atelectasis": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.7295593977806677,
+    "E1_bone__max": 0.7249658559634705
+   }
+  },
+  "lung_nodule": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.630933345776504,
+    "E1_bone__max": 0.6213562545498097
+   }
+  },
+  "lung_opacity": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.7578004403563455,
+    "E1_bone__max": 0.7511990273251621
+   }
+  },
+  "pulmonary_fibrotic_sequela": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.670223125033771,
+    "E1_bone__max": 0.6520253485167774
+   }
+  },
+  "pleural_effusion": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.9794852785453266,
+    "E1_bone__max": 0.9792994060070608
+   }
+  },
+  "mosaic_attenuation_pattern": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.8135789889486394,
+    "E1_bone__max": 0.8070199555910668
+   }
+  },
+  "peribronchial_thickening": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.7307927191152899,
+    "E1_bone__max": 0.7226178203827667
+   }
+  },
+  "consolidation": {
+   "run": "E1_bone__max",
+   "oof": {
+    "E1_bone__mean": 0.7972770415553336,
+    "E1_bone__max": 0.812532635196531
+   }
+  },
+  "bronchiectasis": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.6899403155769196,
+    "E1_bone__max": 0.65692185927104
+   }
+  },
+  "interlobular_septal_thickening": {
+   "run": "E1_bone__mean",
+   "oof": {
+    "E1_bone__mean": 0.7845157567412029,
+    "E1_bone__max": 0.7810570635834677
+   }
+  }
+ },
+ "chosen": {
+  "medical_material": "max",
+  "arterial_wall_calcification": "max",
+  "cardiomegaly": "mean",
+  "pericardial_effusion": "mean",
+  "coronary_artery_wall_calcification": "mean",
+  "hiatal_hernia": "mean",
+  "lymphadenopathy": "mean",
+  "emphysema": "mean",
+  "atelectasis": "mean",
+  "lung_nodule": "mean",
+  "lung_opacity": "mean",
+  "pulmonary_fibrotic_sequela": "mean",
+  "pleural_effusion": "mean",
+  "mosaic_attenuation_pattern": "mean",
+  "peribronchial_thickening": "mean",
+  "consolidation": "max",
+  "bronchiectasis": "mean",
+  "interlobular_septal_thickening": "mean"
+ },
+ "models": "per finding: model_full.pt / model_folds.pt of the chosen run (column of that finding)",
+ "caveat": "per-finding choice mean vs MIL max (findings with >= 2 units) on the same OOF (mild optimism)",
+ "oof_macro": 0.8032707435642155,
+ "dev_macro": 0.8089186388091001,
+ "sec": 1559
+}

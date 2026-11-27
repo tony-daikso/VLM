@@ -1,0 +1,40 @@
+{
+ "oof": {
+  "all": {
+   "post_top": 0.3017,
+   "post_all": 0.303,
+   "dsub_top": 0.0,
+   "dsub_all": 0.0,
+   "dense_top": 0.0149,
+   "dense_all": 0.0199,
+   "n": 11778
+  },
+  "pos": {
+   "post_top": 0.3658,
+   "post_all": 0.3173,
+   "dsub_top": 0.0,
+   "dsub_all": 0.0,
+   "dense_top": 0.0096,
+   "dense_all": 0.0288,
+   "n": 929
+  },
+  "neg": {
+   "post_top": 0.2963,
+   "post_all": 0.3018,
+   "dsub_top": 0.0,
+   "dsub_all": 0.0,
+   "dense_top": 0.0153,
+   "dense_all": 0.0191,
+   "n": 10849
+  },
+  "fp_sens80": {
+   "post_top": 0.3314,
+   "post_all": 0.3121,
+   "dsub_top": 0.0,
+   "dsub_all": 0.0,
+   "dense_top": 0.0084,
+   "dense_all": 0.0143,
+   "n": 2399
+  }
+ }
+}

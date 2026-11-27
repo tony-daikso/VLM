@@ -1,0 +1,21 @@
+--name nod_rflat2_w0 --tasks lung_nodule --head rflat --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name nod_meanr2_w0 --tasks lung_nodule --head mean_r --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name nod_rflat2_age --tasks lung_nodule --head rflat --w age --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name nod_rflat2_unm05 --tasks lung_nodule --head rflat --w unm0.5 --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name nod_rflat2_nodsmall_dw --tasks lung_nodule --head rflat --w nodsmall_dw --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name nod_rflat2_nodmass_weak --tasks lung_nodule --head rflat --w nodmass_weak --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name nod_rflat2_nodsmall_dw_nodmass_weak --tasks lung_nodule --head rflat --w nodsmall_dw+nodmass_weak --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name nod_meanr2_age --tasks lung_nodule --head mean_r --w age --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name nod_meanr2_nodsmall_dw_nodmass_weak --tasks lung_nodule --head mean_r --w nodsmall_dw+nodmass_weak --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name nod_rflat2_kg_age --tasks lung_nodule --head rflat --std kgroup --w age --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name fs_meanr2_w0 --tasks pulmonary_fibrotic_sequela --head mean_r --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name fs_meanr2_age --tasks pulmonary_fibrotic_sequela --head mean_r --w age --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name at_meanr2_w0 --tasks atelectasis --head mean_r --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name at_meanr2_age --tasks atelectasis --head mean_r --w age --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name bx_meanr2_w0 --tasks bronchiectasis --head mean_r --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name bx_meanr2_age --tasks bronchiectasis --head mean_r --w age --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name pbt_meanr2_w0 --tasks peribronchial_thickening --head mean_r --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name pbt_meanr2_age --tasks peribronchial_thickening --head mean_r --w age --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name pbt_meanr2_kg --tasks peribronchial_thickening --head mean_r --std kgroup --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name em_meanr2_w0 --tasks emphysema --head mean_r --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3
+--name em_meanr2_age --tasks emphysema --head mean_r --w age --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3

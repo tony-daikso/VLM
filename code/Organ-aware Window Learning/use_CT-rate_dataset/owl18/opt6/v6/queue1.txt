@@ -1,0 +1,30 @@
+--name mt6_age --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --w age
+--name mt6_agematch --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --w agematch
+--name mt6_unm05 --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --w unm0.5
+--name mt6_kg --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --std kgroup
+--name mt6_rules --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --w atelpe_mask+nodsmall_dw+nodmass_weak
+--name mt2_bx_pbt --tasks bronchiectasis,peribronchial_thickening --head mt
+--name mt6_h256 --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --hid 256
+--name nod_mean_lb_w0 --tasks lung_nodule --head mean --solver lbfgs
+--name at_mean_lb_w0 --tasks atelectasis --head mean --solver lbfgs
+--name bx_mean_lb_w0 --tasks bronchiectasis --head mean --solver lbfgs
+--name pbt_mean_lb_w0 --tasks peribronchial_thickening --head mean --solver lbfgs
+--name em_mean_lb_w0 --tasks emphysema --head mean --solver lbfgs
+--name nod_rflat_lb_w0 --tasks lung_nodule --head rflat --solver lbfgs
+--name fs_rflat_lb_w0 --tasks pulmonary_fibrotic_sequela --head rflat --solver lbfgs
+--name at_rflat_lb_w0 --tasks atelectasis --head rflat --solver lbfgs
+--name bx_rflat_lb_w0 --tasks bronchiectasis --head rflat --solver lbfgs
+--name pbt_rflat_lb_w0 --tasks peribronchial_thickening --head rflat --solver lbfgs
+--name em_rflat_lb_w0 --tasks emphysema --head rflat --solver lbfgs
+--name nod_meanr_lb_w0 --tasks lung_nodule --head mean_r --solver lbfgs
+--name fs_meanr_lb_w0 --tasks pulmonary_fibrotic_sequela --head mean_r --solver lbfgs
+--name at_meanr_lb_w0 --tasks atelectasis --head mean_r --solver lbfgs
+--name pbt_meanr_lb_w0 --tasks peribronchial_thickening --head mean_r --solver lbfgs
+--name nod_mean_lb_kg --tasks lung_nodule --head mean --solver lbfgs --std kgroup
+--name pbt_mean_lb_kg --tasks peribronchial_thickening --head mean --solver lbfgs --std kgroup
+--name nod_rflat_lb_kg --tasks lung_nodule --head rflat --solver lbfgs --std kgroup
+--name pbt_rflat_lb_kg --tasks peribronchial_thickening --head rflat --solver lbfgs --std kgroup
+--name fs_mean_lb_kg --tasks pulmonary_fibrotic_sequela --head mean --solver lbfgs --std kgroup
+--name at_max_w0 --tasks atelectasis --head max --wds 3e-2,1e-1
+--name at_milasym_w0 --tasks atelectasis --head milasym --wds 3e-2,1e-1
+--name fs_lse_w0 --tasks pulmonary_fibrotic_sequela --head lse --wds 3e-2,1e-1

@@ -1,0 +1,129 @@
+{
+ "cfg": "V1_up2",
+ "args": {
+  "cfg": "V1_up2",
+  "epochs": 12,
+  "n_train": 256,
+  "bs": 8,
+  "lr": 0.0001,
+  "lr_head": 0.001,
+  "wd": 0.0001,
+  "drop": 0.25,
+  "seed": 0,
+  "threads": 6,
+  "chunk": 1024,
+  "max_cases": 0,
+  "up": 2,
+  "susp": "",
+  "eval_every": 2,
+  "init_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "script": "nm_train2.py",
+  "hu": [
+   -1000.0,
+   400.0
+  ],
+  "ps": 64,
+  "stride": 32,
+  "lung_frac": 0.2
+ },
+ "best_epoch": 12,
+ "epochs": 12,
+ "train_loss_first3_last3": [
+  1.088,
+  1.0301
+ ],
+ "train_loss_curve": [
+  1.098,
+  1.103,
+  1.064,
+  1.085,
+  1.048,
+  1.032,
+  1.028,
+  1.028,
+  1.009,
+  1.038,
+  1.048,
+  1.004
+ ],
+ "last": {
+  "確定vs明確否認": [
+   0.751,
+   0.673,
+   0.83
+  ],
+  "確定vs陰性": [
+   0.701,
+   0.636,
+   0.765
+  ],
+  "OvR陰性": [
+   0.677,
+   0.624,
+   0.731
+  ],
+  "OvR可能": [
+   0.605,
+   0.547,
+   0.664
+  ],
+  "OvR確定": [
+   0.657,
+   0.597,
+   0.718
+  ]
+ },
+ "attn_last_def": {
+  "cases": 85,
+  "nodule_in_bag": 1.0,
+  "top1": 0.035,
+  "chance_top1": 0.016,
+  "top10": 0.2,
+  "chance_top10": 0.144,
+  "mass_ratio_median": 1.26
+ },
+ "attn_last_deny_mass_ratio_median": 1.48,
+ "best": {
+  "確定vs明確否認": [
+   0.751,
+   0.673,
+   0.83
+  ],
+  "確定vs陰性": [
+   0.701,
+   0.636,
+   0.765
+  ],
+  "OvR陰性": [
+   0.677,
+   0.624,
+   0.731
+  ],
+  "OvR可能": [
+   0.605,
+   0.547,
+   0.664
+  ],
+  "OvR確定": [
+   0.657,
+   0.597,
+   0.718
+  ]
+ },
+ "attn_best_def": {
+  "cases": 85,
+  "nodule_in_bag": 1.0,
+  "top1": 0.035,
+  "chance_top1": 0.016,
+  "top10": 0.2,
+  "chance_top10": 0.144,
+  "mass_ratio_median": 1.26
+ },
+ "attn_best_deny_mass_ratio_median": 1.48,
+ "epoch_sec_mean": 56.9,
+ "img_per_s": 7237,
+ "val_sec_mean": 95.0,
+ "gpu_util_mean_all": 55.7,
+ "gpu_util_mean_active": 81.0,
+ "wall": "V1_up2 rc=0 sec=1826 gpu_util_mean=55.7% (n=365) end=2026-11-25 16:51:09"
+}

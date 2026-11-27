@@ -1,0 +1,163 @@
+{
+ "exp": "E1_mediastinal",
+ "agg": "sel",
+ "std": "pooled",
+ "name": "E1_mediastinal__sel",
+ "candidates": [
+  "E1_mediastinal__mean",
+  "E1_mediastinal__max"
+ ],
+ "choice": {
+  "medical_material": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.8430243228819574,
+    "E1_mediastinal__max": 0.8066721208147991
+   }
+  },
+  "arterial_wall_calcification": {
+   "run": "E1_mediastinal__max",
+   "oof": {
+    "E1_mediastinal__mean": 0.9101751789183209,
+    "E1_mediastinal__max": 0.9130076799688231
+   }
+  },
+  "cardiomegaly": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.9442791964814183,
+    "E1_mediastinal__max": 0.943838752107526
+   }
+  },
+  "pericardial_effusion": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.8411401450292324,
+    "E1_mediastinal__max": 0.8445662943257075
+   }
+  },
+  "coronary_artery_wall_calcification": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.873387209527098,
+    "E1_mediastinal__max": 0.8722492872826434
+   }
+  },
+  "hiatal_hernia": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.7897089833036318,
+    "E1_mediastinal__max": 0.7810282077435489
+   }
+  },
+  "lymphadenopathy": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.8433041094608713,
+    "E1_mediastinal__max": 0.8229104244311722
+   }
+  },
+  "emphysema": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.7477235512445978,
+    "E1_mediastinal__max": 0.726396000300967
+   }
+  },
+  "atelectasis": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.7174324955441179,
+    "E1_mediastinal__max": 0.7038928415718043
+   }
+  },
+  "lung_nodule": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.6182034092598124,
+    "E1_mediastinal__max": 0.6086131513369044
+   }
+  },
+  "lung_opacity": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.7416617751817769,
+    "E1_mediastinal__max": 0.7296950111762343
+   }
+  },
+  "pulmonary_fibrotic_sequela": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.6580147038958232,
+    "E1_mediastinal__max": 0.6442070905603285
+   }
+  },
+  "pleural_effusion": {
+   "run": "E1_mediastinal__max",
+   "oof": {
+    "E1_mediastinal__mean": 0.972502852085169,
+    "E1_mediastinal__max": 0.9732593289657969
+   }
+  },
+  "mosaic_attenuation_pattern": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.8061310849066484,
+    "E1_mediastinal__max": 0.7907724655636253
+   }
+  },
+  "peribronchial_thickening": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.7281855366802222,
+    "E1_mediastinal__max": 0.7190419762543852
+   }
+  },
+  "consolidation": {
+   "run": "E1_mediastinal__max",
+   "oof": {
+    "E1_mediastinal__mean": 0.778678848074276,
+    "E1_mediastinal__max": 0.7868001313504809
+   }
+  },
+  "bronchiectasis": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.6724354907882275,
+    "E1_mediastinal__max": 0.6471832317745096
+   }
+  },
+  "interlobular_septal_thickening": {
+   "run": "E1_mediastinal__mean",
+   "oof": {
+    "E1_mediastinal__mean": 0.7603423165967247,
+    "E1_mediastinal__max": 0.7570876886735434
+   }
+  }
+ },
+ "chosen": {
+  "medical_material": "mean",
+  "arterial_wall_calcification": "max",
+  "cardiomegaly": "mean",
+  "pericardial_effusion": "mean",
+  "coronary_artery_wall_calcification": "mean",
+  "hiatal_hernia": "mean",
+  "lymphadenopathy": "mean",
+  "emphysema": "mean",
+  "atelectasis": "mean",
+  "lung_nodule": "mean",
+  "lung_opacity": "mean",
+  "pulmonary_fibrotic_sequela": "mean",
+  "pleural_effusion": "max",
+  "mosaic_attenuation_pattern": "mean",
+  "peribronchial_thickening": "mean",
+  "consolidation": "max",
+  "bronchiectasis": "mean",
+  "interlobular_septal_thickening": "mean"
+ },
+ "models": "per finding: model_full.pt / model_folds.pt of the chosen run (column of that finding)",
+ "caveat": "per-finding choice mean vs MIL max (findings with >= 2 units) on the same OOF (mild optimism)",
+ "oof_macro": 0.7921134150592924,
+ "dev_macro": 0.7976960584350812,
+ "sec": 1539
+}

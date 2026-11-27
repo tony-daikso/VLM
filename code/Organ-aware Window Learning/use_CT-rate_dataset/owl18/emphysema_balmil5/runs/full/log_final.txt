@@ -1,0 +1,14 @@
+[     0.4s] cohort hosts=spark,ct: 23867 rows, 23867 with patches
+[    17.0s] RAM pack spark_ct: 23867 cases, 37.5 GB in 17 s
+[    17.0s] best epochs [11, 10, 12, 10, 9] -> E* 10
+[    48.2s] final {"epoch": 1, "train_loss_sampled": 0.7046, "epoch_sec": 30.3778, "img_per_s": 23174.8206}
+[    78.0s] final {"epoch": 2, "train_loss_sampled": 0.6543, "epoch_sec": 29.7975, "img_per_s": 23626.1822}
+[   107.9s] final {"epoch": 3, "train_loss_sampled": 0.6198, "epoch_sec": 29.9511, "img_per_s": 23504.9702}
+[   137.9s] final {"epoch": 4, "train_loss_sampled": 0.6274, "epoch_sec": 29.9585, "img_per_s": 23499.162}
+[   167.8s] final {"epoch": 5, "train_loss_sampled": 0.6109, "epoch_sec": 29.9663, "img_per_s": 23493.0439}
+[   197.8s] final {"epoch": 6, "train_loss_sampled": 0.61, "epoch_sec": 29.9683, "img_per_s": 23491.4775}
+[   227.8s] final {"epoch": 7, "train_loss_sampled": 0.6126, "epoch_sec": 29.9759, "img_per_s": 23485.5379}
+[   257.7s] final {"epoch": 8, "train_loss_sampled": 0.5806, "epoch_sec": 29.9369, "img_per_s": 23516.149}
+[   287.6s] final {"epoch": 9, "train_loss_sampled": 0.5783, "epoch_sec": 29.9205, "img_per_s": 23529.0296}
+[   317.6s] final {"epoch": 10, "train_loss_sampled": 0.6019, "epoch_sec": 29.9244, "img_per_s": 23525.9224}
+[   322.3s] final done

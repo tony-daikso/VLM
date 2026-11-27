@@ -1,0 +1,58 @@
+{
+ "tag": "cmp_emb_final",
+ "time": "2026-11-19 16:28",
+ "case_info": {
+  "case_file": "work/ids_emb5.txt",
+  "n_listed": 3567,
+  "n_test_dropped": 0,
+  "n_in_master": 3567
+ },
+ "sets": [
+  "train",
+  "dev"
+ ],
+ "nboot": 1000,
+ "label": "v3 y3_L1",
+ "baseline": "H_B_p",
+ "verdict": {
+  "gates_thresholds": {
+   "G1_dAUC": 0.01,
+   "G1_dProxy": 0.015,
+   "G2_dProxy": 0.005,
+   "G3_dAUC": 0.02,
+   "STOP_dAUC": 0.005,
+   "D1_dProxy": 0.01,
+   "S0_prior_dProxy": 0.005,
+   "MIN_POS": 30,
+   "MIN_NEG": 30,
+   "SMALL_POS": 100
+  },
+  "primary": {
+   "measure": [
+    null,
+    null
+   ],
+   "a1": [
+    null,
+    null
+   ],
+   "s0": [
+    "S0 5mm 凍結嵌入（H·B＋嵌入・LR 主）",
+    "registry primary"
+   ]
+  },
+  "measure": null,
+  "s0": {
+   "route": "S0 5mm 凍結嵌入（H·B＋嵌入・LR 主）",
+   "Δproxy": 0.025904032755758588,
+   "Δproxy_lo": 0.008835619688034058,
+   "A1先驗下修": false,
+   "G1式": false,
+   "G3式": true
+  },
+  "D1_決策": "未判定：量測、A1 尚無可比較的輸出"
+ },
+ "n_train": 2699,
+ "test_locked": "never read",
+ "dev_used": true
+}

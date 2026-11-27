@@ -1,0 +1,163 @@
+{
+ "variant": "5mm",
+ "bases": [
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/lin_gate",
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/mlp_gate",
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/shared_mlp",
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/organ_attn",
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/xgb",
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm/v6/runs/E2__sel__stdunit",
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm/v6/runs/E3_late__sel__stdunit",
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm/v6/runs/E0__sel__stdunit"
+ ],
+ "base_stack_cfg": {
+  "kind": "same",
+  "C": 0.1
+ },
+ "base_stack_grid": [
+  [
+   0.8559326698722177,
+   {
+    "kind": "same",
+    "C": 0.01
+   }
+  ],
+  [
+   0.8559680894683948,
+   {
+    "kind": "same",
+    "C": 0.1
+   }
+  ],
+  [
+   0.8559084200793162,
+   {
+    "kind": "same",
+    "C": 1.0
+   }
+  ],
+  [
+   0.8547550632067851,
+   {
+    "kind": "all",
+    "C": 0.01
+   }
+  ],
+  [
+   0.8524722209858113,
+   {
+    "kind": "all",
+    "C": 0.1
+   }
+  ],
+  [
+   0.8510036596919033,
+   {
+    "kind": "all",
+    "C": 1.0
+   }
+  ]
+ ],
+ "choice_5mm_greedy": {
+  "lung_nodule": {
+   "extras": [
+    "nod_rflat_lb_w0"
+   ],
+   "cross": false
+  },
+  "pulmonary_fibrotic_sequela": {
+   "extras": [
+    "ens8_mt_age",
+    "mt6_rules",
+    "fs_meanr2_w0"
+   ],
+   "cross": false
+  },
+  "atelectasis": {
+   "extras": [
+    "ens5_mt6_age"
+   ],
+   "cross": true
+  },
+  "bronchiectasis": {
+   "extras": [
+    "ens5_mt6_age"
+   ],
+   "cross": false
+  },
+  "peribronchial_thickening": {
+   "extras": [
+    "ens3_mt11_age"
+   ],
+   "cross": false
+  },
+  "emphysema": {
+   "extras": [
+    "ens8_mt_age",
+    "mt6_rules"
+   ],
+   "cross": true
+  }
+ },
+ "info": {
+  "lung_nodule": {
+   "C": 1.0,
+   "extras": [
+    "nod_rflat_lb_w0"
+   ],
+   "cross": false,
+   "oof": 0.7124342965366924
+  },
+  "pulmonary_fibrotic_sequela": {
+   "C": 0.01,
+   "extras": [
+    "ens8_mt_age",
+    "mt6_rules",
+    "fs_meanr2_w0"
+   ],
+   "cross": false,
+   "oof": 0.7139875976522865
+  },
+  "atelectasis": {
+   "C": 0.01,
+   "extras": [
+    "ens5_mt6_age"
+   ],
+   "cross": true,
+   "oof": 0.7768647087053387
+  },
+  "bronchiectasis": {
+   "C": 0.01,
+   "extras": [
+    "ens5_mt6_age"
+   ],
+   "cross": false,
+   "oof": 0.7731366334655336
+  },
+  "peribronchial_thickening": {
+   "C": 0.1,
+   "extras": [
+    "ens3_mt11_age"
+   ],
+   "cross": false,
+   "oof": 0.7810364482423627
+  },
+  "emphysema": {
+   "C": 1.0,
+   "extras": [
+    "ens8_mt_age",
+    "mt6_rules"
+   ],
+   "cross": true,
+   "oof": 0.7933068314880247
+  }
+ },
+ "oof_macro": 0.8568990248572053,
+ "dev_macro": 0.8545218762248682,
+ "n_train": 21484,
+ "n_dev": 2384,
+ "labels": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/data5mm/labels_traindev.csv (v6 binary, NaN masked)",
+ "split": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/data5mm/split_used.csv",
+ "protocol": "train 5-fold OOF (nested stackers) + dev refit; all settings / extras selected on 5 mm train OOF only; dev never used for selection; test_locked never read",
+ "time": "2026-11-23 11:17:30"
+}

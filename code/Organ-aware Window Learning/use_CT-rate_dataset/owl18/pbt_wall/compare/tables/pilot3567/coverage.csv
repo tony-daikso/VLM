@@ -1,0 +1,3 @@
+route,role,kind,variant,fused,path,primary,n_case_set,n_covered,n確定,n陰性,has_bx,status,n_feat
+S0 凍結嵌入（H·B＋嵌入・LR 主）,s0,score,H·B＋嵌入・LR（主）,True,/media/daikso/Tony/CT-rate/owl18/pbt_wall/s0_eval/work/oof_scores_thickening.csv;/media/daikso/Tony/CT-rate/owl18/pbt_wall/s0_eval/work/oof_scores_bronchiectasis.csv,True,2699,2699,700,1300,True,ok,
+measure:feat+HB,measure,feature,,,/media/daikso/Tony/CT-rate/owl18/pbt_wall/measure/work/feat,False,2699,9,6,1,True,輸出不足（<30 確定或陰性）,47.0

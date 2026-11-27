@@ -1,0 +1,21 @@
+{
+ "set": "Re",
+ "blocks": "emb_radar",
+ "n_feat": 4,
+ "C_A": 0.03,
+ "C_B": 1.0,
+ "C_soft": 1.0,
+ "oof_A": 0.689504268142709,
+ "oof_B": 0.7261355347709407,
+ "oof_cum_ovr": 0.6788523555018074,
+ "oof_soft_ovr": 0.6788955309863672,
+ "oof_soft_A": 0.6901016586951879,
+ "oof_soft_B": 0.7257370459554842,
+ "sec": 55,
+ "features": [
+  "lin_r_cum:A",
+  "lin_r_cum:B",
+  "lin_r_soft:ge1",
+  "lin_r_soft:ge2"
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "exp": "E3_late",
+ "agg": "sel",
+ "std": "unit",
+ "name": "E3_late__sel__stdunit",
+ "candidates": [
+  "E3_late__mean__stdunit",
+  "E3_late__max__stdunit"
+ ],
+ "choice": {
+  "medical_material": {
+   "run": "E3_late__max__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.879789924770728,
+    "E3_late__max__stdunit": 0.8943886966234752
+   }
+  },
+  "arterial_wall_calcification": {
+   "run": "E3_late__max__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.9275212032842476,
+    "E3_late__max__stdunit": 0.9285345804862879
+   }
+  },
+  "cardiomegaly": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.9539756040489799,
+    "E3_late__max__stdunit": 0.9543871970542824
+   }
+  },
+  "pericardial_effusion": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.8849987157541742,
+    "E3_late__max__stdunit": 0.8865852677945493
+   }
+  },
+  "coronary_artery_wall_calcification": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.9024543066136034,
+    "E3_late__max__stdunit": 0.9033581869826328
+   }
+  },
+  "hiatal_hernia": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.8234639680508136,
+    "E3_late__max__stdunit": 0.8214727859926207
+   }
+  },
+  "lymphadenopathy": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.8597675545832468,
+    "E3_late__max__stdunit": 0.8462239565187095
+   }
+  },
+  "emphysema": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.7727339021067177,
+    "E3_late__max__stdunit": 0.7613007398177426
+   }
+  },
+  "atelectasis": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.7599693977155422,
+    "E3_late__max__stdunit": 0.7545090753812466
+   }
+  },
+  "lung_nodule": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.6574946631482508,
+    "E3_late__max__stdunit": 0.6389347485798486
+   }
+  },
+  "lung_opacity": {
+   "run": "E3_late__max__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.800383776076415,
+    "E3_late__max__stdunit": 0.8119225699549986
+   }
+  },
+  "pulmonary_fibrotic_sequela": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.6912902626797957,
+    "E3_late__max__stdunit": 0.6720783249782558
+   }
+  },
+  "pleural_effusion": {
+   "run": "E3_late__max__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.9804087540138551,
+    "E3_late__max__stdunit": 0.9820033024377746
+   }
+  },
+  "mosaic_attenuation_pattern": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.8548915554306314,
+    "E3_late__max__stdunit": 0.8466544761304509
+   }
+  },
+  "peribronchial_thickening": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.7538037169903097,
+    "E3_late__max__stdunit": 0.7422505924671415
+   }
+  },
+  "consolidation": {
+   "run": "E3_late__max__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.8285004422722977,
+    "E3_late__max__stdunit": 0.8494044275982086
+   }
+  },
+  "bronchiectasis": {
+   "run": "E3_late__mean__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.7310622078958335,
+    "E3_late__max__stdunit": 0.7301438063233778
+   }
+  },
+  "interlobular_septal_thickening": {
+   "run": "E3_late__max__stdunit",
+   "oof": {
+    "E3_late__mean__stdunit": 0.8290777190683293,
+    "E3_late__max__stdunit": 0.8333958544861284
+   }
+  }
+ },
+ "chosen": {
+  "medical_material": "max",
+  "arterial_wall_calcification": "max",
+  "cardiomegaly": "mean",
+  "pericardial_effusion": "mean",
+  "coronary_artery_wall_calcification": "mean",
+  "hiatal_hernia": "mean",
+  "lymphadenopathy": "mean",
+  "emphysema": "mean",
+  "atelectasis": "mean",
+  "lung_nodule": "mean",
+  "lung_opacity": "max",
+  "pulmonary_fibrotic_sequela": "mean",
+  "pleural_effusion": "max",
+  "mosaic_attenuation_pattern": "mean",
+  "peribronchial_thickening": "mean",
+  "consolidation": "max",
+  "bronchiectasis": "mean",
+  "interlobular_septal_thickening": "max"
+ },
+ "models": "per finding: model_full.pt / model_folds.pt of the chosen run (column of that finding)",
+ "caveat": "per-finding choice mean vs MIL max (findings with >= 2 units) on the same OOF (mild optimism)",
+ "oof_macro": 0.8303086270335984,
+ "dev_macro": 0.8279762240416352,
+ "sec": 3749
+}

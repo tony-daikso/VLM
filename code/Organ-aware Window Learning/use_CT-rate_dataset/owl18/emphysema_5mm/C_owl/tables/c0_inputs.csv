@@ -1,0 +1,6 @@
+輸入,路徑,血統
+5 mm OWL emb matrix,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm/cache/emb_matrix.npz,"all5mm a5_gpu: vol5(5 mm boxcar) -> TS total fast on 5 mm -> frozen OWL TS297, 4 windows; U4 cache"
+opt6 final 5 mm,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/final,atel5_pure.py: 8 all5mm 5 mm bases + 5 mm opt6 heads -> stack/final/Platt
+severity rule A,/media/daikso/Tony/CT-rate/owl18/emphysema_severity/emphysema_severity_labels.csv,report text only
+lobe/side/zone,full_v6_merged.jsonl,v6 LLM quotes (text)
+grey-zone kw,train_reports.csv,"official TRAIN report text, train/dev rows"

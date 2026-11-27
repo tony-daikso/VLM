@@ -1,0 +1,16 @@
+0	valid
+1	z_rel_eso_mm
+2	x_rel_anchor_mm
+3	y_rel_anchor_mm
+4	x_rel_sto_mm
+5	y_rel_sto_mm
+6	z_rel_sto_mm
+7	dist_anchor_mm
+8	cov
+9	eso_frac
+10	sto_frac
+11	slab0
+12	py0
+13	px0
+14	win_k
+15	minbox

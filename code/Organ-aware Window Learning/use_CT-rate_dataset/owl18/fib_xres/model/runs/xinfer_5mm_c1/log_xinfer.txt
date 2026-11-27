@@ -1,0 +1,14 @@
+[     1.6s] train: 21167 cohort rows, 21167 in pair-ok list, 21167 with both patch files; dropped []
+[   195.8s] fold0 test-res thin: fold M1 0.8331 (n=4237)
+[   450.4s] fold0 test-res 5mm: fold M1 0.8413 (n=4237)
+[   647.5s] fold1 test-res thin: fold M1 0.8184 (n=4185)
+[   906.9s] fold1 test-res 5mm: fold M1 0.8197 (n=4185)
+[  1134.6s] fold2 test-res thin: fold M1 0.8151 (n=4223)
+[  1379.8s] fold2 test-res 5mm: fold M1 0.8213 (n=4223)
+[  1589.5s] fold3 test-res thin: fold M1 0.8501 (n=4263)
+[  1847.1s] fold3 test-res 5mm: fold M1 0.8565 (n=4263)
+[  2062.6s] fold4 test-res thin: fold M1 0.8305 (n=4259)
+[  2304.7s] fold4 test-res 5mm: fold M1 0.8333 (n=4259)
+[  2305.0s] oof_thin.csv written
+[  2305.2s] oof_5mm.csv written
+[  2305.8s] xinfer complete

@@ -1,0 +1,6 @@
+0e84a9e0feea558c70635c72a372f9d7  runs/full_c2/final.pt
+0d229c1996e11b5823940655d41ba5f8  runs/full_c2/fold0.pt
+4ccb79d90e590a152acb48b397de0961  runs/full_c2/fold1.pt
+19261aa87b5e5fc169dfe8609acfb885  runs/full_c2/fold2.pt
+a9622546658ec42da0044aba8d54080c  runs/full_c2/fold3.pt
+a1685ceff803e4fe7101042d0b5733f0  runs/full_c2/fold4.pt

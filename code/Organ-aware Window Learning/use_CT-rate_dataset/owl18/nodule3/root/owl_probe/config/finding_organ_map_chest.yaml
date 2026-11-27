@@ -1,0 +1,11 @@
+nod_any: &id001
+  agg: max
+  control: none
+  low_contrast: true
+  organs:
+  - lung_upper_lobe_left
+  - lung_lower_lobe_left
+  - lung_upper_lobe_right
+  - lung_middle_lobe_right
+  - lung_lower_lobe_right
+nod_def: *id001

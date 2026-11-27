@@ -1,0 +1,5 @@
+host,img_dir,n,img_ok,mask_ok,forbid_hits
+CT-rate,vol5,10664,True,True,0
+Spark,vol5,13044,True,True,0
+Spark,vol5_redo,71,True,True,0
+Spark,vol5_rerun,5,True,True,0

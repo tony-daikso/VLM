@@ -1,0 +1,51 @@
+{
+ "model": "R3x fibrosis 3-class softmax head (r3x_fit.py; U6 u6_fib3 recipe + new 5 mm blocks)",
+ "selection": {
+  "set": "A+Qs",
+  "C": 0.01,
+  "oof_M1": 0.8256888324619653,
+  "rule": "max train 5-fold OOF M1 AUROC (明顯 vs 陰性, grey removed); dev not used"
+ },
+ "features": [
+  "radar:lin_gate",
+  "radar:mlp_gate",
+  "radar:shared_mlp",
+  "radar:organ_attn",
+  "radar:xgb",
+  "owl:E2__sel__stdunit",
+  "owl:E3_late__sel__stdunit",
+  "owl:E0__sel__stdunit",
+  "ens8_mt_age",
+  "mt6_rules",
+  "fs_meanr2_w0",
+  "cross17:medical_material",
+  "cross17:arterial_wall_calcification",
+  "cross17:cardiomegaly",
+  "cross17:pericardial_effusion",
+  "cross17:coronary_artery_wall_calcification",
+  "cross17:hiatal_hernia",
+  "cross17:lymphadenopathy",
+  "cross17:emphysema",
+  "cross17:atelectasis",
+  "cross17:lung_nodule",
+  "cross17:lung_opacity",
+  "cross17:pleural_effusion",
+  "cross17:mosaic_attenuation_pattern",
+  "cross17:peribronchial_thickening",
+  "cross17:consolidation",
+  "cross17:bronchiectasis",
+  "cross17:interlobular_septal_thickening",
+  "Qs_ov",
+  "Qs_mild"
+ ],
+ "n_train": 21484,
+ "n_dev": 2384,
+ "sanity": {
+  "R3_A_C0.01_max_abs_dP_vs_U6": 0.12409369951899629,
+  "n_train_rows": 12251,
+  "U6_R3_oof_M1": 0.8241603919452152,
+  "U6_R2_oof_M1": 0.8151253478141304,
+  "R2_A_C0.01_spearman_vs_U6_uncal": 0.9950617091866478
+ },
+ "note": "oof_probs.npz = train 5-fold OOF (split.csv folds); dev_probs.npz = full-train refit; same format as U6 out5mm/R3"
+}

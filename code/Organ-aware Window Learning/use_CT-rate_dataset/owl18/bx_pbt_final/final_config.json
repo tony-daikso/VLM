@@ -1,0 +1,69 @@
+{
+ "official_final": {
+  "bronchiectasis": {
+   "中文": "支氣管擴張",
+   "method": "b",
+   "說明": "(b) 三類 multinomial（陰性／可能／確定）",
+   "score": "P(確定) + 0.5·P(可能)"
+  },
+  "peribronchial_thickening": {
+   "中文": "支氣管周圍增厚",
+   "method": "c",
+   "說明": "(c) 二元（確定＋可能為陽性），可能樣本權重 0.5",
+   "score": "P(陽性)"
+  }
+ },
+ "replaces": {
+  "dir": "d117_5mm_full",
+  "column": "A＋MIL＋D117（主要）",
+  "frozen_full.json md5": "d5c4fdf00aa6fe35965c95b53e5fa633",
+  "oof_pred_bronchiectasis.csv md5": "53a5177f82f90fa976947aad0d8a73cb",
+  "oof_pred_peribronchial_thickening.csv md5": "e5f35317c9e6473a263ccb6b89458c76",
+  "dev_pred_bronchiectasis.csv md5": "89a3fb4a565fa536b62f8c989da112d3",
+  "dev_pred_peribronchial_thickening.csv md5": "4efa84572e4ed9e2e3305b29d603f0f6"
+ },
+ "models": {
+  "bronchiectasis": {
+   "path": "bx_pbt_grade/results/models/bronchiectasis_full_train.pkl",
+   "md5": "475ee23dd10655b3044cfca5ea0ff01d",
+   "use": "pickle -> ['methods']['b'] (q GBM, e LR, fuser LR) + ['emb_tf']; inputs B=logit(s0_5mm), M=MIL full_c2 logit_bx; see gs_run.apply_models"
+  },
+  "peribronchial_thickening": {
+   "path": "bx_pbt_grade/results/models/peribronchial_thickening_full_train.pkl",
+   "md5": "2b4a00e3225a7f2839e712fd09f0bc16",
+   "use": "pickle -> ['methods']['c'] (q GBM, e LR, fuser LR) + ['emb_tf']; inputs B=logit(s0_5mm), M=MIL full_c2 logit_bx; see gs_run.apply_models"
+  }
+ },
+ "labels": {
+  "grade_labels.csv (v2)": {
+   "path": "bx_pbt_grade/labels/grade_labels.csv",
+   "md5": "8ac4f8f5f55ca1bd49cdb3f4735e8548"
+  },
+  "v6 labels_traindev.csv": {
+   "path": "all5mm/heads/U5_opt6/data5mm/labels_traindev.csv",
+   "md5": "1a356ca80207d825380610a546487ae0"
+  },
+  "split.csv": {
+   "path": "split.csv",
+   "md5": "e93bdea7b1671e849ee6f4d9c6a4e096"
+  }
+ },
+ "selection": {
+  "file": "bx_pbt_grade/results/frozen_grade.json",
+  "md5": "17300bd959adc0d93e98e44ed4130af3",
+  "prereg.md md5": "f5a2de2088a6021200f219cc9283f56d",
+  "rule": "OOF only (prereg §4); dev run once, not used for selection"
+ },
+ "source_scores": {
+  "grade_oof_scores_bronchiectasis.csv.gz": "bf45816ada9edf0a571d0704be69c98f",
+  "grade_oof_scores_peribronchial_thickening.csv.gz": "ac8f462d9369b0e74ab6f7c18ccec943",
+  "grade_dev_scores_bronchiectasis.csv.gz": "72d2c6a25f79d83387d4fc9fb010ea5e",
+  "grade_dev_scores_peribronchial_thickening.csv.gz": "fe735a8d5ffe41f02c90f146a84910bd"
+ },
+ "outputs": {
+  "final_oof_scores.csv": "f1942b6baa700b6d592063b42c561e41",
+  "final_dev_scores.csv": "b326f77da65152d3f1edd619fc692a8b"
+ },
+ "uncertain_rows": "bx_pbt_grade 把「不確定」遮罩（訓練與評估）。final_*_scores 已分級列直接取 bx_pbt_grade 原檔數值；不確定列補分：OOF 用同 fold、同已分級列重擬合的 fold 模型（重擬合在已分級列上非逐位一致，最大|差| BX 5.6e-4、PBT 2.3e-6），dev 用 full-train 模型。清單見 results/filled_uncertain_rows.csv，驗證見 results/scores_checks.json",
+ "time": "2026-11-26 11:56:51"
+}

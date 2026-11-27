@@ -1,0 +1,14 @@
+{
+ "set": "agesex",
+ "kind": "hgb",
+ "dim": 2,
+ "n_keep_all": 2,
+ "n_train_all": 21406,
+ "oof_auc_all_allrows": 0.694932052900124,
+ "oof_auc_all_op": 0.6048643612170861,
+ "n_keep_op": 2,
+ "n_train_op": 8808,
+ "oof_auc_op_allrows": 0.6648325334953713,
+ "oof_auc_op_op": 0.588830132826132,
+ "sec": 2
+}

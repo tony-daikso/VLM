@@ -1,0 +1,16 @@
+--name nod_mean_lb_age --tasks lung_nodule --head mean --solver lbfgs --w age
+--name nod_mean_lb_agematch --tasks lung_nodule --head mean --solver lbfgs --w agematch
+--name nod_mean_lb_agematch_focal --tasks lung_nodule --head mean --solver lbfgs --w agematch+focal
+--name nod_mean_lb_unm05 --tasks lung_nodule --head mean --solver lbfgs --w unm0.5
+--name nod_mean_lb_unm03 --tasks lung_nodule --head mean --solver lbfgs --w unm0.3
+--name nod_mean_lb_agematch_unm05 --tasks lung_nodule --head mean --solver lbfgs --w agematch+unm0.5
+--name nod_mean_lb_nodsmall_dw --tasks lung_nodule --head mean --solver lbfgs --w nodsmall_dw
+--name nod_mean_lb_nodsmall_mask --tasks lung_nodule --head mean --solver lbfgs --w nodsmall_mask
+--name nod_mean_lb_nodmass_weak --tasks lung_nodule --head mean --solver lbfgs --w nodmass_weak
+--name nod_mean_lb_nodsmall_dw_nodmass_weak --tasks lung_nodule --head mean --solver lbfgs --w nodsmall_dw+nodmass_weak
+--name fs_mean_lb_age --tasks pulmonary_fibrotic_sequela --head mean --solver lbfgs --w age
+--name fs_mean_lb_agematch --tasks pulmonary_fibrotic_sequela --head mean --solver lbfgs --w agematch
+--name fs_mean_lb_agematch_focal --tasks pulmonary_fibrotic_sequela --head mean --solver lbfgs --w agematch+focal
+--name fs_mean_lb_unm05 --tasks pulmonary_fibrotic_sequela --head mean --solver lbfgs --w unm0.5
+--name fs_mean_lb_unm03 --tasks pulmonary_fibrotic_sequela --head mean --solver lbfgs --w unm0.3
+--name fs_mean_lb_agematch_unm05 --tasks pulmonary_fibrotic_sequela --head mean --solver lbfgs --w agematch+unm0.5

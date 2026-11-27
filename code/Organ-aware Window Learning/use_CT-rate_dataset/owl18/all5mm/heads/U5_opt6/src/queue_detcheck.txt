@@ -1,0 +1,2 @@
+--name mt6_age --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --w age
+--name nod_rflat2_w0 --tasks lung_nodule --head rflat --solver lbfgs --gpu_gb 4 --lams 0.03,0.1,0.3,1,3

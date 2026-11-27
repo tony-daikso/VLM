@@ -1,0 +1,1 @@
+FP threshold (sens .80) s5 >= 0.0770; FN threshold (spec .90) s5 < 0.1698

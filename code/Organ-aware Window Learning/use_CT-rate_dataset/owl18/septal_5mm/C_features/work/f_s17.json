@@ -1,0 +1,14 @@
+{
+ "set": "s17",
+ "kind": "lr",
+ "dim": 17,
+ "n_keep_all": 17,
+ "n_train_all": 21406,
+ "oof_auc_all_allrows": 0.8539233210637471,
+ "oof_auc_all_op": 0.7223753699883674,
+ "n_keep_op": 17,
+ "n_train_op": 8808,
+ "oof_auc_op_allrows": 0.8465181847188571,
+ "oof_auc_op_op": 0.7277276475886987,
+ "sec": 0
+}

@@ -1,0 +1,7 @@
+3. 與 E_select 疑似漏標候選池（P，只有 train，160 volume）比對
+- P：160 volume、160 掃描、153 病人；P 內 patient_other_scan_pos＝True 的病人 22（E_select README 寫 22）。
+- G1（train）762 掃描／438 人；G1 ∩ P：25 掃描／22 人；G1 不在 P：737 掃描；P 不在 G1：135 掃描。
+- G1 的 train 掃描有 3.3% 落在 P；P 掃描有 15.6% 是 G1。
+- 檢查：P 中標 patient_other_scan_pos 的 volume 25，其中被本程式判為 G1 25（差異＝另一次陽性但本次為報告否認，或 E 以「任何一次掃描或重建」判定）。
+- J_text/a_hits.csv 尚未出現：三者交集略過；檔案出現後重跑本程式即可（會自動合併）。
+

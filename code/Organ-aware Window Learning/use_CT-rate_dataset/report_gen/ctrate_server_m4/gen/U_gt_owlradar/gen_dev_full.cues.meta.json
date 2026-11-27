@@ -1,0 +1,32 @@
+{
+ "thresholds": {
+  "medical_material": 0.3061,
+  "arterial_wall_calcification": 0.3555,
+  "cardiomegaly": 0.3017,
+  "pericardial_effusion": 0.2131,
+  "coronary_artery_wall_calcification": 0.3458,
+  "hiatal_hernia": 0.2322,
+  "lymphadenopathy": 0.2329,
+  "emphysema": 0.2322,
+  "atelectasis": 0.2655,
+  "lung_nodule": 0.3208,
+  "lung_opacity": 0.379,
+  "pulmonary_fibrotic_sequela": 0.2367,
+  "pleural_effusion": 0.3504,
+  "mosaic_attenuation_pattern": 0.214,
+  "peribronchial_thickening": 0.1916,
+  "consolidation": 0.2868,
+  "bronchiectasis": 0.1811,
+  "interlobular_septal_thickening": 0.2187
+ },
+ "p_pos2neg": 0.0,
+ "p_neg2pos": 0.0,
+ "seed": 20261109,
+ "n_cases": 2384,
+ "n_flips": {
+  "pos2neg": 0,
+  "neg2pos": 0
+ },
+ "cue_gt": "/home/advantech/Desktop/Tony/VLM/ctrate_report_gen_m4/cue/owlstackcal/cue_gt.json",
+ "cue_gt_md5": "6d46f13ea17fe2c902d1718feb6367aa"
+}

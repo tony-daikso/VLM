@@ -1,0 +1,29 @@
+{
+ "name": "pbt_mean_lb_agematch_focal",
+ "tasks": [
+  "peribronchial_thickening"
+ ],
+ "head": "mean",
+ "w": "agematch+focal",
+ "std": "unit",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "hid": 128,
+ "solver": "lbfgs (full-batch weighted logistic regression)",
+ "lam": 0.03,
+ "selection": "train 5-fold OOF AUROC (original labels) over L2 lam",
+ "oof_auroc": {
+  "peribronchial_thickening": 0.7160898447036743
+ },
+ "oof_age_matched": {
+  "peribronchial_thickening": 0.7080407150830377
+ },
+ "note": "weights / label rules change the TRAINING loss only; OOF AUROC uses the original v6 labels; dev not evaluated here",
+ "sec": 75
+}

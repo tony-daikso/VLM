@@ -1,0 +1,21 @@
+{
+ "tag": "pilot",
+ "rows": "subset",
+ "n": 3636,
+ "n_train_lab": 3294,
+ "n_dev_lab": 342,
+ "groups": {
+  "G_ves": 47,
+  "G_aw": 12,
+  "G_cpl": 65,
+  "G_R2": 8,
+  "G_all": 132,
+  "G_det": 124
+ },
+ "base": "s5＋年齡＋性別",
+ "nboot": 1000,
+ "feat": "work/feat_d117_pilot_ct.jsonl,work/feat_d117_pilot_sparkhost.jsonl",
+ "bfeat": "../B_hetero/work/feat_ct.jsonl,../B_hetero/work/feat_spark.jsonl",
+ "missing_feat_rows": 0,
+ "sec": 1613
+}

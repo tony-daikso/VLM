@@ -1,0 +1,17 @@
+項目,路徑,驗證,依據
+opt6 final 5 mm 分數檔,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/final/scores_train_oof_prob.csv,通過,md5 9ce18fc8… 與 redo5mm/atelectasis README 所指檔案一致（atel5_pure.py 產生）
+肺浸潤不在 choice_v1 重堆疊清單,choice_v1.json（只讀設定）,通過,final 的肺浸潤欄＝5 mm stack_radar5_owl3 經 Platt，無 extras
+final 肺浸潤＝Platt(5 mm stack),/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/final/stack_radar5_owl3_oof_scores.csv,通過,"Spearman(final, stack)＝1.000000（單調轉換）"
+分數列只含 train／dev,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/final/scores_train_oof_prob.csv,通過,OOF 21484＝train、dev 2384＝dev（split.csv）
+base radar:lin_gate 輸入,U3_radar_base/out5mm/logs/lin_gate.log,通過,args h5=radar5.h5（5 mm 影像＋5 mm mask 上萃取的 RADAR+）
+base radar:mlp_gate 輸入,U3_radar_base/out5mm/logs/mlp_gate.log,通過,args h5=radar5.h5（5 mm 影像＋5 mm mask 上萃取的 RADAR+）
+base radar:shared_mlp 輸入,U3_radar_base/out5mm/logs/shared_mlp.log,通過,args h5=radar5.h5（5 mm 影像＋5 mm mask 上萃取的 RADAR+）
+base radar:organ_attn 輸入,U3_radar_base/out5mm/logs/organ_attn.log,通過,args h5=radar5.h5（5 mm 影像＋5 mm mask 上萃取的 RADAR+）
+base radar:xgb 輸入,U3_radar_base/out5mm/logs/xgb.log,通過,args h5=radar5.h5（5 mm 影像＋5 mm mask 上萃取的 RADAR+）
+base owl:E0 輸入,U4_owl_probe/out5mm/v6/logs/probe_E0_max_unit.log,通過,matrix=emb_matrix_5mm.npz（5 mm 影像＋5 mm mask 上的 OWL 單元特徵）
+base owl:E2 輸入,U4_owl_probe/out5mm/v6/logs/probe_E2_max_unit.log,通過,matrix=emb_matrix_5mm.npz（5 mm 影像＋5 mm mask 上的 OWL 單元特徵）
+base owl:E3_late 輸入,U4_owl_probe/out5mm/v6/logs/probe_E3_late_max_unit.log,通過,matrix=emb_matrix_5mm.npz（5 mm 影像＋5 mm mask 上的 OWL 單元特徵）
+redo5mm 既有血統表,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/tables/lineage.csv,通過,46 列全部通過（vol5＝a5_prep boxcar、TS 在 5 mm 重跑、U3/U4/U5 輸入）
+vol5 模擬,/media/daikso/Tony/CT-rate/owl18/all5mm/src/a5_prep.py,通過,boxcar 5 mm slab（det5mm thick_slab）；程式主體不讀 ft_cache／mask
+5 mm mask 抽查 30 例,/media/daikso/Tony/CT-rate/owl18/all5mm/features/masks,通過,mask z 間距全部＝5.0 mm（5.0–5.0），z 層數與 vol5 相同、平面＝vol5 或其 2×2 binning 30/30（legacy vol5 .nii.gz 為未 binning 版本）
+評估標籤＝5 mm 模型訓練標籤,labels_disease18.csv vs U5 data5mm labels_traindev.csv,通過,v6 報告文字標籤，逐例相同

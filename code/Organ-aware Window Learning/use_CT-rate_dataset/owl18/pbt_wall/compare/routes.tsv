@@ -1,0 +1,6 @@
+#name	role	kind	path	variant	fused	primary	feat_regex
+# 一行一條路線（TAB 分隔）。role: measure | a1 | s0 | other。kind: score（標準 CSV）| feature（特徵表 CSV/parquet 或 per-case JSON 資料夾）
+# fused: 1 = 分數已含 H·B（原樣比較）；0 = 由 compare.py 與 H·B 堆疊；空白 = 依 variant 名稱是否含 hb/fused/stack/融合 自動判斷
+# primary: 1 = 該角色的主設定（閘門用這條）；variant: 只取某個 variant；feat_regex: 只用名稱符合的特徵欄
+# 未列在這裡的 s0_eval/、a1_pilot/、measure/ 輸出會被 --discover 自動加入
+S0 凍結嵌入（H·B＋嵌入・LR 主）	s0	wide	/media/daikso/Tony/CT-rate/owl18/pbt_wall/s0_eval/work/oof_scores_thickening.csv;/media/daikso/Tony/CT-rate/owl18/pbt_wall/s0_eval/work/oof_scores_bronchiectasis.csv	H·B＋嵌入・LR（主）;現行最佳 opt6＋嵌入・LR（主）	1	1	

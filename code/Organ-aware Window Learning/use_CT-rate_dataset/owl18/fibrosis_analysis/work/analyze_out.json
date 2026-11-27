@@ -1,0 +1,99 @@
+{
+ "t_f1": 0.262315,
+ "lobe_counts": {
+  "LUL": 3263,
+  "RUL": 2161,
+  "RML": 1511,
+  "LLL": 1364,
+  "RLL": 1336
+ },
+ "n_pos_with_lobes": 4865,
+ "loc_kw": {
+  "upper": 0.4244071146245059,
+  "lower": 0.2327075098814229,
+  "middle": 0.30154808959156787,
+  "subpleural": 0.06488801054018445
+ },
+ "blanket_types": {
+  "通氣／肺實質正常句": 2437,
+  "只否認腫塊／結節／浸潤": 689,
+  "其他": 27
+ },
+ "age_bin_by_group": {
+  "<40": {
+   "absent_整體正常句": 0.692,
+   "absent_明確否認": 0.312,
+   "uncertain": 0.196,
+   "unmentioned": 0.336,
+   "陽性": 0.237
+  },
+  "40–59": {
+   "absent_整體正常句": 0.263,
+   "absent_明確否認": 0.375,
+   "uncertain": 0.442,
+   "unmentioned": 0.37,
+   "陽性": 0.372
+  },
+  "60–74": {
+   "absent_整體正常句": 0.038,
+   "absent_明確否認": 0.25,
+   "uncertain": 0.249,
+   "unmentioned": 0.204,
+   "陽性": 0.268
+  },
+  "≥75": {
+   "absent_整體正常句": 0.007,
+   "absent_明確否認": 0.062,
+   "uncertain": 0.114,
+   "unmentioned": 0.089,
+   "陽性": 0.123
+  }
+ },
+ "unreported_kw": {
+  "n_neg_with_kw": 584,
+  "by_status": {
+   "unmentioned": 560,
+   "absent": 24
+  },
+  "by_cat": {
+   "其他 sequela／band 字句": 178,
+   "鈣化性 sequela（定義排除）": 140,
+   "其他器官／胸壁": 93,
+   "網狀（定義 uncertain）": 83,
+   "只有胸膜": 47,
+   "可能漏標（含 fibro／scar／recession 等）": 43
+  }
+ },
+ "age": {
+  "auc_age_only": 0.6228031644992343,
+  "auc_age_sex": 0.6263585947322644,
+  "auc_raw_age": 0.6237502261131453,
+  "auc_score": 0.7146169669388558,
+  "auc_score_age_sex": 0.7142305582431164,
+  "matched_score": 0.6758982415821484,
+  "strat5_score": 0.6826052761889843,
+  "matched_ref": 0.6658488564723862,
+  "auc_score_resid_age": 0.6880962130049432,
+  "matched_resid": 0.6757380678788639,
+  "spearman_score_age_neg": 0.48252316086773,
+  "spearman_score_age_pos": 0.5186371933438212,
+  "spearman_score_age_unm": 0.4518036651626086,
+  "spearman_score_age_blanket": 0.523352943550402,
+  "share_of_auc_above_half_from_age": 0.1804085012893614
+ },
+ "pairs": {
+  "near": {
+   "frac": 0.07657290963104994,
+   "auc": 0.6758982415821484
+  },
+  "older_pos": {
+   "frac": 0.5847919218683971,
+   "auc": 0.8441500393348114
+  },
+  "younger_pos": {
+   "frac": 0.338635168500553,
+   "auc": 0.4994570722994074
+  },
+  "auc_if_cross_at_near": 0.6758982415821484
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "C_raw_top2pct_both": 181,
+ "C_pool_scans": 160,
+ "C_pool_patients": 153,
+ "C_pool_patient_other_scan_pos": 22,
+ "B_filler_candidates": 82,
+ "n_train": 21484,
+ "n_train_neg": 18471,
+ "neg_median_eso_mm2": 272.072021484375,
+ "n_by_group": {
+  "A": 10,
+  "B": 10,
+  "C": 18,
+  "D": 5
+ },
+ "overlap": {
+  "舊 A 組 vs 新 A 組": 2,
+  "舊 B 組 vs 新 B 組": 9,
+  "舊 C 組 vs 新 C 組": 15,
+  "舊 D 組 vs 新 D 組": 1,
+  "舊 C 18 例 vs 新疑似漏標候選池（全部掃描）": 18,
+  "舊 C 18 例 vs 新原始兩者前 2%（排除鑑別前）": 18,
+  "舊全部 vs 新全部（不分組）": 27
+ }
+}

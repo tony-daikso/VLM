@@ -1,0 +1,36 @@
+{
+ "mil_src": "full",
+ "n_pos": 1647,
+ "n_neg": 19791,
+ "spearman_all": 0.5955292999371997,
+ "spearman_pos": 0.3965838649769805,
+ "spearman_neg": 0.5411954056311483,
+ "pair": {
+  "D_auc": 0.8800802752375603,
+  "MIL_auc": 0.8696570992469788,
+  "oracle_pair_auc": 0.9542152807116508,
+  "oracle_gain_vs_D": 0.07413500547409058,
+  "oracle_gain_vs_D_ci": [
+   0.06845931876450777,
+   0.08001558035612107
+  ],
+  "share_D_misordered_also_MIL": 0.38179473292695104,
+  "share_D_misordered_also_MIL_ci": [
+   0.3576774999413095,
+   0.4076920382012064
+  ],
+  "indep_expected_both": 0.015630684783040305,
+  "s5_D_oracle_pair_auc": 0.8993398547172546,
+  "share_D_misordered_also_s5": 0.8393960666783761
+ },
+ "LR_DMIL_spec_at_sens80": 0.8391693193876004,
+ "D_spec_at_sens80": 0.8010206659592745,
+ "dev_MIL_available": true,
+ "dev": {
+  "D": 0.8684025045244133,
+  "MIL": 0.8582248931496541,
+  "LR(D,MIL)": 0.8898109947879819,
+  "D_matched": 0.8102501525320317,
+  "LR_matched": 0.8285539963392312
+ }
+}

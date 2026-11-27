@@ -1,0 +1,17 @@
+/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R4/dev_scores.csv
+/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R4/oof_scores.csv
+/media/daikso/Tony/CT-rate/owl18/det5mm/lists/dev_ids.txt
+/media/daikso/Tony/CT-rate/owl18/det5mm/lists/rest_clean_ids.txt
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/cache/f3b_main_v3_both_9ba995d6d1eb.pkl
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/cache/f3b_main_v3_d913c5_ba3e08703673.pkl
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/cache/f3b_main_v3_det5v2c5_60ba4189b046.pkl
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/cache/feat_dry_d913.npz
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/cache/feat_dry_det5v2.npz
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/final/dev.done
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/final/meta_dev.json
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/final/nodule_dev.csv
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/final/nodule_dev_delta.csv
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/final/opened_files_dev.txt
+/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun/final/pred_dev_nod5.csv
+/media/daikso/Tony/CT-rate/owl18/nodule_enc/labels/labels_nodule_v2_train_dev.csv
+/media/daikso/Tony/CT-rate/owl18/nodule_enc/labels/labels_nodule_v3_train_dev.csv

@@ -1,0 +1,82 @@
+{
+ "model": "E3_late__mean__stdunit",
+ "model_dir": "/home/advantech/Desktop/Tony/VLM/ctrate_owl18/owl_probe/debug_grid/runs/E3_late__mean__stdunit",
+ "platt": {
+  "medical_material": {
+   "a": 1.1120314166150154,
+   "b": -1.696605513972026
+  },
+  "arterial_wall_calcification": {
+   "a": 0.9962223906017905,
+   "b": -1.3394727432081512
+  },
+  "cardiomegaly": {
+   "a": 1.1382849671740223,
+   "b": -2.5233386825275077
+  },
+  "pericardial_effusion": {
+   "a": 0.9910296668820302,
+   "b": -2.492373802282041
+  },
+  "coronary_artery_wall_calcification": {
+   "a": 0.9506814910791662,
+   "b": -1.413617619154658
+  },
+  "hiatal_hernia": {
+   "a": 0.9479779013149041,
+   "b": -1.7553446363246055
+  },
+  "lymphadenopathy": {
+   "a": 0.9537338160082284,
+   "b": -2.411805518990972
+  },
+  "emphysema": {
+   "a": 0.9990530953727853,
+   "b": -1.3982048954127773
+  },
+  "atelectasis": {
+   "a": 0.9214803871283138,
+   "b": -0.9091052846632084
+  },
+  "lung_nodule": {
+   "a": 0.8450940292845108,
+   "b": 0.0013339217960960444
+  },
+  "lung_opacity": {
+   "a": 1.0423177823018013,
+   "b": -0.2851480758761166
+  },
+  "pulmonary_fibrotic_sequela": {
+   "a": 0.9128050435037605,
+   "b": -0.9232639276711896
+  },
+  "pleural_effusion": {
+   "a": 0.8245162676088171,
+   "b": -2.245329327388709
+  },
+  "mosaic_attenuation_pattern": {
+   "a": 0.9834441919409244,
+   "b": -2.471397806163447
+  },
+  "peribronchial_thickening": {
+   "a": 0.9473479340980021,
+   "b": -1.9186368492741435
+  },
+  "consolidation": {
+   "a": 0.887778837260715,
+   "b": -1.4455118383109988
+  },
+  "bronchiectasis": {
+   "a": 0.8502919495239257,
+   "b": -2.141437408776967
+  },
+  "interlobular_septal_thickening": {
+   "a": 0.9044408227946471,
+   "b": -2.0786294566502677
+  }
+ },
+ "fit": "per finding, p = sigmoid(a * logit(raw) + b), fitted on train OOF scores vs v6 labels (NaN masked) only",
+ "scores_train_oof_prob": "OOF raw scores calibrated with the in-sample Platt fit (2 parameters per finding)",
+ "scores_dev_prob": "full-train model on dev, calibrated",
+ "scores_test_locked_prob": "not produced: OWL features of test_locked not extracted yet (labels never read)"
+}

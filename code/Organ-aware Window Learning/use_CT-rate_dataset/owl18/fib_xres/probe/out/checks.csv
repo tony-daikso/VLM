@@ -1,0 +1,15 @@
+probe,check,max_abs_diff,corr
+radar,格4 vs all5mm base out5mm oof_scores,5.000000000032756e-06,0.9999999998717602
+radar,格1 vs nod_xres same cell,0.0,0.9999999999999999
+radar,格2 vs nod_xres same cell,0.0,1.0
+radar,格3 vs nod_xres same cell,0.0,1.0
+radar,格4 vs nod_xres same cell,0.0,1.0
+radar,格5 vs nod_xres same cell,0.0,0.9999999999999999
+radar,格6 vs nod_xres same cell,0.0,1.0
+owl,格4 vs all5mm base out5mm oof_scores,1.0000000000287557e-06,0.9999999999997333
+owl,格1 vs nod_xres same cell,0.0,1.0
+owl,格2 vs nod_xres same cell,0.0,1.0
+owl,格3 vs nod_xres same cell,0.0,0.9999999999999998
+owl,格4 vs nod_xres same cell,0.0,1.0
+owl,格5 vs nod_xres same cell,0.0,0.9999999999999998
+owl,格6 vs nod_xres same cell,0.0,1.0

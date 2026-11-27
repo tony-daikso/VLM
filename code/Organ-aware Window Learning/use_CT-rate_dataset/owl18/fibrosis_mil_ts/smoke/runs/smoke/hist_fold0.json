@@ -1,0 +1,42 @@
+{
+ "hist": [
+  {
+   "epoch": 1,
+   "train_loss": 1.1084943168303545,
+   "val_loss": 1.1015100479125977,
+   "val_M1": 0.7727272727272727
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.0949801627327413,
+   "val_loss": 1.105770468711853,
+   "val_M1": 0.7272727272727273
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.0952314138412476,
+   "val_loss": 1.106697916984558,
+   "val_M1": 0.6818181818181818
+  }
+ ],
+ "best_epoch": 1,
+ "best_val_loss": 1.1015100479125977,
+ "encoder": {
+  "n_avgpool_even": 5,
+  "mean": -199105.703125,
+  "std": 13220217.0,
+  "clip": [
+   -1024.0,
+   100.0
+  ],
+  "stem_w_absmax_orig": 1.9698646068572998,
+  "stem_w_absmax_reparam": 1.0,
+  "alpha": 11941.692698932982,
+  "stem_norm_eps": 1426.0402451574932,
+  "pad_value": -353.4585464857651,
+  "reparam_rel_err_fp64": 3.0981776606807584e-13,
+  "epoch_ckpt": 175,
+  "trainer": "nnUNetTrainer_D5FT",
+  "n_params": 90296576
+ }
+}

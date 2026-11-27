@@ -1,0 +1,49 @@
+{
+ "mode": "cv",
+ "cfg": "fV1s5",
+ "hosts": "spark,ct",
+ "folds": "0,1,2,3,4",
+ "epochs": 12,
+ "draws": 11000,
+ "n_train": 64,
+ "bs": 8,
+ "lr": 0.0001,
+ "lr_head": 0.001,
+ "wd": 0.0001,
+ "drop": 0.25,
+ "seed": 5,
+ "io_threads": 8,
+ "patches": "v1",
+ "excl": "none",
+ "post_mm": 15.0,
+ "dense_hu": -300.0,
+ "alpha": 0.0,
+ "aux": 0.0,
+ "init": "torchvision ImageNet ResNet18 f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+ "patches_dir": "/home/daikso_spark/Desktop/Tony/mosaic_5mm/F_MIL/work/patches",
+ "hard_labels": [
+  "emphysema",
+  "lung_opacity",
+  "interlobular_septal_thickening",
+  "cardiomegaly",
+  "pleural_effusion",
+  "atelectasis"
+ ],
+ "aux_labels": [
+  "emphysema",
+  "lung_opacity"
+ ],
+ "labels": "/home/daikso_spark/Desktop/Tony/CT-rate/label_v6_1/in/labels_disease18.csv",
+ "labels_md5": "9f639f477e75c686e84e176466bbe6a6",
+ "patch": {
+  "NI": 128,
+  "PS": 64,
+  "ch": [
+   "fine0.75mm slab k",
+   "fine0.75mm mean(k-1,k+1)",
+   "coarse2.0mm slab k"
+  ],
+  "window": "residual HU [-250,250] after per-case aerated-lung trend a+b*y+d*z",
+  "nonlung": 255
+ }
+}

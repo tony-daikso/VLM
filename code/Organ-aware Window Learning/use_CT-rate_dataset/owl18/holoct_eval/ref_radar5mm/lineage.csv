@@ -1,0 +1,26 @@
+項目,路徑,驗證,依據
+vol5（唯一碰薄切的步驟）,all5mm/src/a5_prep.py:47,通過,原始 CT → 5 mm boxcar slab（T_MM=5.0）；檔案不含 ft_cache
+5 mm mask＋RADAR 特徵萃取,all5mm/features/nano5_logs/logs/main_482364_s0.log:1,通過,"[2026-11-19 15:56:28] a5_gpu shard 0/8: 2984 ids, thin=False, out=/work/james128333/Tony/all5mm/out"
+radar5.h5,all5mm/features/radar5/ctrate_radar5.h5,通過,ctrate_radar5.h5 是 ../radar5.h5 的 symlink（md5 0235ffb4…）
+U3 base lin_gate,U3_radar_base/out5mm/logs/lin_gate.log:1,通過,args h5=radar5.h5、organs=rule；OOF 21484/dev 2384，fold＝split.csv
+U3 base mlp_gate,U3_radar_base/out5mm/logs/mlp_gate.log:1,通過,args h5=radar5.h5、organs=rule；OOF 21484/dev 2384，fold＝split.csv
+U3 base shared_mlp,U3_radar_base/out5mm/logs/shared_mlp.log:1,通過,args h5=radar5.h5、organs=rule；OOF 21484/dev 2384，fold＝split.csv
+U3 base organ_attn,U3_radar_base/out5mm/logs/organ_attn.log:1,通過,args h5=radar5.h5、organs=rule；OOF 21484/dev 2384，fold＝split.csv
+U3 base xgb,U3_radar_base/out5mm/logs/xgb.log:1,通過,args h5=radar5.h5、organs=rule；OOF 21484/dev 2384，fold＝split.csv
+U6 R4 設定,U6_stacks/out5mm/u6_cfg.json,通過,preset 5mm；radar_h5＝radar5；radar_root＝U3 out5mm；opt6_runs＝U5 out5mm
+U6 R4 特徵,U6_stacks/out5mm/R4/meta.json,通過,18 個輸入：5 個 U3 RADAR base＋9 個 U5 nod_rflat*（head rflat＝只用 RADAR）＋lin_r（radar5 emb）
+U5 nod_rflat2_age,U5_opt6/out5mm/nod_rflat2_age/meta.json,通過,head=rflat（RADAR only）
+U5 nod_rflat2_kg_age,U5_opt6/out5mm/nod_rflat2_kg_age/meta.json,通過,head=rflat（RADAR only）
+U5 nod_rflat2_nodmass_weak,U5_opt6/out5mm/nod_rflat2_nodmass_weak/meta.json,通過,head=rflat（RADAR only）
+U5 nod_rflat2_nodsmall_dw,U5_opt6/out5mm/nod_rflat2_nodsmall_dw/meta.json,通過,head=rflat（RADAR only）
+U5 nod_rflat2_nodsmall_dw_nodmass_weak,U5_opt6/out5mm/nod_rflat2_nodsmall_dw_nodmass_weak/meta.json,通過,head=rflat（RADAR only）
+U5 nod_rflat2_unm05,U5_opt6/out5mm/nod_rflat2_unm05/meta.json,通過,head=rflat（RADAR only）
+U5 nod_rflat2_w0,U5_opt6/out5mm/nod_rflat2_w0/meta.json,通過,head=rflat（RADAR only）
+U5 nod_rflat_lb_kg,U5_opt6/out5mm/nod_rflat_lb_kg/meta.json,通過,head=rflat（RADAR only）
+U5 nod_rflat_lb_w0,U5_opt6/out5mm/nod_rflat_lb_w0/meta.json,通過,head=rflat（RADAR only）
+U5 RADAR 輸入,U5_opt6/src/run5mm.sh:11,通過,RADAR5=${RADAR5:-$O/features/radar5.h5}
+U6 lin_r emb 輸入,U6_stacks/logs/5mm_emb.log:1,通過,radar_h5=all5mm/features/radar5/ctrate_radar5.h5
+U5 aux,U5_opt6/data5mm/opt6_aux_traindev.csv,通過,status／nod_mm／pe／at／fs（報告衍生）＋廠牌／kernel，無影像特徵
+R4 nodule3 標籤,nodule3/src/n3_labels.py:2,通過,報告（v6 LLM 抽取）衍生的三類標籤
+R4 列,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R4,通過,OOF 21484/dev 2384
+opt6 final 5 mm,redo5mm/atelectasis/opt6_5mm/final/scores_dev_prob.csv,通過,atel5_pure.py 產生；README 第 1 節逐項血統驗證（tables/lineage.csv）

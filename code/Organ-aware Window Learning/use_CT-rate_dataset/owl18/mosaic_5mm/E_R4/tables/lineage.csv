@@ -1,0 +1,12 @@
+項目,路徑,來源,驗證,依據
+radar5.h5,/media/daikso/Tony/CT-rate/owl18/all5mm/features/radar5.h5,RADAR+ 凍結 on vol5 + 5 mm TS mask,通過,md5 0235ffb4903df6b8d8cc39c0926cdb6d == radar5.h5.md5
+U5 data5mm/radar_traindev.h5,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/data5mm/radar_traindev.h5,radar5.h5 的 train/dev 子集,通過,"whole_emb／organ_emb／organ_present 23,868 列逐位元等於 radar5.h5"
+逐例 RADAR 5 mm 特徵,/media/daikso/Tony/CT-rate/owl18/all5mm/features/radar/<vol>.npz,a5_gpu：RADAR+ 套在 vol5＋5 mm mask,通過,"23,868 例 z＝5.0 mm、input＝5mm-sim (a5_prep)、mask_source＝totalseg，且與 radar5.h5 逐位元相同"
+逐例 5 mm TS mask,/media/daikso/Tony/CT-rate/owl18/all5mm/features/masks/<vol>.nii.gz,all5mm a5_gpu（TS total fast 跑在 vol5，thin=False）,通過,"23,868 例 header z spacing＝5.0 mm"
+base radar:lin_gate,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/lin_gate,U3：在 radar5.h5 上重新訓練（Spark）,通過,"log 的 --h5＝all5mm radar5.h5；OOF 21,484／dev 2,384；fold 與 split.csv 一致"
+base radar:mlp_gate,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/mlp_gate,U3：在 radar5.h5 上重新訓練（Spark）,通過,"log 的 --h5＝all5mm radar5.h5；OOF 21,484／dev 2,384；fold 與 split.csv 一致"
+base radar:shared_mlp,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/shared_mlp,U3：在 radar5.h5 上重新訓練（Spark）,通過,"log 的 --h5＝all5mm radar5.h5；OOF 21,484／dev 2,384；fold 與 split.csv 一致"
+base radar:organ_attn,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/organ_attn,U3：在 radar5.h5 上重新訓練（Spark）,通過,"log 的 --h5＝all5mm radar5.h5；OOF 21,484／dev 2,384；fold 與 split.csv 一致"
+base radar:xgb,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/xgb,U3：在 radar5.h5 上重新訓練（Spark）,通過,"log 的 --h5＝all5mm radar5.h5；OOF 21,484／dev 2,384；fold 與 split.csv 一致"
+標籤／split（opt6、emb 頭用）,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/data5mm,labels v6、split.csv,通過,馬賽克欄與 labels_disease18.csv 一致；split／fold 與 split.csv 一致
+aux（加權用）,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/data5mm/opt6_aux_traindev.csv,報告文字衍生＋掃描參數,通過,"只用 st_mosaic_attenuation_pattern（報告狀態）、kgroup（kernel）、年齡；無任何影像特徵：volume,text_id,split,nod_mm,nod_att,nod_millimetric,nod_mass_only,pe_amount,pe_status,at_type,at_side,fs_side,fs_type,manufacturer,kernel,kgroup"

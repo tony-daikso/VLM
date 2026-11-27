@@ -1,0 +1,67 @@
+I_mil bag 設計（食道裂孔疝氣 MIL；2026-11-25）
+================================================
+血統：只用模擬 5 mm vol5（a5_prep.load_vol5）＋ 5 mm TS total --fast mask（CT-rate all5mm/features/masks；Spark B_quant/masks5 複本）。
+      讀檔與 lineage assert 完全沿用 C_cnn/src/c_crop.py（sim T_mm=5、vol/mask dz=5 mm、shape 相同、affine 差<1e-3、RAS、id ∈ train/dev）。
+      不讀 owl18/masks、ctrate_radar.h5、ft_cache、薄切 NIfTI。test_locked 不碰。標籤不改（y 取自 C_cnn/work/master.csv）。
+程式：src/i_a_bags.py（切片）、src/i_a_merge.py（合併 meta）、src/drive_i_spark.sh（Spark：拉 CT 半 → 合併 → 推 nano5b → BAGS_READY）。
+分工：同 C_cnn — Spark 13,168 例（vol5 在 Spark）、CT-rate 10,700 例；合計 23,868（train+dev 全部）。
+
+1. 錨點（同 C_cnn）
+   - 食道（TS label 15）最低 slab = eb；in-plane 中心 = 食道最低兩片 slab 的質心。
+   - 無食道 → 胃（label 6）最高 slab ＋ 其質心（anchor flag fb_sto）；兩者皆無 → 體積中心（fb_none）。
+   - 食道最低點就在影像最底 slab（eb==0，掃描被截斷）→ 旗標 eso_edge（此時錨點不可信、下方無資料）。
+
+2. canvas
+   - 以錨點為中心、160×160 @ 2 mm（320×320 mm）in-plane 重取樣（HU 雙線性、label 最近鄰），z = 原生 5 mm slab，不做 z 內插。
+   - in-plane 方向：row = y（A/P，row 增加 = 往前），col = x（col 增加 = RAS +x）。
+
+3. z 範圍（slab，相對 eb）
+   - 上界 zt = max(eb+18, 胃最高 slab+1)，上限 eb+24 → 至少涵蓋食道下段 90 mm；胃（疝出部分）比這更高時跟著往上（最多 120 mm）。
+   - 下界 zb = max(eb−20, min(eb−4, 胃最低 slab)) → 至胃體下緣，但最多到錨點下 100 mm。
+   - z 視窗 = 4 slab（20 mm），起點對齊 eb−1（GE 交界視窗 = eb−1…eb+2）。
+   - 完全落在影像外的視窗丟棄；部分在外的保留（外面補 0），z_cov = 設計範圍中在影像內的 slab 比例。
+
+4. 三個區（依視窗起點 w0−eb）
+   - 裂孔區 −4…+10（−20…+50 mm）：z 步距 2 slab（50% 重疊），in-plane 步距 24 px（48 mm，25% 重疊），最小框 96 mm。
+   - 胸腔上段 > +10：z 步距 2，in-plane 步距 24 px，最小框 64 mm（通常只有沿食道的 1–2 塊；疝出胃若在此高度會被 ROI 框納入）。
+   - 腹部 < −4：z 步距 4（不重疊），in-plane 步距 32 px（不重疊），最小框 64 mm。
+   每視窗 ROI = 該 4 slab 內 食道∪胃 的 bbox 外擴 8 mm，再與「以該視窗食道質心（無則沿用下方最近一個；再無則錨點）為中心的最小框」取聯集；
+   框內置中鋪 32×32 px 小塊；不在最小框內、且與外擴 8 mm 的 ROI 不相交的塊丟掉（L 形胃的空角落）。
+   → in-plane 跟著食道／胃質心走、胃大的框就大；疝出到胸腔的胃（大型、食道旁）因為 z 上界與 ROI 框都跟著胃，會被涵蓋。
+
+5. 小塊與上限
+   - 小塊 = 4 slab × 32 × 32 px = 20 mm × 64 mm × 64 mm。
+   - K = 64。候選 > K 時：先取胸腔＋裂孔區（w0 ≥ eb−4），再取腹部區；兩組各依小塊中心到錨點（GE 交界）的 3D 距離（mm）由近到遠，取前 K。
+     → 腹部胃體遠端最先被捨棄；疝出部位與 GE 交界永遠保留。被捨棄的例子旗標 trim。
+   - 不足 K 的位置補 0，coords[...,0]（valid）= 0。
+
+6. 通道（bags_<host>.npy，uint8，shape (N, 64, 3, 4, 32, 32) = (例, 塊, 通道, z, y, x)）
+   ch0 縱膈窗 u8 = round(clip((HU+160)/400,0,1)·255)    → C_cnn 的 med = u8/255·2−1（同 [-160,240] 線性）
+   ch1 肺窗   u8 = round(clip((HU+1000)/1200,0,1)·255)  → C_cnn 的 lun = u8/255·2−1（同 [-1000,200]）
+   ch2 label 碼（同 C_cnn）：0 背景 1 食道 2 胃 3 心 4 肺 5 肝 6 主動脈
+   → CNN 4 通道 = [med, lun, ch2==1, ch2==2]；可選第 5/6 通道 = ch2==3（心）、ch2==5（肝）。
+     理由：心臟是後縱膈疝囊的前界（疝囊把心臟往前推、心後腫塊），肝／肝頂近似右側橫膈高度，兩者給「這塊在橫膈上或下」的解剖參考；
+     已存在 label 碼裡，不占額外空間，要不要用由模型端決定（建議先 4 通道對齊 C_cnn，再消融 +心＋肝）。
+   影像外（in-plane 或 z 超出）與補位塊的所有通道 = 0（ch0=0 等同 ≤−160 HU，ch1=0 等同 ≤−1000 HU）。
+   預留：trunk_cavities（胸腔／腹腔交界＝橫膈）若之後成功，可依 coords 的 slab0/py0/px0 與 bags_meta 的 cx/cy/zlo 以同一 canvas 幾何重切一個交界通道，
+         另存成 junction_<host>.npy（N,64,1,4,32,32）即可對齊；現在不依賴它。
+
+7. 每塊座標 coords_<host>.npy（float32, (N, 64, 16)；欄位順序見 coord_cols.txt）
+   0 valid            1 z_rel_eso_mm（塊中心 z − 食道最低 slab，mm；正=往頭側）
+   2 x_rel_anchor_mm  3 y_rel_anchor_mm（塊中心相對錨點，mm）
+   4 x_rel_sto_mm  5 y_rel_sto_mm  6 z_rel_sto_mm（塊中心相對整個胃的 3D 質心；無胃 = NaN）
+   7 dist_anchor_mm   8 cov（塊內在影像內的體素比例）  9 eso_frac  10 sto_frac（塊內食道／胃體素比例）
+   11 slab0（塊第一個原生 slab 編號）  12 py0  13 px0（canvas 內左上角 px）  14 win_k（視窗序）  15 minbox（是否在最小框內）
+   → 可直接畫注意力（z_rel_eso_mm × x/y_rel_anchor_mm），或映回原影像（slab0、canvas 中心 cx/cy、2 mm 格距）。
+   注意：NaN 只出現在無胃例子的 4–6 欄，模型端請 nan_to_num。
+
+8. bags_meta.csv（合併後，依 split_traindev.csv 順序，23,868 列）
+   volume, split, fold, y, sizeg, typeg, part（ct|spark）, row（該 host npy 的列號）, ok, n_patches, n_cand, trimmed, n_win,
+   z_cov, cov_mean, cov_min, flags（例：eso|zcut|trim|no_sto|eso_edge）, flag（錨點來源）, anchor_slab, nslab, zlo, zhi,
+   sto_top_rel, sto_bot_rel（胃最高／最低 slab 相對 eb）, sto_cx/cy/cz, eso_vox, sto_vox, cx, cy, px, lineage 欄位。
+   讀法：X = np.load(f"bags_{part}.npy", mmap_mode="r")[row]；C = np.load(f"coords_{part}.npy", mmap_mode="r")[row]。
+
+9. 試切（20 例：大型 5、食道旁 4、滑動 3、小型 2、陰性 3、低覆蓋 3；PNG 在 design_png/）
+   v1（純距離取捨、in-plane 步距 32 mm）：候選中位 ~85、最多 184，大胃例子裂孔層的胃前外側被裁掉 → 改 v3。
+   v3（本版）：候選中位 ~52、最多 96；5/20 被 trim（大胃／胃底高），被丟的都是腹部遠端；裂孔層的胃在大型例子可涵蓋到錨點外 ~100 mm。
+   低覆蓋例子（C_cnn z_cov<.75）：掃描在下胸就截斷、食道一路到最底 slab（eso_edge），胃大多不在影像內 → 31–47 塊、z_cov .79；這類本質上缺資料，靠旗標處理。

@@ -1,0 +1,20 @@
+{
+ "fold": 4,
+ "epochs": 6,
+ "cases_per_step": 4,
+ "slabs": 16,
+ "eval_slabs": 40,
+ "lr": 0.0003,
+ "lam_op": 0.5,
+ "workers": 6,
+ "max_train": 0,
+ "bench": 0,
+ "tag": "full5",
+ "crops": "/home/daikso/Tony/septal_E_dethead_stage/crops",
+ "perm": false,
+ "predict_dev": false,
+ "all_train": false,
+ "n_train": 17098,
+ "n_heldout": 4308,
+ "train_s": 1332.3339960575104
+}

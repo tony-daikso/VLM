@@ -1,0 +1,47 @@
+項目,路徑,類型,驗證,依據
+base radar:lin_gate,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/lin_gate,5 mm base（重新訓練）,通過,OOF 21484/dev 2384；fold 與 split.csv 一致
+base radar:mlp_gate,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/mlp_gate,5 mm base（重新訓練）,通過,OOF 21484/dev 2384；fold 與 split.csv 一致
+base radar:shared_mlp,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/shared_mlp,5 mm base（重新訓練）,通過,OOF 21484/dev 2384；fold 與 split.csv 一致
+base radar:organ_attn,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/organ_attn,5 mm base（重新訓練）,通過,OOF 21484/dev 2384；fold 與 split.csv 一致
+base radar:xgb,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/xgb,5 mm base（重新訓練）,通過,OOF 21484/dev 2384；fold 與 split.csv 一致
+base owl:E2__sel__stdunit,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm/E2__sel__stdunit,5 mm base（重新訓練）,通過,OOF 21484/dev 2384；fold 與 split.csv 一致
+base owl:E3_late__sel__stdunit,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm/E3_late__sel__stdunit,5 mm base（重新訓練）,通過,OOF 21484/dev 2384；fold 與 split.csv 一致
+base owl:E0__sel__stdunit,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm/E0__sel__stdunit,5 mm base（重新訓練）,通過,OOF 21484/dev 2384；fold 與 split.csv 一致
+U3 lin_gate 輸入,U3_radar_base/out5mm/logs,5 mm 特徵,通過,args h5=radar5.h5、organs=rule（器官依 5 mm 資料規則決定）
+U3 mlp_gate 輸入,U3_radar_base/out5mm/logs,5 mm 特徵,通過,args h5=radar5.h5、organs=rule（器官依 5 mm 資料規則決定）
+U3 shared_mlp 輸入,U3_radar_base/out5mm/logs,5 mm 特徵,通過,args h5=radar5.h5、organs=rule（器官依 5 mm 資料規則決定）
+U3 organ_attn 輸入,U3_radar_base/out5mm/logs,5 mm 特徵,通過,args h5=radar5.h5、organs=rule（器官依 5 mm 資料規則決定）
+U3 xgb 輸入,U3_radar_base/out5mm/logs,5 mm 特徵,通過,args h5=radar5.h5、organs=rule（器官依 5 mm 資料規則決定）
+U4 E0_max 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix=emb_matrix_5mm.npz，自行在 5 mm 上搜尋 lr／wd 網格
+U4 E0_mean 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix=emb_matrix_5mm.npz，自行在 5 mm 上搜尋 lr／wd 網格
+U4 E2_max 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix=emb_matrix_5mm.npz，自行在 5 mm 上搜尋 lr／wd 網格
+U4 E2_mean 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix=emb_matrix_5mm.npz，自行在 5 mm 上搜尋 lr／wd 網格
+U4 E3_late_max 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix=emb_matrix_5mm.npz，自行在 5 mm 上搜尋 lr／wd 網格
+U4 E3_late_mean 輸入,U4_owl_probe/out5mm/v6/logs,5 mm 特徵,通過,matrix=emb_matrix_5mm.npz，自行在 5 mm 上搜尋 lr／wd 網格
+U5 5 mm 資料,U5_opt6/data5mm,5 mm 特徵,通過,run5mm.sh：radar5.h5、owl5/emb → emb_matrix_5mm
+5 mm mask／RADAR／OWL 萃取,all5mm/features（nano5 job 482364）,5 mm 影像上萃取,通過,a5_gpu：輸入 vol5，TotalSegmentator 在 5 mm 影像上重跑
+vol5,all5mm/src/a5_prep.py,薄切→5 mm 模擬（唯一允許）,通過,原始 CT → canonical → 5 mm boxcar slab；程式不讀 ft_cache 或任何 mask
+opt6 aux,U5_opt6/data5mm/opt6_aux_traindev.csv,報告衍生＋掃描參數,通過,欄位：status、nod_mm、pe_amount、at/fs 型態、廠牌／kernel，無影像特徵
+opt6 head at_max_w0,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/at_max_w0,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head bx_mean_lb_agematch,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/bx_mean_lb_agematch,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head bx_mean_lb_agematch_focal,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/bx_mean_lb_agematch_focal,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head ens8_mt_age,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/ens8_mt_age,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head fs_meanr2_w0,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/fs_meanr2_w0,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt11_age,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt11_age,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt11_age_s1,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt11_age_s1,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt11_age_s2,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt11_age_s2,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt11_w0,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt11_w0,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt11_w0_s1,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt11_w0_s1,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt11_w0_s2,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt11_w0_s2,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_age,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt6_age,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_age_s1,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt6_age_s1,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_age_s2,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt6_age_s2,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_age_s3,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt6_age_s3,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_age_s4,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt6_age_s4,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_rules,/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm/mt6_rules,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_w0,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt6_w0,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_w0_s1,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt6_w0_s1,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_w0_s2,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt6_w0_s2,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_w0_s3,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt6_w0_s3,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+opt6 head mt6_w0_s4,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/runs/mt6_w0_s4,5 mm head（在 5 mm 特徵上訓練）,通過,OOF 21484/dev 2384
+肺葉特徵,/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/work/lobe5_*.jsonl,5 mm 影像＋5 mm mask,通過,每例驗證 mask 與影像 z＝5.0 mm、網格與 affine 一致；缺 0 例

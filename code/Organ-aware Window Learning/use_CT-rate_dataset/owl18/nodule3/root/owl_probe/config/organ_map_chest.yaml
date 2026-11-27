@@ -1,0 +1,46 @@
+# DRAFT (2026-11-13) — needs user confirmation before any extraction. Same format as Merlin mw_exp/organ_map.yaml:
+# anatomical unit -> list of TotalSegmentator 'total' class names (TS 2.18, 117 classes; the existing CT-RATE masks
+# in /media/daikso/Tony/A6000/ctrate_radar/masks use exactly this class map).
+# Rule of patches.units_from_labels: one voxel = one unit, so a TS class may appear in ONE unit only.
+#
+# --- lungs: one unit per lobe (lobe-level attributes later; a lobe always fits in one 3 mm patch, see mask_stats.md)
+lung_upper_lobe_left: [lung_upper_lobe_left]
+lung_lower_lobe_left: [lung_lower_lobe_left]
+lung_upper_lobe_right: [lung_upper_lobe_right]
+lung_middle_lobe_right: [lung_middle_lobe_right]
+lung_lower_lobe_right: [lung_lower_lobe_right]
+# --- heart and vessels
+heart: [heart, atrial_appendage_left]       # TS 'total' has one heart class (no chambers, no coronaries, no pericardium)
+aorta: [aorta]
+pulmonary_vein: [pulmonary_vein]             # the only hilar vessel class in 'total' (no pulmonary artery class)
+great_vessels: [brachiocephalic_trunk, subclavian_artery_right, subclavian_artery_left, common_carotid_artery_right,
+                common_carotid_artery_left, brachiocephalic_vein_left, brachiocephalic_vein_right, superior_vena_cava]
+# --- airway / oesophagus / upper abdomen
+trachea: [trachea]                           # TS trachea = trachea + proximal main bronchi only
+esophagus: [esophagus]
+stomach: [stomach]                           # hiatal hernia (with esophagus)
+# --- chest wall (medical material: sternal wires, spinal hardware; bone window)
+thoracic_spine: [vertebrae_T1, vertebrae_T2, vertebrae_T3, vertebrae_T4, vertebrae_T5, vertebrae_T6, vertebrae_T7,
+                 vertebrae_T8, vertebrae_T9, vertebrae_T10, vertebrae_T11, vertebrae_T12]
+ribs_left: [rib_left_1, rib_left_2, rib_left_3, rib_left_4, rib_left_5, rib_left_6, rib_left_7, rib_left_8, rib_left_9,
+            rib_left_10, rib_left_11, rib_left_12]
+ribs_right: [rib_right_1, rib_right_2, rib_right_3, rib_right_4, rib_right_5, rib_right_6, rib_right_7, rib_right_8,
+             rib_right_9, rib_right_10, rib_right_11, rib_right_12]
+sternum: [sternum, costal_cartilages]
+#
+# ---------------------------------------------------------------------------------------------------------------
+# REGION UNITS (proposal, NOT active): findings whose location has no TS 'total' class. They are derived masks that
+# overlap the units above, so they cannot live in this one-label-per-voxel file; they need a second pass like
+# Merlin's extract_bones.py / region_units scripts (own prep + emb_regions/ folder). Geometry below is a guess to be
+# tuned on train only; all operations on the 3 mm RAS grid after as_closest_canonical.
+#   pleural_left / pleural_right   = dilate(lung side, 15 mm) minus all lung lobes minus every other TS class, cut to the
+#                                    inside of the rib cage; dependent (posterior + basal) part matters most.   [pleural effusion]
+#   pericardium                    = dilate(heart, 9 mm) minus heart minus lung lobes minus aorta.              [pericardial effusion]
+#   heart_surface                  = heart minus erode(heart, 6 mm) (outer shell: epicardial fat + coronaries).  [coronary calcification]
+#   mediastinum_fat                = box spanned by trachea / aorta / great_vessels / pulmonary_vein / esophagus / heart top,
+#                                    minus those structures and minus lung lobes (pre-/paratracheal, subcarinal, AP window).  [lymphadenopathy]
+#   hilum_left / hilum_right       = dilate(pulmonary_vein + distal trachea, 12 mm) per side, minus the structures.  [lymphadenopathy, peribronchial thickening]
+#   hiatus                         = 96 mm box centred on the lowest esophagus voxels (esophagus-stomach junction).  [hiatal hernia]
+# Alternative to hand-made regions (needs a new segmentation pass over the CTs, user decision): TS sub-tasks
+#   pleural_pericard_effusion (pleural / pericardial effusion masks), lung_vessels (lung_vessels + lung_trachea_bronchia),
+#   lung_nodules, trunk_cavities (thoracic cavity, mediastinum, pericardium), coronary_arteries (licence to be checked).

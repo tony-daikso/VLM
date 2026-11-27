@@ -1,0 +1,4 @@
+#name	role	kind	path	variant	fused	primary	feat_regex
+S0 5mm 凍結嵌入（H·B＋嵌入・LR 主）	s0	wide	/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/emb5_hb/oof_scores_thickening.csv;/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/emb5_hb/oof_scores_bronchiectasis.csv	H·B＋嵌入・LR（主）;現行最佳 opt6＋嵌入・LR（主）	1	1	
+S0 5mm（H·B＋嵌入・MLP）	other	wide	/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/emb5_hb/oof_scores_thickening.csv;/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/emb5_hb/oof_scores_bronchiectasis.csv	H·B＋嵌入・MLP;現行最佳 opt6＋嵌入・MLP	1		
+S0 薄切同病例（H·B＋嵌入・LR）	other	wide	/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/embthin_all3567_hb/oof_scores_thickening.csv;/media/daikso/Tony/CT-rate/owl18/pbt_wall5/s0_eval/work/embthin_all3567_hb/oof_scores_bronchiectasis.csv	H·B＋嵌入・LR（主）;現行最佳 opt6＋嵌入・LR（主）	1		

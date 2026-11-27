@@ -1,0 +1,9 @@
+split,neg_type,可能,確定,陰性
+dev,absent_整體正常句,0,0,324
+dev,present,24,275,0
+dev,unmentioned,443,0,1318
+train,absent_整體正常句,0,0,3146
+train,absent_明確否認,0,0,7
+train,present,218,2385,0
+train,uncertain,3,0,0
+train,unmentioned,3796,0,11929

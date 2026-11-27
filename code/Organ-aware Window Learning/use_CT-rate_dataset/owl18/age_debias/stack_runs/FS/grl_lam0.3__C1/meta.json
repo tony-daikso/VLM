@@ -1,0 +1,22 @@
+{
+ "name": "grl_lam0.3__C1",
+ "cfg": {
+  "method": "grl",
+  "lam": 0.3,
+  "C": 1.0
+ },
+ "level": "FS",
+ "bases": [
+  "radar:lin_gate",
+  "radar:mlp_gate",
+  "radar:shared_mlp",
+  "radar:organ_attn",
+  "radar:xgb",
+  "debiased:F_grl_lam0.1_f_ep60",
+  "owl:E3_late__sel__stdunit",
+  "owl:E0__sel__stdunit"
+ ],
+ "kind": "same",
+ "sec": 116,
+ "oof_macro_f": 0.8516769070302986
+}

@@ -1,0 +1,49 @@
+{
+ "name": "F_rubi_mlp__max",
+ "method": "rubi",
+ "g": "mlp",
+ "frozen": 0,
+ "lam": 1.0,
+ "agg": "max",
+ "lr": 0.0001,
+ "wd": 0.001,
+ "bs": 256,
+ "ckpts": [
+  8,
+  12,
+  20,
+  30,
+  40,
+  50,
+  60
+ ],
+ "seed": 0,
+ "exp": "E2 concat, unit z-score",
+ "folds": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "mil_findings": [
+  "medical_material",
+  "arterial_wall_calcification",
+  "hiatal_hernia",
+  "lymphadenopathy",
+  "emphysema",
+  "atelectasis",
+  "lung_nodule",
+  "lung_opacity",
+  "pulmonary_fibrotic_sequela",
+  "pleural_effusion",
+  "mosaic_attenuation_pattern",
+  "peribronchial_thickening",
+  "consolidation",
+  "bronchiectasis",
+  "interlobular_septal_thickening"
+ ],
+ "oof_macro_f_last": 0.8198551370037926,
+ "sec": 507,
+ "note": "dev_sealed.npz: full-train model on dev, not read before selection"
+}

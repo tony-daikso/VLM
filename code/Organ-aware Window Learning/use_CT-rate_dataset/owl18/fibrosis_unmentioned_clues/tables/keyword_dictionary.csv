@@ -1,0 +1,42 @@
+key,zh,tier,regex,exclude,split_atel
+u1_subpl_retic,胸膜下網狀（subpleural reticulation）,U1,"subpleural\W+(?:\w+\W+){0,4}?reticul|reticul\w*\W+(?:\w+\W+){0,5}?subpleural",,False
+u1_retic,網狀（reticular／reticulation，非 reticulonodular）,U1,reticul(?!o-?nodul|onodul|arly nodul),,False
+u1_reticnod,網狀結節（reticulonodular，感染型）,U1,reticulo-?nodul|reticularly nodul,,False
+u2_int_change,間質變化（interstitial changes/pattern/signs/densities…）,U2,"interstiti\w*\W+(?:\w+\W+){0,2}?(?:change|finding|involvement|pattern|densit|opacit|marking|prominen|process|abnormal|sign|infiltrat|element|tissue)",edema,False
+u2_ild,間質性肺病／UIP／NSIP／間質纖維化字眼（ILD suggestion）,U2,interstitial lung disease|interstitial pneumon|interstitial fibros|\buip\b|\bnsip\b|\bild\b,,False
+u2_ila,ILA（interstitial lung abnormality）,U2,interstitial lung abnormal|\bila\b,,False
+u2_int_thick,間質增厚（interstitial thickening）,U2,"interstiti\w*\W+(?:\w+\W+){0,2}?thicken|thicken\w*\W+(?:\w+\W+){0,3}?interstiti|interstitium",edema,False
+u2_int_edema,間質性水腫（interstitial edema）,U2,"interstiti\w*\W+(?:\w+\W+){0,1}?(?:pulmonary )?edema",,False
+u2_int_any,interstitial（任何）,U2,interstiti,,False
+u3_lin_opac,線狀陰影（linear opacity/density）,U3,"linear\W+(?:\w+\W+){0,2}?(?:opacit|densit|shadow|infiltrat|areas?\b|lesion|appearance|images?\b|consolid|change)",,True
+u3_fib_strand,纖維性條索（fibrotic/fibrous strands/bands）,U3,"fibr\w*\W+(?:\w+\W+){0,1}?(?:strand|band|stripe|streak|string|trace|line)",,False
+u3_scar,疤痕（scar/scarring/cicatricial）,U3,\bscar|cicatri,,False
+u4_traction,牽引性支氣管擴張（traction bronchiectasis）,U4,"traction\W+(?:\w+\W+){0,1}?bronch",,False
+u4_honeycomb,蜂巢（honeycomb/honeycombing）,U4,honeycomb,,False
+f_fibro,fibrotic／fibrosis 泛稱（排除非肺 fibro-）,F1,fibro|fibrot,fibroaden|fibrous dysplas|fibroid|fibrocyst|fibrolipom|fibroma\b|fibromatos|fibrocartil|fibroglandular|fibrous cortical|fibroelastom|elastofibro|myelofibro|cystic fibrosis|fibrocalcific ather|fibrous capsul|fibrothorax,False
+f_sequel,後遺症字眼（sequela，非鈣化）,F1,sequel,calcif|calcific,False
+f_sequel_calc,鈣化後遺症（sequela calcific nodule/plaque）,W,sequel,^(?!.*calcif),False
+f_distort,架構扭曲／容積減少（distortion / volume loss / retraction）,F1,"architect\w*\W+(?:\w+\W+){0,1}?distort|structural distort|distortion|volume loss|loss of volume|volume reduction|decrease in volume|reduced volume|retraction",,True
+f_band,條帶／條索（band/strand/stripe/streak）,F2,\bbands?\b|band-like|band-shaped|strand|stripe|streak|striation,,True
+f_pleur_thick,胸膜增厚／胸膜斑／肋膜實質,F2,"(?<!sub)pleura\w*\W+(?:\w+\W+){0,2}?thicken|thicken\w*\W+(?:\w+\W+){0,2}?(?<!sub)pleura|pleuroparenchym|pleuro-parenchym|parenchymal-pleural|apical cap|pleural (?:plaque|retraction|recession)|plaque-like thicken",pericard,False
+f_subpl_line,胸膜下線／條帶／增厚（subpleural line/band/thickening）,F2,"subpleural\W+(?:\w+\W+){0,2}?(?:lines?\b|band|stria|streak|thicken|curvilinear|linear)|curvilinear",,True
+f_septal,小葉間隔增厚（septal/interlobular）,F2,septal|septa\b|interlobular,paraseptal|atrial septal|interatrial|ventricular septal|nasal sept|septum,False
+w_ggo,毛玻璃（ground glass）,W,ground[- ]?glass|frosted glass|icy dens,,False
+w_bronchiect,支氣管擴張（非牽引性）,W,bronchiect,traction,False
+w_emph,肺氣腫／肺大泡（emphysema/bulla）,W,emphysem|bulla|bullous|\bblebs?\b,,False
+w_chronic,慢性肺部變化（chronic …）,W,"chronic\W+(?:\w+\W+){0,2}?(?:change|inflam|process|infect|finding|lung|pulmon|obstruct|parenchym|bronchit)",,False
+w_granul,鈣化肉芽腫／鈣化結節（舊感染）,W,"granulom|calci\w*\W+(?:\w+\W+){0,1}?nodul",,False
+w_peribr,支氣管壁增厚（peribronchial）,W,"peribronch|peribroch|bronchial wall\w*\W+(?:\w+\W+){0,1}?thicken|thicken\w*\W+(?:\w+\W+){0,3}?bronchial wall",,False
+w_mosaic,馬賽克衰減,W,mosaic,,False
+d_effusion,肋膜積液（pleural effusion）,D,effusion|hydrothora|pleural fluid,PERICARD_ONLY,False
+d_consol,實質化（consolidation）,D,consolid,,False
+d_atel,肺塌陷（任何寫法）,D,atelect|distelect|dystelect,,False
+d_hypovent,換氣不足／依重力性密度（hypoventilation/dependent）,D,hypoventil|dependent|gravit|posture,,False
+d_infilt,浸潤／肺炎（infiltrate/pneumonia）,D,infiltrat|pneumoni|pneumonic,,False
+d_edema,肺水腫（edema）,D,\bedema|oedema|congesti,,False
+d_opac,非特異肺內密度／陰影（opacity/density）,D,opacit|densit,"(bone|fat|fluid|soft tissue|calcific|calcified|metallic|contrast)\W+(?:\w+\W+){0,1}densit",False
+c_nodule,結節（對照）,C,nodul,,False
+u3_lin_opac_atel,線狀陰影（linear opacity/density）＋肺塌陷字眼（灰區規則漏網）,G,"linear\W+(?:\w+\W+){0,2}?(?:opacit|densit|shadow|infiltrat|areas?\b|lesion|appearance|images?\b|consolid|change)",,False
+f_distort_atel,架構扭曲／容積減少（distortion / volume loss / retraction）＋肺塌陷字眼（灰區規則漏網）,G,"architect\w*\W+(?:\w+\W+){0,1}?distort|structural distort|distortion|volume loss|loss of volume|volume reduction|decrease in volume|reduced volume|retraction",,False
+f_band_atel,條帶／條索（band/strand/stripe/streak）＋肺塌陷字眼（灰區規則漏網）,G,\bbands?\b|band-like|band-shaped|strand|stripe|streak|striation,,False
+f_subpl_line_atel,胸膜下線／條帶／增厚（subpleural line/band/thickening）＋肺塌陷字眼（灰區規則漏網）,G,"subpleural\W+(?:\w+\W+){0,2}?(?:lines?\b|band|stria|streak|thicken|curvilinear|linear)|curvilinear",,False

@@ -1,0 +1,13 @@
+{
+ "mosaic_attenuation_pattern": {
+  "official_model": "I1b_final（I1 S1 堆疊 + I2 MIL v2 3-seed 集成）",
+  "scheme": "S1_D+MIL",
+  "date": "2026-11-27",
+  "model": "/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/I1b_final_stack_ens3/models/I1b_final_refit_full_train.joblib",
+  "config": "/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/I1b_final_stack_ens3/models/config.json",
+  "src": "/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/I1b_final_stack_ens3/src",
+  "scores": "/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/shared/scores/I1b_final_{oof,dev}.csv",
+  "previous": "/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/I1_final_stack (I1 S1, MIL v1)",
+  "train_oof_auroc": 0.9104838181952221
+ }
+}

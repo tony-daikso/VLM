@@ -1,0 +1,14 @@
+{
+ "set": "lobe5",
+ "kind": "hgb",
+ "dim": 131,
+ "n_keep_all": 131,
+ "n_train_all": 21406,
+ "oof_auc_all_allrows": 0.8254093825429666,
+ "oof_auc_all_op": 0.71492819884364,
+ "n_keep_op": 130,
+ "n_train_op": 8808,
+ "oof_auc_op_allrows": 0.7971576819500649,
+ "oof_auc_op_op": 0.7054094702234841,
+ "sec": 8
+}

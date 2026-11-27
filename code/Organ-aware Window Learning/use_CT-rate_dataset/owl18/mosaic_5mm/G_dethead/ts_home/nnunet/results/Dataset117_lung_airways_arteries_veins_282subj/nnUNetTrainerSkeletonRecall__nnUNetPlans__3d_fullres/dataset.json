@@ -1,0 +1,20 @@
+{
+    "name": "Segmentation of X",
+    "description": "Segmentation",
+    "reference": "Jakob",
+    "licence": "-",
+    "release": "0.0",
+    "channel_names": {
+        "0": "CT"
+    },
+    "labels": {
+        "background": 0,
+        "lung_airways": 1,
+        "lung_airways_wall": 2,
+        "lung_arteries": 3,
+        "lung_veins": 4
+    },
+    "numTraining": 282,
+    "file_ending": ".nii.gz",
+    "overwrite_image_reader_writer": "NibabelIOWithReorient"
+}

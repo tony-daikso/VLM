@@ -1,0 +1,44 @@
+{
+ "train": {
+  "candidates": 915,
+  "to_positive": 154,
+  "to_uncertain": 761,
+  "absent_pe_kept_negative": 20,
+  "v6_pos": 6013,
+  "v6_neg": 15256,
+  "v6_nan": 215,
+  "v7_pos": 6167,
+  "v7_neg": 14341,
+  "v7_nan": 976,
+  "pe_amount_to_positive": {
+   "moderate": 97,
+   "large": 57
+  },
+  "pe_amount_to_uncertain": {
+   "not_stated": 306,
+   "minimal": 269,
+   "small": 186
+  }
+ },
+ "dev": {
+  "candidates": 116,
+  "to_positive": 14,
+  "to_uncertain": 102,
+  "absent_pe_kept_negative": 1,
+  "v6_pos": 663,
+  "v6_neg": 1694,
+  "v6_nan": 27,
+  "v7_pos": 677,
+  "v7_neg": 1578,
+  "v7_nan": 129,
+  "pe_amount_to_positive": {
+   "moderate": 11,
+   "large": 3
+  },
+  "pe_amount_to_uncertain": {
+   "not_stated": 42,
+   "small": 32,
+   "minimal": 28
+  }
+ }
+}

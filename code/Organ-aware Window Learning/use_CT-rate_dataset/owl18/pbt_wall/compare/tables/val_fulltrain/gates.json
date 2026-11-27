@@ -1,0 +1,49 @@
+{
+ "tag": "val_fulltrain",
+ "time": "2026-11-18 17:53",
+ "case_info": {
+  "case_file": "all_train",
+  "n_listed": 21484,
+  "n_test_dropped": 0,
+  "n_in_master": 21484
+ },
+ "sets": [
+  "train"
+ ],
+ "nboot": 300,
+ "label": "v3 y3_L1",
+ "baseline": "H_B_p",
+ "verdict": {
+  "gates_thresholds": {
+   "G1_dAUC": 0.01,
+   "G1_dProxy": 0.015,
+   "G2_dProxy": 0.005,
+   "G3_dAUC": 0.02,
+   "STOP_dAUC": 0.005,
+   "D1_dProxy": 0.01,
+   "S0_prior_dProxy": 0.005,
+   "MIN_POS": 30,
+   "MIN_NEG": 30,
+   "SMALL_POS": 100
+  },
+  "primary": {
+   "measure": [
+    null,
+    null
+   ],
+   "a1": [
+    null,
+    null
+   ],
+   "s0": [
+    null,
+    null
+   ]
+  },
+  "measure": null,
+  "D1_決策": "（此次執行為驗證，不做閘門判定）"
+ },
+ "n_train": 21484,
+ "test_locked": "never read",
+ "dev_used": false
+}

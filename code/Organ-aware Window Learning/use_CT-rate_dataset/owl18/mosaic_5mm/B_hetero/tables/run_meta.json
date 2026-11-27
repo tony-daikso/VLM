@@ -1,0 +1,12 @@
+{
+ "tier": "all",
+ "n_train": 3294,
+ "n_dev": 342,
+ "n_features": 140,
+ "lung_volume_source": "B 組自算（5 mm TS 肺葉 mask，未侵蝕）",
+ "stack2_coef[feat_logit,s5_logit]": [
+  0.7485801109233985,
+  0.2563227094046587
+ ],
+ "sec": 40.04235339164734
+}

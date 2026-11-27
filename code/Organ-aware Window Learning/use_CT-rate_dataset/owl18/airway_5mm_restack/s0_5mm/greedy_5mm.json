@@ -1,0 +1,227 @@
+{
+ "lung_nodule": [
+  {
+   "extras": [
+    "nod_rflat_lb_w0"
+   ],
+   "cross": false,
+   "oof": 0.7124342965366924,
+   "path": [
+    [
+     "start",
+     0.7118899018392664
+    ],
+    [
+     "nod_rflat_lb_w0",
+     0.7124342965366924
+    ]
+   ]
+  },
+  {
+   "extras": [],
+   "cross": true,
+   "oof": 0.7102162133197949,
+   "path": [
+    [
+     "start",
+     0.7102162133197949
+    ]
+   ]
+  }
+ ],
+ "pulmonary_fibrotic_sequela": [
+  {
+   "extras": [
+    "ens8_mt_age",
+    "mt6_rules",
+    "fs_meanr2_w0"
+   ],
+   "cross": false,
+   "oof": 0.7139875976522865,
+   "path": [
+    [
+     "start",
+     0.7087524728105399
+    ],
+    [
+     "ens8_mt_age",
+     0.7128311645917533
+    ],
+    [
+     "mt6_rules",
+     0.7134644833926197
+    ],
+    [
+     "fs_meanr2_w0",
+     0.7139875976522865
+    ]
+   ]
+  },
+  {
+   "extras": [
+    "ens8_mt_age"
+   ],
+   "cross": true,
+   "oof": 0.714024867102117,
+   "path": [
+    [
+     "start",
+     0.709399396706236
+    ],
+    [
+     "ens8_mt_age",
+     0.714024867102117
+    ]
+   ]
+  }
+ ],
+ "atelectasis": [
+  {
+   "extras": [
+    "ens5_mt6_age"
+   ],
+   "cross": false,
+   "oof": 0.775645176143875,
+   "path": [
+    [
+     "start",
+     0.7726312335334271
+    ],
+    [
+     "ens5_mt6_age",
+     0.775645176143875
+    ]
+   ]
+  },
+  {
+   "extras": [
+    "ens5_mt6_age"
+   ],
+   "cross": true,
+   "oof": 0.7768647087053387,
+   "path": [
+    [
+     "start",
+     0.7745803839103721
+    ],
+    [
+     "ens5_mt6_age",
+     0.7768647087053387
+    ]
+   ]
+  }
+ ],
+ "bronchiectasis": [
+  {
+   "extras": [
+    "ens5_mt6_age"
+   ],
+   "cross": false,
+   "oof": 0.7731366334655336,
+   "path": [
+    [
+     "start",
+     0.7708473763542713
+    ],
+    [
+     "ens5_mt6_age",
+     0.7731366334655336
+    ]
+   ]
+  },
+  {
+   "extras": [
+    "ens5_mt6_age"
+   ],
+   "cross": true,
+   "oof": 0.7728737302896314,
+   "path": [
+    [
+     "start",
+     0.7696694878618712
+    ],
+    [
+     "ens5_mt6_age",
+     0.7728737302896314
+    ]
+   ]
+  }
+ ],
+ "peribronchial_thickening": [
+  {
+   "extras": [
+    "ens3_mt11_age"
+   ],
+   "cross": false,
+   "oof": 0.7810364482423627,
+   "path": [
+    [
+     "start",
+     0.7794894422267867
+    ],
+    [
+     "ens3_mt11_age",
+     0.7810364482423627
+    ]
+   ]
+  },
+  {
+   "extras": [
+    "ens8_mt_age"
+   ],
+   "cross": true,
+   "oof": 0.7801406300284207,
+   "path": [
+    [
+     "start",
+     0.7789718538475636
+    ],
+    [
+     "ens8_mt_age",
+     0.7801406300284207
+    ]
+   ]
+  }
+ ],
+ "emphysema": [
+  {
+   "extras": [
+    "mt6_rules"
+   ],
+   "cross": false,
+   "oof": 0.7926069109818695,
+   "path": [
+    [
+     "start",
+     0.7907784940951923
+    ],
+    [
+     "mt6_rules",
+     0.7926069109818695
+    ]
+   ]
+  },
+  {
+   "extras": [
+    "ens8_mt_age",
+    "mt6_rules"
+   ],
+   "cross": true,
+   "oof": 0.7933068314880247,
+   "path": [
+    [
+     "start",
+     0.7907956131912685
+    ],
+    [
+     "ens8_mt_age",
+     0.7927944555506706
+    ],
+    [
+     "mt6_rules",
+     0.7933068314880247
+    ]
+   ]
+  }
+ ]
+}

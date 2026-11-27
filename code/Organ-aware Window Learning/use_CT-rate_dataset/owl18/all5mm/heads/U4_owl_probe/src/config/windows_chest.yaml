@@ -1,0 +1,23 @@
+# DRAFT (2026-11-13) — needs user confirmation before any extraction. Same format as Merlin mw_exp/windows.yaml.
+# HU windows. 'baseline' = native nnU-Net CTNormalization of the TS 3 mm model (clip to [-1004, 1588] HU, no level/width).
+# The four chest windows follow the chest design doc (M2: baseline, lung, mediastinal, bone).
+windows:
+  baseline: {type: baseline}
+  lung: {level: -600, width: 1500}         # -1350 .. 150 HU; parenchyma, airways, emphysema
+  mediastinal: {level: 40, width: 400}     # -160 .. 240 HU; same values as Merlin 'soft_tissue'
+  bone: {level: 400, width: 1800}          # -500 .. 1300 HU; same values as Merlin 'bone'; calcification, metal, bone
+# E4 fixed preset (radiologist convention): unit -> window
+presets:
+  default: mediastinal
+  lung_upper_lobe_left: lung
+  lung_lower_lobe_left: lung
+  lung_upper_lobe_right: lung
+  lung_middle_lobe_right: lung
+  lung_lower_lobe_right: lung
+  trachea: lung
+  thoracic_spine: bone
+  ribs_left: bone
+  ribs_right: bone
+  sternum: bone
+# Not in the design doc, listed only as an option to discuss (NOT enabled):
+#   calcium: {level: 300, width: 600}   # 0 .. 600 HU, narrower than 'bone'; for coronary / arterial wall calcification

@@ -1,0 +1,14 @@
+{
+ "set": "dens",
+ "kind": "hgb",
+ "dim": 249,
+ "n_keep_all": 249,
+ "n_train_all": 21406,
+ "oof_auc_all_allrows": 0.8291202030396954,
+ "oof_auc_all_op": 0.7117288468932067,
+ "n_keep_op": 249,
+ "n_train_op": 8808,
+ "oof_auc_op_allrows": 0.8030020821122993,
+ "oof_auc_op_op": 0.703780566399511,
+ "sec": 19
+}

@@ -1,0 +1,18 @@
+{
+ "n_rows": 500,
+ "n_ok": 500,
+ "n_err": 0,
+ "lineage_all_ok": true,
+ "n_pos": 250,
+ "n_neg": 250,
+ "b8_auc_in_pilot": 0.749664,
+ "age_auc": 0.622216,
+ "sec_median": 8.52,
+ "compute_sec_median": 5.035,
+ "lock_wait_median": 3.795,
+ "px_mm_median": 0.734375,
+ "px_mm_range": [
+  0.595703125,
+  1.3671875
+ ]
+}

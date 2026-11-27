@@ -1,0 +1,6 @@
+38cecde3af8f57cd2b60028d4435d8b4  models/fib_opac/final_s0.pt
+e9c26c31171ccd2c2fdcc42b73601e40  models/fib_opac/final_s1.pt
+2180213243136179614e7554d91b23f3  models/fib_opac/final_s2.pt
+e033d6da8d0bac6fe447e5c669980587  models/imnet_opac/final_s0.pt
+273361526639ace05ede96ac0fe982e5  models/imnet_opac/final_s1.pt
+1c6df4a719f770a779d8da872dbfc8b8  models/imnet_opac/final_s2.pt

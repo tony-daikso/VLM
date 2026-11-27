@@ -1,0 +1,60 @@
+{
+ "finding": "pulmonary_fibrotic_sequela",
+ "C": 0.01,
+ "Cs": [
+  0.003,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "oof_auroc_v6": 0.7146222038638905,
+ "oof_auroc_calibrated": 0.7146222038638905,
+ "n_train": 21484,
+ "n_dev": 2384,
+ "n_inputs": 28,
+ "inputs": [
+  "radar:lin_gate",
+  "radar:mlp_gate",
+  "radar:shared_mlp",
+  "radar:organ_attn",
+  "radar:xgb",
+  "owl:E2__sel__stdunit",
+  "owl:E3_late__sel__stdunit",
+  "owl:E0__sel__stdunit",
+  "ens8_mt_age",
+  "mt6_rules",
+  "fs_meanr2_w0",
+  "cross17:medical_material",
+  "cross17:arterial_wall_calcification",
+  "cross17:cardiomegaly",
+  "cross17:pericardial_effusion",
+  "cross17:coronary_artery_wall_calcification",
+  "cross17:hiatal_hernia",
+  "cross17:lymphadenopathy",
+  "cross17:emphysema",
+  "cross17:atelectasis",
+  "cross17:lung_nodule",
+  "cross17:lung_opacity",
+  "cross17:pleural_effusion",
+  "cross17:mosaic_attenuation_pattern",
+  "cross17:peribronchial_thickening",
+  "cross17:consolidation",
+  "cross17:bronchiectasis",
+  "cross17:interlobular_septal_thickening"
+ ],
+ "platt": {
+  "a": 0.992298406828565,
+  "b": -0.9103423197892858
+ },
+ "cfg": {
+  "preset": "5mm",
+  "radar_root": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm",
+  "owl_root": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm",
+  "opt6_runs": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm",
+  "emb_runs": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/nodule3_emb/runs",
+  "radar_h5": "/media/daikso/Tony/CT-rate/owl18/all5mm/features/radar5/ctrate_radar5.h5",
+  "out": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm"
+ },
+ "sec": 6,
+ "protocol": "opt6 final v6 recipe; C on train nested OOF; dev = full-train refit (dev labels not read); test_locked never read"
+}

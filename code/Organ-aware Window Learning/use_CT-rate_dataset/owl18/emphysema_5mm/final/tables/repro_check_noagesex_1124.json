@@ -1,0 +1,41 @@
+{
+ "new_official": {
+  "D0": "F_D_nk",
+  "severe": "F_S2_nk"
+ },
+ "new_gbm_heads": [
+  "gbm_D0_nk",
+  "gbm_sev_nk"
+ ],
+ "new_any_head_uses_age": false,
+ "new_any_age_column": false,
+ "dev_maxabs_official_D0": 0.0,
+ "dev_maxabs_official_severe": 0.0,
+ "dev_maxabs_fallback_simple": 0.0,
+ "dev_official_D0_equals_F_D_nk_col": 0.0,
+ "train_official_D0_equals_F_D_nk_col": 0.0,
+ "dev_changed_cols_vs_archive": {
+  "official_D0": 0.305176744462247
+ },
+ "dev_old_official_D0_equals_F_Da_nk": 0.0,
+ "18class_with_emph_quant_dev.csv_changed_cols": [
+  "emphysema"
+ ],
+ "18class_with_emph_quant_dev.csv_emphysema_vs_F_D_nk_maxabs": 4.992068113260362e-07,
+ "train_oof_changed_cols_vs_archive": {
+  "official_D0": 0.3872531608165619
+ },
+ "train_oof_old_official_D0_equals_F_Da_nk": 0.0,
+ "18class_with_emph_quant_train_oof.csv_changed_cols": [
+  "emphysema"
+ ],
+ "18class_with_emph_quant_train_oof.csv_emphysema_vs_F_D_nk_maxabs": 4.999729222299187e-07,
+ "old_official": {
+  "D0": "F_Da_nk",
+  "severe": "F_S2_nk"
+ },
+ "old_model_dev_maxabs_vs_archive": 0.0,
+ "old_model_without_age_raises": true,
+ "test_locked_opened": false,
+ "official_valid_opened": false
+}

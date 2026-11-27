@@ -1,0 +1,37 @@
+{
+ "R4": {
+  "C_A": 1.0,
+  "C_B": 1.0,
+  "C_soft": 0.1,
+  "oof_A": 0.7076898695225586,
+  "oof_B": 0.756608229120699,
+  "oof_cum_ovr": 0.6965387163367153,
+  "oof_soft_ovr": 0.6971419583461703,
+  "n_feat": 18
+ },
+ "R2": {
+  "C": 0.01,
+  "oof_auroc_v6": 0.7146222038638905,
+  "platt": {
+   "a": 0.992298406828565,
+   "b": -0.9103423197892858
+  },
+  "n_inputs": 28
+ },
+ "R3": {
+  "selection": {
+   "arm": "A",
+   "C": 0.01,
+   "rule": "max train-OOF M1 AUROC (明顯 vs 陰性, grey removed)"
+  },
+  "oof_M1": 0.8198958222126138,
+  "oof_M1_agematched": 0.7555810259530034,
+  "oof_M4": 0.7119029305396084,
+  "sanity_binary_recipe_oof_D0": 0.7142338095007421
+ },
+ "paths": {
+  "R4": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R4",
+  "R2": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R2",
+  "R3": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R3"
+ }
+}

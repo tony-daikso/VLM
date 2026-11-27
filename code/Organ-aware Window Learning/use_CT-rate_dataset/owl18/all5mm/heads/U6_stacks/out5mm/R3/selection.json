@@ -1,0 +1,92 @@
+{
+ "selection": {
+  "arm": "A",
+  "C": 0.01,
+  "rule": "max train-OOF M1 AUROC (明顯 vs 陰性, grey removed)"
+ },
+ "thresholds": {
+  "ref_M4": {
+   "global": -1.0378295539404865,
+   "band": {
+    "<40": -1.408099425078313,
+    "40–59": -1.075202353151348,
+    "60–74": -0.38681607590236733,
+    "≥75": -0.4190169887729986
+   }
+  },
+  "ref_M3": {
+   "global": -1.0378295539404865,
+   "band": {
+    "<40": -1.408099425078313,
+    "40–59": -1.075202353151348,
+    "60–74": -0.47604277787318666,
+    "≥75": -0.4190169887729986
+   }
+  },
+  "new_M3": {
+   "global": 0.5975698484043572,
+   "band": {
+    "<40": -0.08890975238691001,
+    "40–59": 0.4826756058549732,
+    "60–74": 1.3721643618440453,
+    "≥75": 1.3759099501614445
+   }
+  },
+  "ref_M1": {
+   "global": -0.9166253558698175,
+   "band": {
+    "<40": -1.4998224919142982,
+    "40–59": -0.8210067340213035,
+    "60–74": -0.3719744960842092,
+    "≥75": -0.4170035340090659
+   }
+  },
+  "new_M1": {
+   "global": -0.16036014450636382,
+   "band": {
+    "<40": -0.7551586903688732,
+    "40–59": -0.18902625502462977,
+    "60–74": 0.5266060839800746,
+    "≥75": 1.0505956931908749
+   }
+  },
+  "cm_t_any": 0.5975698484043572,
+  "cm_t_ovm": -0.07393260051360317
+ },
+ "sanity": {
+  "binary_recipe_oof_D0": 0.7142338095007421,
+  "opt6_v6_file_oof_D0": 0.714622302056235,
+  "spearman_vs_file": 0.9990661398544975,
+  "n_features_A": 28,
+  "feature_names_A": [
+   "radar:lin_gate",
+   "radar:mlp_gate",
+   "radar:shared_mlp",
+   "radar:organ_attn",
+   "radar:xgb",
+   "owl:E2__sel__stdunit",
+   "owl:E3_late__sel__stdunit",
+   "owl:E0__sel__stdunit",
+   "ens8_mt_age",
+   "mt6_rules",
+   "fs_meanr2_w0",
+   "cross17:medical_material",
+   "cross17:arterial_wall_calcification",
+   "cross17:cardiomegaly",
+   "cross17:pericardial_effusion",
+   "cross17:coronary_artery_wall_calcification",
+   "cross17:hiatal_hernia",
+   "cross17:lymphadenopathy",
+   "cross17:emphysema",
+   "cross17:atelectasis",
+   "cross17:lung_nodule",
+   "cross17:lung_opacity",
+   "cross17:pleural_effusion",
+   "cross17:mosaic_attenuation_pattern",
+   "cross17:peribronchial_thickening",
+   "cross17:consolidation",
+   "cross17:bronchiectasis",
+   "cross17:interlobular_septal_thickening"
+  ]
+ }
+}

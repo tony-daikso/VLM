@@ -1,0 +1,27 @@
+{
+ "name": "ens5_mt6_w0",
+ "tasks": [
+  "lung_nodule",
+  "pulmonary_fibrotic_sequela",
+  "atelectasis",
+  "bronchiectasis",
+  "peribronchial_thickening",
+  "emphysema"
+ ],
+ "ensemble_of": [
+  "mt6_w0",
+  "mt6_w0_s1",
+  "mt6_w0_s2",
+  "mt6_w0_s3",
+  "mt6_w0_s4"
+ ],
+ "models": "see member runs' model_folds.pt / model_full.pt",
+ "oof_auroc": {
+  "lung_nodule": 0.6604364396351613,
+  "pulmonary_fibrotic_sequela": 0.6987029827779356,
+  "atelectasis": 0.7969568383296484,
+  "bronchiectasis": 0.7459692521424952,
+  "peribronchial_thickening": 0.7547291244746531,
+  "emphysema": 0.7812767973004939
+ }
+}

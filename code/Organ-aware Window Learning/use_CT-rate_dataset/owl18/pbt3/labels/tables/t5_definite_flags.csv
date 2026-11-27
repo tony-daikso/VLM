@@ -1,0 +1,3 @@
+split,n_確定,mild,clear,mild_and_clear,sev_mild_only,sev_severe_only,sev_both,sev_none
+train,2385,781,1259,126,650,209,131,1395
+dev,275,85,157,19,66,23,19,167

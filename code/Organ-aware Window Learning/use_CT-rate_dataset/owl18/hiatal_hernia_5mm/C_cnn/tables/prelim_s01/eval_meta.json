@@ -1,0 +1,11 @@
+{
+ "lr_coef_dev_fit": {
+  "base": 0.302,
+  "cnn": 0.702
+ },
+ "runs": [
+  "s0",
+  "s1"
+ ],
+ "base": "../A_baseline/baseline_scores.csv"
+}

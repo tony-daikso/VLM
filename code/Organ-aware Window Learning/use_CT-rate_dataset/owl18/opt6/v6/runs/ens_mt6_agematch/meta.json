@@ -1,0 +1,25 @@
+{
+ "name": "ens_mt6_agematch",
+ "tasks": [
+  "lung_nodule",
+  "pulmonary_fibrotic_sequela",
+  "atelectasis",
+  "bronchiectasis",
+  "peribronchial_thickening",
+  "emphysema"
+ ],
+ "ensemble_of": [
+  "mt6_agematch",
+  "mt6_agematch_s1",
+  "mt6_agematch_s2"
+ ],
+ "models": "see member runs' model_folds.pt / model_full.pt",
+ "oof_auroc": {
+  "lung_nodule": 0.6467740286047005,
+  "pulmonary_fibrotic_sequela": 0.664308255663189,
+  "atelectasis": 0.7145978765986055,
+  "bronchiectasis": 0.7261369037039481,
+  "peribronchial_thickening": 0.7166321349977292,
+  "emphysema": 0.722176416655305
+ }
+}

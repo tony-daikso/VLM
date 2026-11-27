@@ -1,0 +1,72 @@
+{
+ "version": "v2",
+ "time": "2026-11-18 16:28:29",
+ "file": "/media/daikso/Tony/CT-rate/owl18/pbt3/labels/pbt3_labels.csv",
+ "rules": "/media/daikso/Tony/CT-rate/owl18/pbt3/labels/rules.py",
+ "label_codes": {
+  "2": "確定",
+  "1": "可能",
+  "0": "陰性"
+ },
+ "primary": "y3_L1",
+ "variants": {
+  "y_L0": "original v6 binary (NaN = 3 uncertain)",
+  "y3_L1": "main",
+  "y3_L2": "L1 + unmentioned emphysema -> 1",
+  "y3_L3": "a/b as L1; unmentioned -> 1 if neg_comorbid 高-tier finding or centrilobular nodules (no mosaic/septal/emphysema)"
+ },
+ "counts": {
+  "train": {
+   "n": 21484,
+   "L0": {
+    "pos": 2603,
+    "neg": 18878,
+    "nan_uncertain": 3
+   },
+   "L1": {
+    "2": 2390,
+    "1": 4039,
+    "0": 15055
+   },
+   "L2": {
+    "2": 2390,
+    "1": 6331,
+    "0": 12763
+   },
+   "L3": {
+    "2": 2390,
+    "1": 2609,
+    "0": 16485
+   },
+   "mild_in_2": 782,
+   "clear_in_2": 1260
+  },
+  "dev": {
+   "n": 2384,
+   "L0": {
+    "pos": 299,
+    "neg": 2085,
+    "nan_uncertain": 0
+   },
+   "L1": {
+    "2": 275,
+    "1": 470,
+    "0": 1639
+   },
+   "L2": {
+    "2": 275,
+    "1": 753,
+    "0": 1356
+   },
+   "L3": {
+    "2": 275,
+    "1": 308,
+    "0": 1801
+   },
+   "mild_in_2": 85,
+   "clear_in_2": 157
+  }
+ },
+ "note": "adds y3_L3 (neg_comorbid high tier + centrilobular nodules); L1/L2 unchanged from v1; audit pending",
+ "test_locked": "never read"
+}

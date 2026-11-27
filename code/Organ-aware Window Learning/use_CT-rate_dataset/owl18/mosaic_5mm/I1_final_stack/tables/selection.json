@@ -1,0 +1,15 @@
+{
+ "best_by_metric": "S1_D+MIL",
+ "chosen": "S1_D+MIL",
+ "why": "S1 本身即 train OOF 年齡+肺容積配對最高",
+ "candidates_train_oof_age_lung_matched": {
+  "S1a_後置LR(D_best,MIL)": 0.8502415458937198,
+  "S1_D+MIL": 0.8522298809944621,
+  "S2_S1+交互項": 0.8500058913632614,
+  "S3_S2+其他17類": 0.849483032873807,
+  "S4_S3+異質性殘差化": 0.8501679038529516
+ },
+ "nboot": 1000,
+ "G_files": [],
+ "S5": "skipped: shared/scores/G_dethead_* not present"
+}

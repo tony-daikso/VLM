@@ -1,0 +1,5 @@
+route,role,kind,path,primary,n_case_set,n_covered,n確定,n陰性,n_feat,has_bx,status,inner_choice_pbt,inner_choice_bx
+量測5mm（全部特徵）+HB,measure,feature,/media/daikso/Tony/CT-rate/owl18/pbt_wall5/measure/work/feat,True,2699,2699,700,1300,47,True,ok,"['HB_only', 'HB_only', 'HB_only', 'HB_only', 'HB_only']","[0.03, 0.03, 0.03, 0.03, 0.03]"
+量測薄切（全部特徵）+HB,other,feature,/media/daikso/Tony/CT-rate/owl18/pbt_wall/measure/work/feat,False,2699,2699,700,1300,55,True,ok,"[0.03, 0.03, 0.1, 0.1, 0.1]","[0.03, 0.03, 0.03, 0.1, 0.03]"
+量測5mm（壁核心）+HB,other,feature,/media/daikso/Tony/CT-rate/owl18/pbt_wall5/measure/work/feat,False,2699,2672,687,1294,32,True,ok,"['HB_only', 'HB_only', 'HB_only', 'HB_only', 'HB_only']","[0.03, 0.01, 0.03, 0.03, 0.03]"
+量測薄切（壁核心）+HB,other,feature,/media/daikso/Tony/CT-rate/owl18/pbt_wall/measure/work/feat,False,2699,2699,700,1300,38,True,ok,"[0.03, 0.03, 0.1, 0.1, 'HB_only']","[0.03, 0.03, 0.03, 0.03, 0.1]"

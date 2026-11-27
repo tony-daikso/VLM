@@ -1,0 +1,102 @@
+{
+ "t_f1": 0.250609,
+ "lobe_counts": {
+  "RUL": 554,
+  "LUL": 513,
+  "LLL": 61,
+  "RLL": 61,
+  "RML": 18
+ },
+ "n_pos_with_lobes": 659,
+ "loc_kw": {
+  "upper": 0.21361558816454174,
+  "lower": 0.02838585518402694,
+  "middle": 0.006976184748616791,
+  "subpleural": 0.1291796968968006,
+  "both_lungs_words": 0.8924705316333895
+ },
+ "blanket_types": {
+  "通氣／肺實質正常句": 2661,
+  "只否認腫塊／結節／浸潤（依提示詞不該涵蓋肺氣腫）": 681,
+  "其他": 32
+ },
+ "age_bin_by_group": {
+  "[0.0, 40.0)": {
+   "absent_整體正常句": 0.684,
+   "absent_明確否認": 0.5,
+   "uncertain": 0.326,
+   "unmentioned": 0.346,
+   "陽性": 0.135
+  },
+  "[40.0, 50.0)": {
+   "absent_整體正常句": 0.198,
+   "absent_明確否認": 0.5,
+   "uncertain": 0.163,
+   "unmentioned": 0.206,
+   "陽性": 0.165
+  },
+  "[50.0, 60.0)": {
+   "absent_整體正常句": 0.071,
+   "absent_明確否認": 0.0,
+   "uncertain": 0.209,
+   "unmentioned": 0.17,
+   "陽性": 0.194
+  },
+  "[60.0, 75.0)": {
+   "absent_整體正常句": 0.04,
+   "absent_明確否認": 0.0,
+   "uncertain": 0.302,
+   "unmentioned": 0.193,
+   "陽性": 0.347
+  },
+  "[75.0, 200.0)": {
+   "absent_整體正常句": 0.007,
+   "absent_明確否認": 0.0,
+   "uncertain": 0.0,
+   "unmentioned": 0.085,
+   "陽性": 0.158
+  }
+ },
+ "age": {
+  "auc_age_only": 0.7035245282130219,
+  "auc_age_sex": 0.7264893711011955,
+  "auc_raw_age": 0.7043201937895093,
+  "auc_score": 0.792023984883532,
+  "auc_score_age_sex": 0.7915036478706043,
+  "auc_demo_plus_other17_true_labels": 0.784719398808522,
+  "matched_demo_plus_other17_true_labels": 0.7134001234246197,
+  "auc_demo_plus_other17_scores": 0.7813903400531678,
+  "matched_demo_plus_other17_scores": 0.7109266121387351,
+  "auc_score_plus_other17_true_labels": 0.8144711142950465,
+  "matched_score": 0.730605491311493,
+  "strat5_score": 0.7320332087283352,
+  "matched_age_sex_score": 0.7128977500526743,
+  "matched_ref": 0.7253459924539938,
+  "auc_score_resid_age": 0.7332853530071738,
+  "matched_resid": 0.7302910074685145,
+  "male_frac_pos": 0.7059672762271415,
+  "male_frac_neg": 0.5545654438143733,
+  "sex_missing_frac": 0.00013991884706870015,
+  "auc_sex_only": 0.5757009162063841,
+  "spearman_score_age_neg": 0.6843919547538109,
+  "spearman_score_age_pos": 0.5671688493133512,
+  "share_of_auc_above_half_from_age": 0.21032003106366262
+ },
+ "pairs": {
+  "near": {
+   "frac": 0.06936460504584195,
+   "auc": 0.730605491311493,
+   "gap_share": 0.08981875567306773
+  },
+  "older_pos": {
+   "frac": 0.6686861429093192,
+   "auc": 0.9154602108386635,
+   "gap_share": 0.2717214111356214
+  },
+  "younger_pos": {
+   "frac": 0.26194925204483893,
+   "auc": 0.4929205158159,
+   "gap_share": 0.6384598331913108
+  }
+ }
+}

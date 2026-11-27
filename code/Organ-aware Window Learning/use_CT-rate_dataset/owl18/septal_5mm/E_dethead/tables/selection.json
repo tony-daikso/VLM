@@ -1,0 +1,1 @@
+{"selected_on_train_oof": "C＋head 堆疊", "rule": "pn tie with head alone under G_full (.9547 vs .9553, within CI); higher under G_noCOVID pn (.9062 vs .9016) and pn_op (.7884 vs .7720); dev evaluated once after this file was written"}

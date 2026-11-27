@@ -1,0 +1,5 @@
+{
+ "chosen": "ens_imnet_opac+fib_opac",
+ "rule": "train OOF MIL-alone M1 max; simplest within .002 (order imnet_att,imnet_ord,imnet_pos,imnet_lobe,imnet_opac,fib_att,fib_ord,fib_pos,fib_lobe,fib_opac,ens_imnet_opac+fib_opac)",
+ "M1": 0.9182
+}

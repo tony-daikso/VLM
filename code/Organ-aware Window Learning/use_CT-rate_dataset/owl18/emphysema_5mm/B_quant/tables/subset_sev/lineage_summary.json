@@ -1,0 +1,21 @@
+{
+ "n": 14660,
+ "img_npz_simT5": 13846,
+ "img_legacy_niigz": 814,
+ "img_dirs": {
+  "/home/daikso_spark/Desktop/Tony/all5mm/vol5": 13092,
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/vol5": 1492,
+  "/home/daikso_spark/Desktop/Tony/all5mm/vol5_redo": 71,
+  "/home/daikso_spark/Desktop/Tony/all5mm/vol5_rerun": 5
+ },
+ "mask_dirs": {
+  "/home/daikso_spark/Desktop/Tony/nod5/masks5": 13168,
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/features/masks": 1492
+ },
+ "hosts": {
+  "spark": 13168,
+  "ctrate": 1110,
+  "spark_remote": 382
+ },
+ "sec_median": 2.19
+}

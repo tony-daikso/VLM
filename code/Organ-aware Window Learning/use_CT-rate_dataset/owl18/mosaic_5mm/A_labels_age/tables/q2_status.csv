@@ -1,0 +1,11 @@
+split,status,n,%,v6 標籤
+train,present,1646,7.661515546453175,1
+train,probable,1,0.004654626698938745,1
+train,absent,3126,14.550363060882518,0
+train,unmentioned,16665,77.56935393781418,0
+train,uncertain,46,0.21411282815118227,空值（排除）
+dev,present,171,7.172818791946309,1
+dev,probable,0,0.0,1
+dev,absent,325,13.63255033557047,0
+dev,unmentioned,1882,78.94295302013423,0
+dev,uncertain,6,0.2516778523489933,空值（排除）

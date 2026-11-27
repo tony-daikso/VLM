@@ -1,0 +1,25 @@
+{
+ "set": "F1",
+ "blocks": "base8",
+ "n_feat": 8,
+ "C_A": 0.03,
+ "C_B": 0.03,
+ "C_soft": 0.03,
+ "oof_A": 0.7058800868513331,
+ "oof_B": 0.7120476819855475,
+ "oof_cum_ovr": 0.6773564227644814,
+ "oof_soft_ovr": 0.677056127807565,
+ "oof_soft_A": 0.7060871768157362,
+ "oof_soft_B": 0.7118215718415667,
+ "sec": 14,
+ "features": [
+  "radar:lin_gate",
+  "radar:mlp_gate",
+  "radar:shared_mlp",
+  "radar:organ_attn",
+  "radar:xgb",
+  "owl:E2__sel__stdunit",
+  "owl:E3_late__sel__stdunit",
+  "owl:E0__sel__stdunit"
+ ]
+}

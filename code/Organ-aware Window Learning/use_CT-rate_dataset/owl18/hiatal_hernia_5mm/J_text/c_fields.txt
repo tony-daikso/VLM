@@ -1,0 +1,59 @@
+J_text C：v6 LLM 標籤可用欄位盤點（食道裂孔疝氣）
+來源：/media/daikso/Tony/CT-rate/disease18/full_v6/full_v6_merged.jsonl（只讀 split.csv 的 train＋dev text_id；test_locked 不讀）
+讀到 22721 份報告（text_id）／23868 個 volume（同一報告可對多個重建）。
+
+一、每份報告的頂層欄位：answer, finish, host, parse_ok, quotes_bad, quotes_ok, raw, review_flags, rule_bad, sec, source, split, text_id, usage, version
+  answer 底下 18 類，每類固定 4 個欄位：status、quotes（0–2 句原文）、why（LLM 一句理由）、detail（各病固定的結構化欄位）。
+  v6 沒有『mentioned』旗標，也沒有機率 p（disease18/prompt.md 裡的 p／mentioned 是後來的草稿格式，v6 輸出沒有）。
+  review_flags／quotes_bad／rule_bad 是品質旗標；本病 quotes_bad 1 格、其餘 0。
+
+二、食道裂孔疝氣本身
+  status（train＋dev 不重複報告）：unmentioned 19348, present 3362, absent 9, probable 2
+  detail：size（small／moderate／large／not_stated）、type（sliding／paraesophageal／not_stated）。
+    size | pos: not_stated 2534, small 812, large 17, moderate 1
+    size | absent: not_stated 9
+    size | unmentioned: not_stated 19348
+    type | pos: sliding 2494, not_stated 864, paraesophageal 6
+    type | absent: not_stated 9
+    type | unmentioned: not_stated 19348
+  → 陰性（absent／unmentioned）的 detail 全部是 not_stated：本病的 detail 對陰性沒有任何資訊，不能當線索。
+  → why 欄：陰性的 why 幾乎都是『No mention of hiatal hernia』之類，下面列出不是這種寫法的筆數。
+    陰性 why 不是『沒提』寫法的報告數：55；例：No significant hernia defect was detected, denying hiatal hernia. ｜ The reported hernia is a Bochdalek hernia, which does not count as hiatal hernia. ｜ The hernia is epigastric, not hiatal. ｜ Abdominal wall hernia is mentioned, but not hiatal hernia. ｜ Stomach is in the normal epigastric position, not herniated. ｜ Findings near the esophagus are attributed to venous collaterals, not hernia. ｜ Hepatic flexure herniation is not a hiatal hernia. ｜ The described hernia is an abdominal wall defect, not a hiatal hernia.
+
+三、其他 17 類的 detail 欄位（陽性＝present／probable 時才有值）
+  medical_material: types
+  arterial_wall_calcification: sites
+  cardiomegaly: chambers, degree
+  pericardial_effusion: amount, thickness_mm
+  coronary_artery_wall_calcification: vessels
+  lymphadenopathy: short_axis_mm, sites
+  emphysema: side, type
+  atelectasis: lobes, side, type
+  lung_nodule: attenuation, largest_mm, lobes, side
+  lung_opacity: lobes, pattern, side
+  pulmonary_fibrotic_sequela: lobes, side, type
+  pleural_effusion: amount, side, thickness_mm
+  mosaic_attenuation_pattern: side
+  peribronchial_thickening: lobes, side
+  consolidation: lobes, side
+  bronchiectasis: lobes, side, type
+  interlobular_septal_thickening: side
+  其中和本病可能有關的只有 medical_material.types（11 類）與其 quotes：
+    medical_material.types | pos: vascular_catheter_port 967, stent_or_stent_graft 608, tube_or_drain 521, clip_suture_staple_mesh 497, sternal_wire 447, cardiac_device 290, valve_prosthesis 213, orthopedic_hardware_cement 182, breast_implant 136, [] 121, other 116, embolisation_coil 6
+    medical_material.types | absent: [] 10
+    medical_material.types | unmentioned: [] 18710
+  medical_material.types 沒有『鼻胃管』『食道支架』『胃造口』專屬類別；鼻胃管歸 tube_or_drain、食道支架歸 stent_or_stent_graft 或 other，
+  所以要分辨只能再用 medical_material.quotes 原文做關鍵字（本檔 q_* 欄）。
+  v6 定義明寫『橫膈以下（肝、膽、腎上腺、腎）只在 hiatal_hernia 與 medical_material 定義內才算』，
+  所以膽囊、肝、上腹部描述在 v6 沒有任何欄位；這些只能從報告原文抓（本檔 m_*／t_* 欄，見 c_report.txt）。
+
+四、能用來當『這個陰性可不可信』的 v6 衍生量
+  n_absent17：其他 17 類中『明確否認（absent）』的數目＝醫師把多少項目逐一寫正常（報告完整度）。
+  n_unment17：其他 17 類『沒提』的數目；n_pos17：其他 17 類陽性數（疾病負擔，和年齡、報告長度都相關）。
+  v6 的 prompt 明寫『Thoracic oesophagus calibre is normal』不算 hiatal_hernia 的否認，所以『提了食道卻沒寫疝氣』仍是 unmentioned，
+  要分開只能看原文（eso_normal_tpl）。
+
+五、本檔新增的欄位（只存在 work_c/master_c.pkl，不是標籤檔）
+  n_words／n_words_clean（去掉含 hiat／hernia 的句子後的字數）、m_eso m_liver m_gb m_spleen m_adrenal m_kidney m_pancreas m_stomach
+  m_upper_abd m_diaphragm（去掉疝氣句後是否提到）、abd_any、abd_n_org、eso_normal_tpl、eso_abn、q_*（v6 器材引句關鍵字）、
+  t_*（去掉疝氣句後全文關鍵字）、mm_*（v6 器材 types）、rstyle（沿用 A_baseline 的 12 個寫法群）。

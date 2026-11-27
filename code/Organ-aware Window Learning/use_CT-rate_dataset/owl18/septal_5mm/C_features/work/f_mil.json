@@ -1,0 +1,14 @@
+{
+ "set": "mil",
+ "kind": "hgb",
+ "dim": 4,
+ "n_keep_all": 4,
+ "n_train_all": 21406,
+ "oof_auc_all_allrows": 0.7745832412476878,
+ "oof_auc_all_op": 0.6686092981373042,
+ "n_keep_op": 4,
+ "n_train_op": 8808,
+ "oof_auc_op_allrows": 0.7279378175024744,
+ "oof_auc_op_op": 0.6475868117168939,
+ "sec": 2
+}

@@ -1,0 +1,57 @@
+{
+ "tag": "pilot3567",
+ "time": "2026-11-18 17:52",
+ "case_info": {
+  "case_file": "/media/daikso/Tony/CT-rate/owl18/airway_emb_pilot/lists/ids_pilot.txt",
+  "n_listed": 3567,
+  "n_test_dropped": 0,
+  "n_in_master": 3567
+ },
+ "sets": [
+  "train"
+ ],
+ "nboot": 1000,
+ "label": "v3 y3_L1",
+ "baseline": "H_B_p",
+ "verdict": {
+  "gates_thresholds": {
+   "G1_dAUC": 0.01,
+   "G1_dProxy": 0.015,
+   "G2_dProxy": 0.005,
+   "G3_dAUC": 0.02,
+   "STOP_dAUC": 0.005,
+   "D1_dProxy": 0.01,
+   "S0_prior_dProxy": 0.005,
+   "MIN_POS": 30,
+   "MIN_NEG": 30,
+   "SMALL_POS": 100
+  },
+  "primary": {
+   "measure": [
+    null,
+    null
+   ],
+   "a1": [
+    null,
+    null
+   ],
+   "s0": [
+    "S0 凍結嵌入（H·B＋嵌入・LR 主）",
+    "registry primary"
+   ]
+  },
+  "measure": null,
+  "s0": {
+   "route": "S0 凍結嵌入（H·B＋嵌入・LR 主）",
+   "Δproxy": 0.037055214816838156,
+   "Δproxy_lo": 0.015291979908943177,
+   "A1先驗下修": false,
+   "G1式": true,
+   "G3式": true
+  },
+  "D1_決策": "未判定：量測、A1 尚無可比較的輸出"
+ },
+ "n_train": 2699,
+ "test_locked": "never read",
+ "dev_used": false
+}

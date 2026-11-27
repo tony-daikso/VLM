@@ -1,0 +1,20 @@
+{
+ "n_rows": 3636,
+ "img_z_5mm": 3636,
+ "mask_z_5mm": 3636,
+ "same_grid": 3636,
+ "img_in_all5mm_vol5": 3636,
+ "mask_all5mm_or_md5copy": 3636,
+ "npz_sim_T5": 3491,
+ "nii_no_sim_record": 145,
+ "spark_mask_md5_checked": 2017,
+ "spark_mask_md5_equal_ct_all5mm": 2017,
+ "extract_errors": 0,
+ "errors": [],
+ "sec_per_case_median": 1.15,
+ "sec_per_case_mean": 1.5938696369636962,
+ "sec_by_host": {
+  "ctrate": 1.82,
+  "spark": 0.85
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "stack_oof_D0": 0.7811506131714907,
+ "C": 0.01,
+ "saved_final_v6_oof_D0": 0.7811505622958539,
+ "corr_logit_oof_vs_saved": 0.9999999971395437,
+ "max_abs_diff_prob_oof": 4.999994033805244e-07,
+ "max_abs_diff_prob_dev(no labels read)": 4.998393429156422e-07,
+ "current_best_calibrated_oof_D0": 0.7811504910699623,
+ "mt11_age_s0_oof_D0_retrained": 0.7158287985164827,
+ "saved": 0.7137874441126042,
+ "corr_logit": 0.9915698897606369,
+ "max_abs_diff": 0.1918801404647827,
+ "sec": 11
+}

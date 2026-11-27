@@ -1,0 +1,121 @@
+{
+ "best_score": "H_B_p",
+ "rule": "max train-OOF AUROC 確定 vs 陰性 (L1) among retrained variants",
+ "oof_m1": {
+  "S_L0_p": 0.8279046453809322,
+  "H_L0_p": 0.8281360289814701,
+  "S_A_p2": 0.8273322329893577,
+  "S_A_p2h": 0.8278245243264146,
+  "H_A_p2": 0.8185471067041751,
+  "H_A_p2h": 0.8283207077341282,
+  "S_B_p": 0.8280378931999132,
+  "H_B_p": 0.83239089622433,
+  "S_C_p2": 0.8270878387526247,
+  "S_C_p2h": 0.8272873073737781,
+  "H_C_p2": 0.8253266767804903,
+  "H_C_p2h": 0.8287542844052791,
+  "S_D_p2": 0.8268814478058034,
+  "S_D_p2h": 0.8280132341522528,
+  "H_D_p2": 0.8220546407799487,
+  "H_D_p2h": 0.8264049749559154
+ },
+ "label_file": "/media/daikso/Tony/CT-rate/owl18/pbt3/labels/pbt3_labels.csv",
+ "label_done": {
+  "version": "v3",
+  "time": "2026-11-18 16:31:27",
+  "file": "/media/daikso/Tony/CT-rate/owl18/pbt3/labels/pbt3_labels.csv",
+  "rules": "/media/daikso/Tony/CT-rate/owl18/pbt3/labels/rules.py",
+  "label_codes": {
+   "2": "確定",
+   "1": "可能",
+   "0": "陰性"
+  },
+  "primary": "y3_L1",
+  "variants": {
+   "y_L0": "original v6 binary (NaN = 3 uncertain)",
+   "y3_L1": "main",
+   "y3_L2": "L1 + unmentioned emphysema -> 1",
+   "y3_L3": "a/b as L1; unmentioned -> 1 if neg_comorbid 高-tier finding or centrilobular nodules (no mosaic/septal/emphysema)"
+  },
+  "counts": {
+   "train": {
+    "n": 21484,
+    "L0": {
+     "pos": 2603,
+     "neg": 18878,
+     "nan_uncertain": 3
+    },
+    "L1": {
+     "2": 2385,
+     "1": 4017,
+     "0": 15082
+    },
+    "L2": {
+     "2": 2385,
+     "1": 6331,
+     "0": 12768
+    },
+    "L3": {
+     "2": 2385,
+     "1": 2563,
+     "0": 16536
+    },
+    "mild_in_2": 781,
+    "clear_in_2": 1259
+   },
+   "dev": {
+    "n": 2384,
+    "L0": {
+     "pos": 299,
+     "neg": 2085,
+     "nan_uncertain": 0
+    },
+    "L1": {
+     "2": 275,
+     "1": 467,
+     "0": 1642
+    },
+    "L2": {
+     "2": 275,
+     "1": 751,
+     "0": 1358
+    },
+    "L3": {
+     "2": 275,
+     "1": 301,
+     "0": 1808
+    },
+    "mild_in_2": 85,
+    "clear_in_2": 157
+   }
+  },
+  "note": "audit fixes: (1) 確定 quote rule drops bare wall (5 train wall-irregularity/dilatation -> 可能); (2) centrilobular/centriacinar emphysema no longer counts as tib (27 train); (3) implicit_wording drops air-bronchogram/compression/mass sentences; (4) mucus excludes non-airway organs and possible tumour; (5) L3 secretion/mucus_plug/air_trap hits filtered (esophageal, tracheal-only, emphysema-aeration). L1 primary.",
+  "test_locked": "never read",
+  "history": [
+   {
+    "version": "v1",
+    "time": "2026-11-18 16:26:48",
+    "note": "first version; c_tib fixed to drop centrilobular/centriacinar emphysema; audit pending"
+   },
+   {
+    "version": "v2",
+    "time": "2026-11-18 16:28:29",
+    "note": "adds y3_L3 (neg_comorbid high tier + centrilobular nodules); L1/L2 unchanged from v1; audit pending"
+   }
+  ]
+ },
+ "C": {
+  "S_L0": 0.01,
+  "H_L0": 0.01,
+  "S_A": 0.01,
+  "H_A": 0.01,
+  "S_B": 0.01,
+  "H_B": 1.0,
+  "S_C": 0.01,
+  "H_C": 0.01,
+  "S_D": 0.01,
+  "H_D": 0.01,
+  "X_A": 1.0,
+  "X_B": 1.0
+ }
+}

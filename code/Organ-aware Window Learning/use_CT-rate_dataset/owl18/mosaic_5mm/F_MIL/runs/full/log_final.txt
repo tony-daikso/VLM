@@ -1,0 +1,9 @@
+[     0.4s] cohort hosts=spark,ct: 23868 rows, 23867 with patches
+[     0.4s] best epochs [6, 5, 10, 9, 6] -> E* 6
+[    55.2s] final {"epoch": 1, "train_loss_sampled": 0.6661, "epoch_sec": 53.601, "img_per_s": 13134.0765}
+[   105.8s] final {"epoch": 2, "train_loss_sampled": 0.5813, "epoch_sec": 50.62, "img_per_s": 13907.5481}
+[   156.5s] final {"epoch": 3, "train_loss_sampled": 0.5757, "epoch_sec": 50.6778, "img_per_s": 13891.689}
+[   207.2s] final {"epoch": 4, "train_loss_sampled": 0.5476, "epoch_sec": 50.6804, "img_per_s": 13890.9809}
+[   257.3s] final {"epoch": 5, "train_loss_sampled": 0.5109, "epoch_sec": 50.1318, "img_per_s": 14042.9947}
+[   307.4s] final {"epoch": 6, "train_loss_sampled": 0.5119, "epoch_sec": 50.1077, "img_per_s": 14049.7247}
+[   315.0s] final done

@@ -1,0 +1,13 @@
+{
+ "name": "mt11age_D_s1",
+ "variant": "D",
+ "K": 3,
+ "seed": 1,
+ "wd": 0.001,
+ "epochs": 4,
+ "head": "opt6 Head mt (hid 128, 5 lobes, std unit, w=age; PBT 3-class: softmax CE with w_age3)",
+ "oof_pbt_sel": 0.722575094028257,
+ "oof_pbt_D0": 0.6918454026149344,
+ "oof_pbt_primary": 0.722575094028257,
+ "sec": 18
+}

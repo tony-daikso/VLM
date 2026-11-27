@@ -1,0 +1,14 @@
+{
+ "set": "radar",
+ "kind": "lr",
+ "dim": 1024,
+ "n_keep_all": 768,
+ "n_train_all": 21406,
+ "oof_auc_all_allrows": 0.8495634970793322,
+ "oof_auc_all_op": 0.716585329298889,
+ "n_keep_op": 768,
+ "n_train_op": 8808,
+ "oof_auc_op_allrows": 0.8387721940442291,
+ "oof_auc_op_op": 0.717137462230996,
+ "sec": 6
+}

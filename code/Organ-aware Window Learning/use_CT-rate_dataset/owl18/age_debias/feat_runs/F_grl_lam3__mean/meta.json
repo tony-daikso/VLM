@@ -1,0 +1,33 @@
+{
+ "name": "F_grl_lam3__mean",
+ "method": "grl",
+ "g": "mlp",
+ "frozen": 0,
+ "lam": 3.0,
+ "agg": "mean",
+ "lr": 0.0001,
+ "wd": 0.001,
+ "bs": 256,
+ "ckpts": [
+  8,
+  12,
+  20,
+  30,
+  40,
+  50,
+  60
+ ],
+ "seed": 0,
+ "exp": "E2 concat, unit z-score",
+ "folds": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "mil_findings": [],
+ "oof_macro_f_last": 0.6974754797087775,
+ "sec": 216,
+ "note": "dev_sealed.npz: full-train model on dev, not read before selection"
+}

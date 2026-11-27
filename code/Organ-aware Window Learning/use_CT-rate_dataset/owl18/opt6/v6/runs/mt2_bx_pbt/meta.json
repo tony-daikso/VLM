@@ -1,0 +1,32 @@
+{
+ "name": "mt2_bx_pbt",
+ "tasks": [
+  "bronchiectasis",
+  "peribronchial_thickening"
+ ],
+ "head": "mt",
+ "w": "w0",
+ "std": "unit",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "hid": 128,
+ "wd": 0.01,
+ "epochs": 12,
+ "lr": 0.001,
+ "selection": "train 5-fold OOF AUROC (original labels), mean over tasks",
+ "oof_auroc": {
+  "bronchiectasis": 0.7282224297523499,
+  "peribronchial_thickening": 0.7363178133964539
+ },
+ "oof_age_matched": {
+  "bronchiectasis": 0.7098969016005949,
+  "peribronchial_thickening": 0.6898355757015405
+ },
+ "note": "weights / label rules change the TRAINING loss only; OOF AUROC uses the original v6 labels; dev not evaluated here",
+ "sec": 435
+}

@@ -1,0 +1,18 @@
+{
+ "channel_names": {
+  "0": "CT"
+ },
+ "labels": {
+  "background": 0,
+  "lung": 1,
+  "lung_nodule": 2,
+  "ignore": 3
+ },
+ "numTraining": 4999,
+ "file_ending": ".nii.gz",
+ "overwrite_image_reader_writer": "NibabelIOWithReorient",
+ "name": "Dataset952_CTRATE5mmC5Nod",
+ "description": "CT-RATE train batch1_5k (1 volume per patient). INPUT = C5: 5 mm image cropped with the 5 mm lung mask (nod5/ft_cache5, A group), one input per volume (<id>_c5); no thin-crop simulation, no random-thickness copy. LABEL = det5mm labels15 (Dataset913 on the thin 1.5 mm crop) cleaned on the thin grid exactly as Dataset951 (1 lung, 2 nodule P>.7, 3 ignore .3<=P<=.7 or consolidation-like, extrapulmonary removed with thin lobes = answer generation exception) and moved to the C5 grid in world coordinates (soft maps trilinear, then thresholds); C5 voxels outside the old thin C box = 3 (ignore). Preprocessed directly on CT-rate CPU (nod5/src/s2_build_c5.py).",
+ "reference": "nod5 det5mm_ft; answers TotalSegmentator 2.18.0 lung_nodules (Dataset913), no TTA",
+ "release": "0.3"
+}

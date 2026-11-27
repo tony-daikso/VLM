@@ -1,0 +1,42 @@
+key,term,tier,n_affirmed,明顯纖維化,輕微疤痕或條帶,灰區（遮罩）,v6 uncertain（遮罩）,陰性：absent,陰性：unmentioned,其他,share_still_negative
+u1_subpl_retic,胸膜下網狀（subpleural reticulation）,U1,66,13,25,1,23,0,4,0,0.06060606060606061
+u1_retic,網狀（reticular／reticulation，非 reticulonodular）,U1,207,45,100,1,45,0,16,0,0.07729468599033816
+u1_reticnod,網狀結節（reticulonodular，感染型）,U1,325,46,189,4,9,0,77,0,0.23692307692307693
+u2_int_change,間質變化（interstitial changes/pattern/signs/densities…）,U2,138,43,49,10,3,0,33,0,0.2391304347826087
+u2_ild,間質性肺病／UIP／NSIP／間質纖維化字眼（ILD suggestion）,U2,249,137,49,3,27,0,33,0,0.13253012048192772
+u2_ila,ILA（interstitial lung abnormality）,U2,0,0,0,0,0,0,0,0,0.0
+u2_int_thick,間質增厚（interstitial thickening）,U2,189,62,55,6,8,2,56,0,0.30687830687830686
+u2_int_edema,間質性水腫（interstitial edema）,U2,25,1,3,10,0,0,11,0,0.44
+u2_int_any,interstitial（任何）,U2,562,212,154,29,32,2,133,0,0.2402135231316726
+u3_lin_opac,線狀陰影（linear opacity/density）,U3,513,106,275,5,91,4,32,0,0.07017543859649122
+u3_fib_strand,纖維性條索（fibrotic/fibrous strands/bands）,U3,178,43,135,0,0,0,0,0,0.0
+u3_scar,疤痕（scar/scarring/cicatricial）,U3,156,67,86,0,2,0,1,0,0.00641025641025641
+u4_traction,牽引性支氣管擴張（traction bronchiectasis）,U4,154,109,42,2,1,0,0,0,0.0
+u4_honeycomb,蜂巢（honeycomb/honeycombing）,U4,164,161,3,0,0,0,0,0,0.0
+f_fibro,fibrotic／fibrosis 泛稱（排除非肺 fibro-）,F1,2449,739,1706,0,3,0,1,0,0.0004083299305839118
+f_sequel,後遺症字眼（sequela，非鈣化）,F1,5537,1245,4144,32,58,0,58,0,0.010474986454758894
+f_sequel_calc,鈣化後遺症（sequela calcific nodule/plaque）,W,564,147,334,15,2,0,66,0,0.11702127659574468
+f_distort,架構扭曲／容積減少（distortion / volume loss / retraction）,F1,673,349,209,18,12,6,79,0,0.1263001485884101
+f_band,條帶／條索（band/strand/stripe/streak）,F2,646,162,396,2,73,0,13,0,0.020123839009287926
+f_pleur_thick,胸膜增厚／胸膜斑／肋膜實質,F2,3067,701,2088,89,15,12,162,0,0.05673296380828171
+f_subpl_line,胸膜下線／條帶／增厚（subpleural line/band/thickening）,F2,195,55,52,2,66,2,18,0,0.10256410256410256
+f_septal,小葉間隔增厚（septal/interlobular）,F2,1943,263,390,165,67,10,1048,0,0.5445187853834277
+w_ggo,毛玻璃（ground glass）,W,7752,490,1464,669,211,103,4815,0,0.6344169246646026
+w_bronchiect,支氣管擴張（非牽引性）,W,2091,327,681,247,33,26,777,0,0.38402678144428504
+w_emph,肺氣腫／肺大泡（emphysema/bulla）,W,4601,684,1482,650,68,82,1635,0,0.37317974353401434
+w_chronic,慢性肺部變化（chronic …）,W,90,22,31,13,3,4,17,0,0.23333333333333334
+w_granul,鈣化肉芽腫／鈣化結節（舊感染）,W,1311,187,476,118,13,81,436,0,0.39435545385202136
+w_peribr,支氣管壁增厚（peribronchial）,W,3018,405,890,307,50,43,1323,0,0.4526176275679258
+w_mosaic,馬賽克衰減,W,1776,197,531,281,35,16,716,0,0.41216216216216217
+d_effusion,肋膜積液（pleural effusion）,D,2937,248,572,417,44,32,1624,0,0.5638406537282942
+d_consol,實質化（consolidation）,D,4215,305,717,437,116,23,2617,0,0.6263345195729537
+d_atel,肺塌陷（任何寫法）,D,6613,658,1654,2358,137,75,1731,0,0.27309844246181764
+d_hypovent,換氣不足／依重力性密度（hypoventilation/dependent）,D,347,20,72,57,11,11,176,0,0.5389048991354467
+d_infilt,浸潤／肺炎（infiltrate/pneumonia）,D,4235,257,684,386,145,47,2716,0,0.6524203069657615
+d_edema,肺水腫（edema）,D,241,11,35,26,9,1,159,0,0.6639004149377593
+d_opac,非特異肺內密度／陰影（opacity/density）,D,8809,891,2797,581,237,121,4182,0,0.48847769326824836
+c_nodule,結節（對照）,C,11905,1037,3139,1304,167,754,5504,0,0.5256614867702646
+u3_lin_opac_atel,線狀陰影（linear opacity/density）＋肺塌陷字眼（灰區規則漏網）,G,1073,118,251,620,35,1,48,0,0.045666356011183594
+f_distort_atel,架構扭曲／容積減少（distortion / volume loss / retraction）＋肺塌陷字眼（灰區規則漏網）,G,273,121,58,35,4,0,55,0,0.20146520146520147
+f_band_atel,條帶／條索（band/strand/stripe/streak）＋肺塌陷字眼（灰區規則漏網）,G,495,89,197,129,51,1,28,0,0.05858585858585859
+f_subpl_line_atel,胸膜下線／條帶／增厚（subpleural line/band/thickening）＋肺塌陷字眼（灰區規則漏網）,G,91,9,29,9,42,0,2,0,0.02197802197802198

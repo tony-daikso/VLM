@@ -1,0 +1,16 @@
+{
+ "mode": "cv",
+ "root": "/work/james128333/Tony/fibrosis_mil",
+ "cfg": "c3",
+ "folds": "0,1,2,3,4",
+ "epochs": 12,
+ "n_train": 128,
+ "bs": 8,
+ "lr": 0.0003,
+ "lr_head": 0.002,
+ "wd": 0.0001,
+ "drop": 0.25,
+ "bench_steps": 60,
+ "seed": 0,
+ "max_cases": 0
+}

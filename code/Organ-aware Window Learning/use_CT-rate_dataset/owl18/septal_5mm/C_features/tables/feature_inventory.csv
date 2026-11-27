@@ -1,0 +1,25 @@
+特徵集,位置（CT-rate owl18/）,影像來源,mask／裁切來源,模型,例數（train+dev）,涵蓋 train+dev,血統判定,本次是否探測,核對方式
+5 mm 影像 vol5,all5mm/vol5（CT-rate 10700）＋Spark all5mm/vol5（約 13168）,原始 CT→canonical→det5mm thick_slab 5 mm boxcar（a5_prep）,—,—,23868,是（分兩台）,合格（唯一碰薄切的步驟）,pilot 用 CT-rate 本機 vol5,a5_prep.py 原始碼；npz 內 sim.T_mm＝5.0；ids_redo_bin 133 例舊版雙重 binning 排除
+5 mm TS mask,all5mm/features/masks,vol5,TS total fast 跑在 vol5（a5_gpu thin=False，nano5 job 482364）,TotalSegmentator,23868,是,合格,pilot 用,mask z＝5.0、與 vol5 同網格（pilot 逐例 assert）
+base(OWL) E0/E2/E3_late sel,all5mm/heads/U4_owl_probe/out5mm/v6/runs,vol5,5 mm TS mask（OWL TS 3 mm prep）,凍結 TS297 encoder＋5 mm 重訓 probe,21484＋2384,是,合格,是,owl_probe.py：--matrix 給定時不讀 emb_dir（log 的 emb_dir 指向舊目錄但未被讀）；matrix 由 features/owl5/emb 組成；fold 與 split.csv assert 相同
+base(RADAR) lin_gate/mlp_gate/shared_mlp/organ_attn/xgb,all5mm/heads/U3_radar_base/out5mm,vol5,5 mm TS mask,凍結 RADAR+＋5 mm 重訓,21484＋2384,是,合格,是,radar5.h5 每例 input＝"5mm-sim (a5_prep)"、spacing z＝5；fold assert
+opt6 final 5 mm（s5，參考）,redo5mm/atelectasis/opt6_5mm/final,—,—,5 mm base 堆疊（atel5_pure）,21484＋2384,是,合格（純 5 mm 重訓；不是薄切版 opt6 v6／stack_radar5_owl3）,只當參考列＋其他 17 類分數,redo5mm/atelectasis/README 血統表
+肺密度定量（直方圖／LAA／區域）,emphysema_5mm/B_quant/work/feat_*.jsonl → mosaic C F_dens,vol5,5 mm TS mask（肺葉 10–14、殼層 20 mm）,無,23868,是,合格,是,eq5_extract.py 逐例 assert；23868/23868 列 lineage 欄位 z＝5.0
+肺葉定量（atelectasis 5 mm lobe feats）,redo5mm/atelectasis/work/lobe5_*.jsonl → F_lobe5,vol5,5 mm TS mask,無,23868,是,合格（現行 11-23 版；redo5mm 頂層 README 說的薄切 mask 指已作廢的 deprecated/ 舊版）,是,lobe5_feats.py 標頭 assert
+肺葉間／區域間離散度,mosaic C F_disp（由密度、肺葉、OWL 肺葉衍生）,同上,同上,無,23868,是,合格,是,只用合格輸入
+D117-ft 5 mm 氣道＋密度定量,d117_5mm_full/work/quant5_raw.pkl → F_d117q,vol5,裁切／肺葉／距離皆來自 5 mm TS mask,Dataset117 在 5 mm 上微調（偽標籤來自薄切＝允許的例外）,23868,是,合格（例外條款）,是,f_quant.py／README 規則表（程式 assert z＝5、mask 同網格）
+D117-ft 5 mm 嵌入 emb5,d117_5mm_full/work/emb5_matrix.pkl → E_d117e,同上,同上,同上,23865（缺 3）,是,合格（例外條款）,是,f_eval 由 out/emb5（新管線）組成；input_mode＝5mm
+D117-ft 5 mm 嵌入 emb5x（中央／周邊／左右／肺葉）,d117_5mm_full/out/emb5x → E_d117x,同上,同上,同上,23868,是,合格（例外條款）,是,mosaic C 逐檔 input_mode＝5mm 23868/23868
+OWL 5 mm 逐肺葉 embedding,emphysema_5mm/C_owl owl5_Z（U4 emb_matrix 肺葉 unit、PCA128 只在 train 擬合）→ E_owl,vol5,5 mm TS mask,凍結 TS297,23868,是,合格,是,c5_build.py 標頭
+RADAR 5 mm 肺／氣管／全身,all5mm/features/radar5.h5 → E_radar,vol5,5 mm TS mask,凍結 RADAR+,23868,是,合格（肺動脈在 5 mm 全缺）,是,radar npz input 欄位
+5 mm MIL 分數（支擴 full_c2、纖維化 fib5 full_c1_5mm）,bronchiectasis_mil5/runs、fib5/runs → F_mil,vol5,patch 位置只取自 5 mm TS mask,ResNet18 ImageNet 初始化,支擴 23865／纖維化 23524,大致是,合格,是,bronchiectasis_mil5 README §1、fib5_extract.py 標頭
+其他 17 類 5 mm 分數,opt6_5mm/final 其他欄,—,—,—,21484＋2384,是,合格,是,同 s5
+小葉異質性（mosaic B_hetero／D_full_stack mh5）,mosaic_5mm/B_hetero（3636 子集）、D_full_stack（全量萃取進行中，約 8.9k/23.9k）,vol5,5 mm TS mask,無,3636（子集）／全量未完成,否,合格,否（子集是馬賽克 case-control；全量未完成，完成後可直接套本流程）,mh5_extract.py 逐例 assert
+nod5 結節偵測特徵（det5v2_c5、d913_c5）,nod5/feats,ft_cache5（5 mm 影像以 5 mm 肺 mask 裁切）,5 mm,det5mm 在 5 mm 上微調（答案來自薄切＝例外）,17804,否,合格（例外條款），但只涵蓋 17804 例且是結節專用,否,s2_build_c5.py 標頭
+emphysema_5mm/final emph5 分數,emphysema_5mm/final/scores,vol5,5 mm,肺氣腫 stacker,21484＋2384,是,合格（與肺密度定量重複）,否,—
+hiatal_hernia_5mm,hiatal_hernia_5mm,5 mm,5 mm,—,—,—,合格但與肺無關,否,—
+airway_emb_5mm（seg5／emb5／quant5mm）,airway_emb_5mm,薄切上即時 boxcar,薄切 TS 肺 mask 決定裁切框,—,—,—,不合格（VOID）,否（程式 guard 擋）,自身 README 與 airway_5mm_restack 已判定
+airway_5mm_restack q5p_*,airway_5mm_restack,—,沿用薄切裁切框,—,—,—,不合格（VOID）,否,同上
+pbt_wall5（seg／measure／baseline）,pbt_wall5,1.5 mm ft_cache 肺部裁切,薄切 TS 裁切,—,—,—,不合格（VOID）,否（guard 擋）,mosaic C 血統表
+det5mm 早期 slab（ft_cache 上做 slab）,det5mm,1.5 mm ft_cache,薄切裁切框,—,—,—,不合格（VOID）,否,—
+redo5mm/atelectasis/deprecated、all5mm *thin*／out_thin／thinhw、opt6 v6、owl_probe、radar_probe、ft_cache、owl18/masks、fibrosis_analysis quant.pkl、septal_thickening_analysis（11-18）,—,薄切,薄切,—,—,—,不合格（VOID），連比較都不用,否（guard 擋）,—

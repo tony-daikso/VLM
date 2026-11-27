@@ -1,0 +1,11 @@
+子集,n
+v6 陰性／官方陽性,42
+其中 v6 status=absent,9
+其中 v6 status=unmentioned,33
+其中 有未否定間隔關鍵字,5
+其中 報告任何位置有 sept/craz/kerley 字,13
+其中 報告有 interstitial／reticular（未否定）,9
+其中 報告有 GGO（未否定）,23
+其中 以上皆無（報告無任何相關字）,11
+v6 uncertain 中官方陽性,31
+v6 uncertain 中官方陰性,53

@@ -1,0 +1,22 @@
+{
+"/media/daikso/Tony/CT-rate/owl18": 3,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/lin_gate": 2,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/mlp_gate": 2,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/organ_attn": 2,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/shared_mlp": 2,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/xgb": 2,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/emb_radar/lin_r_A": 2,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/models": 3,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/opt6_radar/ma_rflat2_age": 3,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/opt6_radar/ma_rflat2_kg_age": 3,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/opt6_radar/ma_rflat2_unm05": 3,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/opt6_radar/ma_rflat2_w0": 3,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/opt6_radar/ma_rflat_lb_kg": 3,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/opt6_radar/ma_rflat_lb_w0": 3,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/stack": 3,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/tables": 2,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/shared": 3,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/shared/__pycache__": 1,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/shared/scores": 4,
+"/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/final": 2
+}

@@ -1,0 +1,2 @@
+timestamp, index, utilization.gpu [%], utilization.memory [%], memory.used [MiB], power.draw [W]
+2026/11/23 17:34:19.789, 0, 0 %, 0 %, 1 MiB, 75.79 W

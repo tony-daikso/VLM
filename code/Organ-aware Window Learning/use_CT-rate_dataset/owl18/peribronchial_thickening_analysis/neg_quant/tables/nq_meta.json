@@ -1,0 +1,30 @@
+{
+ "n_cases": 7399,
+ "n_pos": 879,
+ "n_clean": 1025,
+ "n_ref_train_clean": 930,
+ "kernel_ref_counts": {
+  "YA": 436,
+  "Br40f": 153,
+  "EA": 97,
+  "A": 91,
+  "Bl56f": 78,
+  "B": 46,
+  "Bl57d": 20,
+  "other": 9
+ },
+ "pooled_kernels_lt": 100,
+ "bench_pos_vs_clean": {
+  "qg": 0.7639169040736967,
+  "AWC": 0.5974131298217887,
+  "s_current": 0.817567427062322
+ },
+ "pos_median_z": {
+  "qg": 1.2366309966833462,
+  "AWC": 0.44728886729479933
+ },
+ "clean_share_ge_pos_median": {
+  "qg": 0.11609756097560976,
+  "AWC": 0.32878048780487806
+ }
+}

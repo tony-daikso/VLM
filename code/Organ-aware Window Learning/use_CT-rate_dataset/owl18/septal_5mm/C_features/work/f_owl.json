@@ -1,0 +1,14 @@
+{
+ "set": "owl",
+ "kind": "lr",
+ "dim": 640,
+ "n_keep_all": 640,
+ "n_train_all": 21406,
+ "oof_auc_all_allrows": 0.8055567467131595,
+ "oof_auc_all_op": 0.7094382923481107,
+ "n_keep_op": 640,
+ "n_train_op": 8808,
+ "oof_auc_op_allrows": 0.7546169912070111,
+ "oof_auc_op_op": 0.6874909890426759,
+ "sec": 4
+}

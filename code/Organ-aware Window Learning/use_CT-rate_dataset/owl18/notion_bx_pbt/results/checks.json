@@ -1,0 +1,26 @@
+{
+ "oof/bronchiectasis: max|s0 logit - pred B|": 0.0,
+ "oof/bronchiectasis: n rows, pos": [
+  21481,
+  2279
+ ],
+ "oof/bronchiectasis: age NaN": 6,
+ "oof/peribronchial_thickening: max|s0 logit - pred B|": 0.0,
+ "oof/peribronchial_thickening: n rows, pos": [
+  21478,
+  2603
+ ],
+ "oof/peribronchial_thickening: age NaN": 6,
+ "dev/bronchiectasis: max|s0 logit - pred B|": 0.0,
+ "dev/bronchiectasis: n rows, pos": [
+  2384,
+  279
+ ],
+ "dev/bronchiectasis: age NaN": 0,
+ "dev/peribronchial_thickening: max|s0 logit - pred B|": 0.0,
+ "dev/peribronchial_thickening: n rows, pos": [
+  2384,
+  299
+ ],
+ "dev/peribronchial_thickening: age NaN": 0
+}

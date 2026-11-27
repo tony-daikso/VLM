@@ -1,0 +1,18 @@
+{
+ "channel_names": {
+  "0": "CT"
+ },
+ "labels": {
+  "background": 0,
+  "lung": 1,
+  "lung_nodule": 2,
+  "ignore": 3
+ },
+ "numTraining": 10000,
+ "file_ending": ".nii.gz",
+ "overwrite_image_reader_writer": "NibabelIOWithReorient",
+ "name": "Dataset951_CTRATE5mmNod",
+ "description": "CT-RATE train batch1_5k (5,000 patients), TS lung crop (ft_cache C, 1.5 mm iso). Two inputs per case: <id>_s5 = simulated 5 mm (z boxcar 5 mm slabs, phase 0, back to 1.5 mm) and <id>_rT = random thickness 3-7 mm / random phase. Label = cleaned Dataset913 answer on the thin 1.5 mm crop: 1 lung (TS argmax bg/lung), 2 lung_nodule (P>.7), 3 ignore (.3<=P<=.7, consolidation-like components); extrapulmonary components removed. Preprocessed directly (GPU resampling, src/s2_build.py).",
+ "reference": "det5mm on nano5; answers by TotalSegmentator 2.18.0 lung_nodules (Dataset913), no TTA",
+ "release": "0.2"
+}

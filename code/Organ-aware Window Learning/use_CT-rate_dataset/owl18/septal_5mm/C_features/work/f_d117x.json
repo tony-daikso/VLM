@@ -1,0 +1,14 @@
+{
+ "set": "d117x",
+ "kind": "lr",
+ "dim": 52800,
+ "n_keep_all": 52800,
+ "n_train_all": 21406,
+ "oof_auc_all_allrows": 0.8037178060219766,
+ "oof_auc_all_op": 0.6884726442738986,
+ "n_keep_op": 52800,
+ "n_train_op": 8808,
+ "oof_auc_op_allrows": 0.7864974452418221,
+ "oof_auc_op_op": 0.6901037430746557,
+ "sec": 538
+}

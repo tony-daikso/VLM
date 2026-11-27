@@ -1,0 +1,10 @@
+步驟,檔案/程式,驗證方式,結果
+5 mm 影像,all5mm/src/a5_prep.py → all5mm/vol5,讀程式：原始 CT→canonical→det5mm thick_slab boxcar（slab_matrix），不讀 ft_cache/任何 mask,唯一碰薄切的步驟（允許）
+5 mm mask + RADAR/OWL 特徵,all5mm/src/a5_gpu.py（nano5 job 482364）,讀程式：輸入 vol5（load_vol5）、TotalSegmentator fast 在 5 mm 上重跑；log 'thin=False',通過
+RADAR 5 mm base×5,all5mm/heads/U3_radar_base/out5mm,log args h5=radar5.h5、organs=rule；ref_organs 只用於比對器官清單（radar_models.py L108-117），不載入權重,通過
+OWL 5 mm base×3,all5mm/heads/U4_owl_probe/out5mm,owl_probe.py：給 --matrix 時 load_rows/load_matrix 只讀 emb_matrix_5mm.npz（由 all5mm/features/owl5/emb 組成）；log 中 root/emb_dir 指舊目錄但 probe 模式不讀（root 只用於 radar_models 的 stack 模式）,通過
+opt6 head ens8_mt_w0（肺氣腫 extras）,redo5mm/atelectasis/opt6_5mm/runs/mt6_w0*、mt11_w0*,run_heads.sh：opt6_u5.py --emb_matrix data5mm/emb_matrix_5mm.npz --radar_h5 data5mm/radar_traindev.h5（run5mm.sh 由 5 mm 特徵產生）,通過
+stack_radar5_owl3 5 mm + opt6 final + Platt,redo5mm/atelectasis/src/atel5_pure.py,讀程式：肺氣腫 = choice_v1 {extras: ens8_mt_w0, cross: False}；8 個 5 mm base logit + ens8 logit 重堆疊、Platt 只用 train OOF；choice_v1.json 只是設定檔（非分數）,通過
+分數檔,redo5mm/atelectasis/opt6_5mm/final/scores_{train_oof,dev}_prob.csv、stack_radar5_owl3_{oof,dev}_scores.csv,a_build.py 斷言路徑、train/dev volume 集合與 split.csv 完全一致,通過
+標籤,labels_disease18.csv(+status)、emphysema_severity_labels.csv、full_v6_merged.jsonl、train_reports.csv、train_metadata.csv,報告文字/metadata；labels_disease18 與 5 mm 模型訓練用 data5mm/labels_traindev.csv 18 欄完全一致；嚴重度檔 emph_binary 與 y 斷言一致,通過
+未使用（作廢）,舊 opt6 final v6（A6000 backup）、舊 owl_probe stack、quant_raw.pkl（薄切 LAA）、ft_cache、nodule_feats、舊 master.pkl,a_build/a_analyze/a_severity 皆不讀,—

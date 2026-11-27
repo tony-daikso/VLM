@@ -1,0 +1,8 @@
+{
+ "exp": "lin_gate",
+ "chosen": {
+  "wd": 0.001,
+  "epochs": 55
+ },
+ "note": "radar_probe.py organ_gate on nod_any/nod_def"
+}

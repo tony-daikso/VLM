@@ -1,0 +1,212 @@
+{
+ "tag": "v7_atel",
+ "choice": {
+  "lung_nodule": {
+   "extras": [
+    "ens3_mt11_w0"
+   ],
+   "cross": false
+  },
+  "pulmonary_fibrotic_sequela": {
+   "extras": [
+    "ens8_mt_age",
+    "mt6_rules",
+    "fs_meanr2_w0"
+   ],
+   "cross": true
+  },
+  "atelectasis": {
+   "extras": [
+    "ens5_mt6_w0",
+    "at_max_w0"
+   ],
+   "cross": true
+  },
+  "bronchiectasis": {
+   "extras": [
+    "ens5_mt6_age",
+    "bx_mean_lb_agematch_focal",
+    "bx_mean_lb_agematch"
+   ],
+   "cross": false
+  },
+  "peribronchial_thickening": {
+   "extras": [
+    "ens3_mt11_age"
+   ],
+   "cross": false
+  },
+  "emphysema": {
+   "extras": [
+    "ens8_mt_w0"
+   ],
+   "cross": false
+  }
+ },
+ "info": {
+  "lung_nodule": {
+   "C": 0.1,
+   "extras": [
+    "ens3_mt11_w0"
+   ],
+   "cross": false,
+   "oof": 0.7078459083509455
+  },
+  "pulmonary_fibrotic_sequela": {
+   "C": 0.1,
+   "extras": [
+    "ens8_mt_age",
+    "mt6_rules",
+    "fs_meanr2_w0"
+   ],
+   "cross": true,
+   "oof": 0.7151811255984823
+  },
+  "atelectasis": {
+   "C": 1.0,
+   "extras": [
+    "ens5_mt6_w0",
+    "at_max_w0"
+   ],
+   "cross": true,
+   "oof": 0.8074409243944437
+  },
+  "bronchiectasis": {
+   "C": 1.0,
+   "extras": [
+    "ens5_mt6_age",
+    "bx_mean_lb_agematch_focal",
+    "bx_mean_lb_agematch"
+   ],
+   "cross": false,
+   "oof": 0.7704968387864015
+  },
+  "peribronchial_thickening": {
+   "C": 0.01,
+   "extras": [
+    "ens3_mt11_age"
+   ],
+   "cross": false,
+   "oof": 0.7812437562874656
+  },
+  "emphysema": {
+   "C": 0.1,
+   "extras": [
+    "ens8_mt_w0"
+   ],
+   "cross": false,
+   "oof": 0.7922997971818572
+  }
+ },
+ "macro": {
+  "oof": {
+   "ref": 0.8536599685883274,
+   "new": 0.8549308979241366,
+   "new_ci": [
+    0.8529924759988067,
+    0.8567582622807343
+   ],
+   "delta_ci": [
+    0.001017233430923331,
+    0.0015076020462515493
+   ],
+   "agem_ref": 0.8101686646701522,
+   "agem_new": 0.8118293911289861,
+   "t6_ref": 0.7586052704258385,
+   "t6_new": 0.762418058433266
+  },
+  "dev": {
+   "ref": 0.8524856268338068,
+   "new": 0.8531363877449727,
+   "new_ci": [
+    0.8467866639046094,
+    0.8591877284917643
+   ],
+   "delta_ci": [
+    -0.00011032216484498368,
+    0.0014327415438910834
+   ],
+   "agem_ref": 0.8081735486521677,
+   "agem_new": 0.8088631831091386,
+   "t6_ref": 0.7522616883642229,
+   "t6_new": 0.7542139710977205
+  }
+ },
+ "platt": {
+  "medical_material": {
+   "a": 0.9276405356605949,
+   "b": -1.7759636832557386
+  },
+  "arterial_wall_calcification": {
+   "a": 0.9876041553747603,
+   "b": -1.265471676856263
+  },
+  "cardiomegaly": {
+   "a": 0.9482420230515345,
+   "b": -2.095419904028062
+  },
+  "pericardial_effusion": {
+   "a": 0.9548292266771801,
+   "b": -2.578415151864651
+  },
+  "coronary_artery_wall_calcification": {
+   "a": 0.9697344588784772,
+   "b": -1.3488568412330346
+  },
+  "hiatal_hernia": {
+   "a": 0.9643256226208845,
+   "b": -1.804079748845973
+  },
+  "lymphadenopathy": {
+   "a": 0.9852537525647668,
+   "b": -2.480989314431561
+  },
+  "emphysema": {
+   "a": 1.008950493201441,
+   "b": -1.428059969053874
+  },
+  "atelectasis": {
+   "a": 0.9789607881165275,
+   "b": -0.8450524490507128
+  },
+  "lung_nodule": {
+   "a": 0.993848176196554,
+   "b": 0.01926021612345541
+  },
+  "lung_opacity": {
+   "a": 1.0019307799953012,
+   "b": -0.320849145614272
+  },
+  "pulmonary_fibrotic_sequela": {
+   "a": 0.9822117868778105,
+   "b": -0.9087468871788378
+  },
+  "pleural_effusion": {
+   "a": 0.8925434431802857,
+   "b": -1.9945187156097481
+  },
+  "mosaic_attenuation_pattern": {
+   "a": 0.9711484279092907,
+   "b": -2.4771282821245295
+  },
+  "peribronchial_thickening": {
+   "a": 0.9755914934031557,
+   "b": -1.9788807592901887
+  },
+  "consolidation": {
+   "a": 0.976470297313142,
+   "b": -1.5026139978966397
+  },
+  "bronchiectasis": {
+   "a": 0.9706308174416449,
+   "b": -2.1266028705816864
+  },
+  "interlobular_septal_thickening": {
+   "a": 0.9694911935487596,
+   "b": -2.1421832282220596
+  }
+ },
+ "ref": "/media/daikso/Tony/CT-rate/owl18/atelectasis_relabel/root_v7atel/owl_probe/full/runs/stack_radar5_owl3",
+ "protocol": "choices on train 5-fold OOF (original v6 labels); dev evaluated once here; test_locked never read",
+ "bootstrap": "patient bootstrap 1000 (RM.boot_weights seed 0 OOF / 1 dev); delta = paired"
+}

@@ -1,0 +1,6 @@
+#name	role	kind	path	variant	fused	primary	feat_regex
+# pbt_wall5 measure: 5 mm-sim vs thin wall features on the SAME case list (cases_same.txt); role other = listed + Δ vs H·B, no gate
+量測5mm（全部特徵）	measure	feature	/media/daikso/Tony/CT-rate/owl18/pbt_wall5/measure/work/feat			1	
+量測薄切（全部特徵）	other	feature	/media/daikso/Tony/CT-rate/owl18/pbt_wall/measure/work/feat			0	
+量測5mm（壁核心）	other	feature	/media/daikso/Tony/CT-rate/owl18/pbt_wall5/measure/work/feat			0	^(WT|WTint|WAp|Pi10|Pp|Do_Da|Di_Da|mWT)
+量測薄切（壁核心）	other	feature	/media/daikso/Tony/CT-rate/owl18/pbt_wall/measure/work/feat			0	^(WT|WTint|WAp|Pi10|Pp|Do_Da|Di_Da|mWT)

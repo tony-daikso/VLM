@@ -1,0 +1,65 @@
+{
+ "features_R4": [
+  "radar:lin_gate",
+  "radar:mlp_gate",
+  "radar:shared_mlp",
+  "radar:organ_attn",
+  "radar:xgb",
+  "ma_rflat2_w0",
+  "ma_rflat2_age",
+  "ma_rflat2_unm05",
+  "ma_rflat2_kg_age",
+  "ma_rflat_lb_w0",
+  "ma_rflat_lb_kg",
+  "lin_r:A"
+ ],
+ "C": {
+  "R4": 1.0,
+  "fus": 1.0,
+  "fus13": 1.0,
+  "R2like": 0.1,
+  "base5": 0.1
+ },
+ "oof_auroc": {
+  "R4": 0.8477658010729426,
+  "fus": 0.8656040320805974,
+  "fus13": 0.8652777935006735,
+  "R2like": 0.8477215928922326,
+  "base5": 0.8477014369069956
+ },
+ "dev_auroc": {
+  "R4": 0.8287294281618561,
+  "fus": 0.8481174996091649,
+  "fus13": 0.848989260645951,
+  "R2like": 0.8278126217219532,
+  "base5": 0.8276748357830084
+ },
+ "coef_full": {
+  "R4": {
+   "radar:lin_gate": -0.2297,
+   "radar:mlp_gate": 0.4934,
+   "radar:shared_mlp": 0.6659,
+   "radar:organ_attn": 0.4133,
+   "radar:xgb": 0.1501,
+   "ma_rflat2_w0": -0.0071,
+   "ma_rflat2_age": 0.7421,
+   "ma_rflat2_unm05": -0.8964,
+   "ma_rflat2_kg_age": -0.8287,
+   "ma_rflat_lb_w0": 0.2207,
+   "ma_rflat_lb_kg": 0.9426,
+   "lin_r:A": 0.0001
+  },
+  "fus": {
+   "s5": 1.5396,
+   "R4": 0.0917
+  }
+ },
+ "n_boot": 1000,
+ "n_train_scored": 21438,
+ "n_dev_scored": 2378,
+ "pairs_subset_n": {
+  "train": 3144,
+  "dev": 312
+ },
+ "sec": 266
+}

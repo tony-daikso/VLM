@@ -1,0 +1,121 @@
+{
+ "n_train": 15420,
+ "n_train_labeled": 15166,
+ "n_pos_train": 6408,
+ "n_dev": 2384,
+ "n_pos_dev": 988,
+ "meta": {
+  "B0 基準 s5（opt6 5 mm final）": {},
+  "C5 s5＋C 組 nod5 log-prob＋統計（重現 C 的 M5）": {
+   "k": 0,
+   "C": 0.03,
+   "kind": "lr",
+   "n_scalar": 32,
+   "blocks": ""
+  },
+  "E0 只用 det5v2 embedding（不含 s5，看單獨訊號）": {
+   "k": 64,
+   "C": 0.01,
+   "kind": "lr",
+   "n_scalar": 0,
+   "blocks": "v2"
+  },
+  "E0b 只用 d913 embedding（不含 s5）": {
+   "k": 64,
+   "C": 0.003,
+   "kind": "lr",
+   "n_scalar": 0,
+   "blocks": "d913"
+  },
+  "E1 s5＋det5v2 embedding": {
+   "k": 64,
+   "C": 0.01,
+   "kind": "lr",
+   "n_scalar": 1,
+   "blocks": "v2"
+  },
+  "E2 s5＋d913 embedding": {
+   "k": 32,
+   "C": 0.01,
+   "kind": "lr",
+   "n_scalar": 1,
+   "blocks": "d913"
+  },
+  "E3 s5＋兩偵測器 embedding": {
+   "k": 64,
+   "C": 0.01,
+   "kind": "lr",
+   "n_scalar": 1,
+   "blocks": "v2+d913"
+  },
+  "E1a s5＋det5v2 bn 層": {
+   "k": 8,
+   "C": 0.03,
+   "kind": "lr",
+   "n_scalar": 1,
+   "blocks": "v2_bn"
+  },
+  "E1b s5＋det5v2 s8 層": {
+   "k": 64,
+   "C": 0.01,
+   "kind": "lr",
+   "n_scalar": 1,
+   "blocks": "v2_s8"
+  },
+  "E1c s5＋det5v2 mean 池化": {
+   "k": 8,
+   "C": 0.03,
+   "kind": "lr",
+   "n_scalar": 1,
+   "blocks": "v2_mean"
+  },
+  "E1d s5＋det5v2 max/top-k 池化": {
+   "k": 64,
+   "C": 0.01,
+   "kind": "lr",
+   "n_scalar": 1,
+   "blocks": "v2_max"
+  },
+  "E4 s5＋C 組特徵＋det5v2 embedding": {
+   "k": 64,
+   "C": 0.03,
+   "kind": "lr",
+   "n_scalar": 32,
+   "blocks": "v2"
+  },
+  "E5 s5＋C 組特徵＋兩偵測器 embedding": {
+   "k": 32,
+   "C": 0.03,
+   "kind": "lr",
+   "n_scalar": 32,
+   "blocks": "v2+d913"
+  },
+  "E6 GBM s5＋nod5＋全部統計＋兩偵測器 embedding": {
+   "k": 32,
+   "C": null,
+   "kind": "hgb",
+   "n_scalar": 138,
+   "blocks": "v2+d913"
+  }
+ },
+ "overlap": {
+  "corr(E0 logit, ls5)": 0.863993598595025,
+  "corr(E0 logit, nod5_logp2)": 0.19231315203505478,
+  "corr(E0 logit, v2_a_lung_n)": 0.746245343761878,
+  "corr(E1−B0 logit delta, C5−B0 logit delta)": 0.4941283399021809
+ },
+ "pca_cum_var": {
+  "v2": [
+   0.43192732334136963,
+   0.5228561162948608,
+   0.6068116426467896,
+   0.6841850280761719
+  ],
+  "d913": [
+   0.41026031970977783,
+   0.5005871653556824,
+   0.5830380916595459,
+   0.6572855710983276
+  ]
+ }
+}

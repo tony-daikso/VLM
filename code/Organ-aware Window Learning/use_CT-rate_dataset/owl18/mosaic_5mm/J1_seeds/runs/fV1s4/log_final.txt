@@ -1,0 +1,13 @@
+[     0.4s] cohort hosts=spark,ct patches=v1: 23868 rows, 23867 with patches
+[     0.5s] best epochs [9, 9, 8, 9, 9] -> E* 9
+[     1.6s] final draw diag {"pos_age": 61.715, "neg_age_w": 61.495, "pos_lung": 3223.359, "neg_lung_w": 3239.676, "neg_hard_w": 1.792, "neg_hard_raw": 1.152, "pos_hard": 1.673}
+[    48.5s] final {"epoch": 1, "train_loss_sampled": 0.6676, "aux_loss_sampled": 0.0, "epoch_sec": 46.8524, "img_per_s": 15025.9268}
+[    93.7s] final {"epoch": 2, "train_loss_sampled": 0.6187, "aux_loss_sampled": 0.0, "epoch_sec": 45.2269, "img_per_s": 15565.9701}
+[   138.9s] final {"epoch": 3, "train_loss_sampled": 0.5656, "aux_loss_sampled": 0.0, "epoch_sec": 45.1611, "img_per_s": 15588.6458}
+[   187.2s] final {"epoch": 4, "train_loss_sampled": 0.5916, "aux_loss_sampled": 0.0, "epoch_sec": 48.2972, "img_per_s": 14576.4175}
+[   235.2s] final {"epoch": 5, "train_loss_sampled": 0.5802, "aux_loss_sampled": 0.0, "epoch_sec": 47.9811, "img_per_s": 14672.4328}
+[   282.7s] final {"epoch": 6, "train_loss_sampled": 0.5101, "aux_loss_sampled": 0.0, "epoch_sec": 47.5701, "img_per_s": 14799.2223}
+[   330.3s] final {"epoch": 7, "train_loss_sampled": 0.5138, "aux_loss_sampled": 0.0, "epoch_sec": 47.5814, "img_per_s": 14795.7036}
+[   378.1s] final {"epoch": 8, "train_loss_sampled": 0.5061, "aux_loss_sampled": 0.0, "epoch_sec": 47.7681, "img_per_s": 14737.8825}
+[   425.7s] final {"epoch": 9, "train_loss_sampled": 0.4925, "aux_loss_sampled": 0.0, "epoch_sec": 47.5712, "img_per_s": 14798.8805}
+[   432.7s] final done

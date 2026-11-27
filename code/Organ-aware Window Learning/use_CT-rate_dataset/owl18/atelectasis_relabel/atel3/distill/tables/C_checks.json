@@ -1,0 +1,44 @@
+{
+ "source": "/media/daikso/Tony/CT-rate/owl18/fibrosis_mil/runs/full_c1 (oof.csv = concat of oof_fold{k}.csv; fm_train.py cv mode: fold-k model trained on cohort folds != k, predicts ALL fold-k cases; dev.csv = final model trained on all labelled cohort cases, E* = median CV best epoch)",
+ "args_cv": {
+  "mode": "cv",
+  "root": "/work/james128333/Tony/fibrosis_mil",
+  "cfg": "full_c1",
+  "folds": "0,1,2,3,4",
+  "epochs": 12,
+  "n_train": 128,
+  "bs": 8,
+  "lr": 0.0001,
+  "lr_head": 0.001,
+  "wd": 0.0001,
+  "drop": 0.25,
+  "bench_steps": 60,
+  "seed": 0,
+  "max_cases": 0,
+  "train_index": "shards/train_full_index.csv",
+  "cases_dir": "cases",
+  "io_threads": 8
+ },
+ "oof_rows": 21166,
+ "oof_dup": 0,
+ "oof_split_values": {
+  "train": 21166
+ },
+ "oof_fold_mismatch_vs_split_csv": 0,
+ "dev_rows": 2357,
+ "dev_split_values": {
+  "dev": 2357
+ },
+ "atel_train": 21484,
+ "atel_train_with_mil": 21166,
+ "atel_dev": 2384,
+ "atel_dev_with_mil": 2357,
+ "atel_train_missing": 318,
+ "atel_dev_missing": 27,
+ "missing_train_by_atel3_v2": {
+  "0.0": 105,
+  "1.0": 104,
+  "nan": 92,
+  "2.0": 17
+ }
+}

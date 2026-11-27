@@ -1,0 +1,15 @@
+[    17.7s] loaded 21481 cases from /work/u3254574/Tony/bronchiectasis_mil5/cases to CPU RAM in 16 s (114.0 GB)
+[    17.7s] best epochs [10, 11, 12, 12, 11] -> E* 11
+[    70.8s] final {"epoch": 1, "train_loss_sampled": 1.183206377189551, "epoch_sec": 52.79388165473938, "img_per_s": 52078.76204255534}
+[   121.8s] final {"epoch": 2, "train_loss_sampled": 1.0592865514666288, "epoch_sec": 50.9670889377594, "img_per_s": 53945.400008181634}
+[   172.7s] final {"epoch": 3, "train_loss_sampled": 1.1245172902274487, "epoch_sec": 50.965282917022705, "img_per_s": 53947.31163322299}
+[   223.7s] final {"epoch": 4, "train_loss_sampled": 1.1531939497634547, "epoch_sec": 50.978994369506836, "img_per_s": 53932.80181385025}
+[   274.7s] final {"epoch": 5, "train_loss_sampled": 0.9782641674600431, "epoch_sec": 50.957335233688354, "img_per_s": 53955.725655416936}
+[   325.7s] final {"epoch": 6, "train_loss_sampled": 1.0393995898428248, "epoch_sec": 50.97047686576843, "img_per_s": 53941.81434167654}
+[   376.6s] final {"epoch": 7, "train_loss_sampled": 1.086060526655681, "epoch_sec": 50.98179292678833, "img_per_s": 53929.84126604362}
+[   427.6s] final {"epoch": 8, "train_loss_sampled": 0.9418936078228167, "epoch_sec": 50.97728204727173, "img_per_s": 53934.61341172363}
+[   478.6s] final {"epoch": 9, "train_loss_sampled": 1.0196017427230948, "epoch_sec": 50.99962282180786, "img_per_s": 53910.98694212924}
+[   529.6s] final {"epoch": 10, "train_loss_sampled": 1.013505117439512, "epoch_sec": 50.95186948776245, "img_per_s": 53961.51363318193}
+[   580.5s] final {"epoch": 11, "train_loss_sampled": 0.9652829541644053, "epoch_sec": 50.970707178115845, "img_per_s": 53941.570604311055}
+[   583.3s] loaded 2384 cases from /work/u3254574/Tony/bronchiectasis_mil5/cases to CPU RAM in 1 s (12.7 GB)
+[   587.1s] final done

@@ -1,0 +1,11 @@
+{
+ "selection": {
+  "features": "v7",
+  "grey": "b",
+  "C": 0.1,
+  "rule": "max train-OOF S1 (嚴重 vs 陰性) age-matched AUROC, v7 features",
+  "S1_am_a": 0.8708096798967562,
+  "S1_am_b": 0.8708403600864587
+ },
+ "n_boot": 1000
+}

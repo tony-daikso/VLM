@@ -1,0 +1,15 @@
+{
+ "exp": "lin_gate",
+ "chosen": {
+  "wd": 0.0,
+  "epochs": 40
+ },
+ "variant": "radar_probe organ_gate",
+ "wd": 0.0,
+ "epochs": 40,
+ "labels": "v6.1",
+ "hp": "fixed = v6 OOF choice",
+ "oof_macro": 0.8322687745094299,
+ "sec": 76,
+ "note": "test_locked: no predictions, labels never read"
+}

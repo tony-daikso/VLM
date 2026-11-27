@@ -1,0 +1,11 @@
+--name at_max_w0 --tasks atelectasis --head max --wds 3e-2,1e-1
+--name mt6_w0 --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt
+--name mt6_w0_s1 --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --seed 1
+--name mt6_w0_s2 --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --seed 2
+--name mt6_w0_s3 --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --seed 3
+--name mt6_w0_s4 --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema --head mt --seed 4
+--name mt11_w0 --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema,lung_opacity,consolidation,interlobular_septal_thickening,mosaic_attenuation_pattern,pleural_effusion --head mt
+--name mt11_w0_s1 --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema,lung_opacity,consolidation,interlobular_septal_thickening,mosaic_attenuation_pattern,pleural_effusion --head mt --seed 1
+--name mt11_w0_s2 --tasks lung_nodule,pulmonary_fibrotic_sequela,atelectasis,bronchiectasis,peribronchial_thickening,emphysema,lung_opacity,consolidation,interlobular_septal_thickening,mosaic_attenuation_pattern,pleural_effusion --head mt --seed 2
+--name bx_mean_lb_agematch --tasks bronchiectasis --head mean --solver lbfgs --w agematch
+--name bx_mean_lb_agematch_focal --tasks bronchiectasis --head mean --solver lbfgs --w agematch+focal

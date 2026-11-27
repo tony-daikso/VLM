@@ -1,0 +1,10 @@
+類別,split,陰性中命中,占陰性%,命中者 s5 在陰性中的百分位中位
+mosaic／air trapping／perfusion 字眼,train,14.0,0.07073922490020716,0.7450103582436461
+mosaic／air trapping／perfusion 字眼,dev,3.0,0.1359311282283643,
+肺實質密度不均（parenchyma/lung＋heterogeneous／density difference）,train,77.0,0.38906573695113944,0.8219392653226214
+肺實質密度不均（parenchyma/lung＋heterogeneous／density difference）,dev,4.0,0.18124150430448574,
+small airway disease／bronchiolitis,train,178.0,0.8993987165883482,0.5233944722348542
+small airway disease／bronchiolitis,dev,25.0,1.1327594019030358,
+任一（可判定疑漏標）,train,257.0,1.29857005709666,0.5751098984386842
+任一（可判定疑漏標）,dev,31.0,1.4046216583597644,
+D0 OOF 排除疑漏標陰性後 AUROC＝0.8667（原 0.8660）,train,,,

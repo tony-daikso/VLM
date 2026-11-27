@@ -1,0 +1,38 @@
+# DRAFT (2026-11-13) — needs user confirmation before any extraction. Same format as Merlin mw_exp/finding_organ_map.yaml.
+# label source: v6 disease18 labels (owl18/labels_disease18.csv; empty = uncertain = masked).
+# organs: units from organ_map_chest.yaml. Default aggregation = mean of the present units' embeddings (+ fraction present);
+#   agg: max = each present unit scored by the shared head, max over units (MIL) — used for focal findings.
+# low_contrast: Merlin's flag for "a narrow window is expected to help" (here: guess). control: none for all (no control finding defined).
+# region: proposed region units (see organ_map_chest.yaml, NOT extracted in the first pass) — a comment field, ignored by probe.py.
+# [guess] marks mappings that are assumptions, to be checked on train OOF only.
+medical_material:                   {organs: [heart, great_vessels, trachea, esophagus, sternum, thoracic_spine, ribs_left, ribs_right, lung_upper_lobe_left, lung_upper_lobe_right],
+                                     low_contrast: false, control: none, agg: max}   # [guess] devices can be anywhere: lines/pacemaker (SVC, heart), tubes (trachea, esophagus), wires (sternum), hardware (spine), chest tubes
+arterial_wall_calcification:        {organs: [aorta, great_vessels], low_contrast: false, control: none}
+cardiomegaly:                       {organs: [heart], low_contrast: false, control: none}
+pericardial_effusion:               {organs: [heart], low_contrast: true, control: none, region: [pericardium]}          # no TS class for pericardium; heart patch still contains it
+coronary_artery_wall_calcification: {organs: [heart], low_contrast: false, control: none, region: [heart_surface]}       # no coronary class in 'total'
+hiatal_hernia:                      {organs: [esophagus, stomach], low_contrast: true, control: none, region: [hiatus]}
+lymphadenopathy:                    {organs: [great_vessels, trachea, esophagus, pulmonary_vein, aorta], low_contrast: true, control: none,
+                                     region: [mediastinum_fat, hilum_left, hilum_right]}   # [guess] no lymph node class; neighbours of the nodal stations; axillary nodes not covered
+emphysema:                          {organs: [lung_upper_lobe_left, lung_lower_lobe_left, lung_upper_lobe_right, lung_middle_lobe_right, lung_lower_lobe_right],
+                                     low_contrast: true, control: none}
+atelectasis:                        {organs: [lung_upper_lobe_left, lung_lower_lobe_left, lung_upper_lobe_right, lung_middle_lobe_right, lung_lower_lobe_right],
+                                     low_contrast: false, control: none, agg: max}
+lung_nodule:                        {organs: [lung_upper_lobe_left, lung_lower_lobe_left, lung_upper_lobe_right, lung_middle_lobe_right, lung_lower_lobe_right],
+                                     low_contrast: true, control: none, agg: max}     # small nodules are below 3 mm resolution: expected to be the weakest finding
+lung_opacity:                       {organs: [lung_upper_lobe_left, lung_lower_lobe_left, lung_upper_lobe_right, lung_middle_lobe_right, lung_lower_lobe_right],
+                                     low_contrast: true, control: none, agg: max}
+pulmonary_fibrotic_sequela:         {organs: [lung_upper_lobe_left, lung_lower_lobe_left, lung_upper_lobe_right, lung_middle_lobe_right, lung_lower_lobe_right],
+                                     low_contrast: true, control: none, agg: max}
+pleural_effusion:                   {organs: [lung_lower_lobe_left, lung_lower_lobe_right], low_contrast: false, control: none, agg: max,
+                                     region: [pleural_left, pleural_right]}              # [guess] no pleural class; fluid lies outside the lobe mask, the lobe patch still contains it
+mosaic_attenuation_pattern:         {organs: [lung_upper_lobe_left, lung_lower_lobe_left, lung_upper_lobe_right, lung_middle_lobe_right, lung_lower_lobe_right],
+                                     low_contrast: true, control: none}
+peribronchial_thickening:           {organs: [lung_upper_lobe_left, lung_lower_lobe_left, lung_upper_lobe_right, lung_middle_lobe_right, lung_lower_lobe_right, trachea],
+                                     low_contrast: true, control: none, region: [hilum_left, hilum_right]}   # [guess] no bronchial class beyond the trachea
+consolidation:                      {organs: [lung_upper_lobe_left, lung_lower_lobe_left, lung_upper_lobe_right, lung_middle_lobe_right, lung_lower_lobe_right],
+                                     low_contrast: false, control: none, agg: max}
+bronchiectasis:                     {organs: [lung_upper_lobe_left, lung_lower_lobe_left, lung_upper_lobe_right, lung_middle_lobe_right, lung_lower_lobe_right],
+                                     low_contrast: true, control: none, agg: max}     # no bronchial class; intrapulmonary airways are inside the lobe masks
+interlobular_septal_thickening:     {organs: [lung_upper_lobe_left, lung_lower_lobe_left, lung_upper_lobe_right, lung_middle_lobe_right, lung_lower_lobe_right],
+                                     low_contrast: true, control: none}

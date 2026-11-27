@@ -1,0 +1,6 @@
+{
+ "radar_probe_matched_auc_s5_oof": 0.8254141376858503,
+ "ours_age_s5_oof": 0.8254141211509705,
+ "lung_volume_source": "A 組 lung5mm_table.csv:lung_ml_5mm",
+ "n_boot": 1000
+}

@@ -1,0 +1,72 @@
+11-19 14:48:23 feat 500/21166 1.35 cases/s
+11-19 14:51:54 feat 500/21166 3.00 cases/s
+11-19 14:54:41 feat 1000/21166 3.00 cases/s
+11-19 14:57:28 feat 1500/21166 3.00 cases/s
+11-19 15:00:14 feat 2000/21166 3.00 cases/s
+11-19 15:02:59 feat 2500/21166 3.01 cases/s
+11-19 15:05:44 feat 3000/21166 3.01 cases/s
+11-19 15:08:29 feat 3500/21166 3.01 cases/s
+11-19 15:11:16 feat 4000/21166 3.01 cases/s
+11-19 15:14:03 feat 4500/21166 3.01 cases/s
+11-19 15:16:51 feat 5000/21166 3.01 cases/s
+11-19 15:19:39 feat 5500/21166 3.00 cases/s
+11-19 15:24:19 feat 6000/21166 2.84 cases/s
+11-19 15:27:38 feat 6500/21166 2.81 cases/s
+11-19 15:30:43 feat 7000/21166 2.81 cases/s
+11-19 15:33:48 feat 7500/21166 2.80 cases/s
+11-19 15:36:47 feat 8000/21166 2.80 cases/s
+11-19 15:39:37 feat 8500/21166 2.81 cases/s
+11-19 15:42:27 feat 9000/21166 2.81 cases/s
+11-19 15:45:16 feat 9500/21166 2.82 cases/s
+11-19 15:48:04 feat 10000/21166 2.83 cases/s
+11-19 15:50:52 feat 10500/21166 2.83 cases/s
+11-19 15:53:39 feat 11000/21166 2.84 cases/s
+11-19 15:56:26 feat 11500/21166 2.85 cases/s
+11-19 15:59:13 feat 12000/21166 2.85 cases/s
+11-19 16:02:00 feat 12500/21166 2.86 cases/s
+11-19 16:04:47 feat 13000/21166 2.86 cases/s
+11-19 16:07:34 feat 13500/21166 2.87 cases/s
+11-19 16:10:21 feat 14000/21166 2.87 cases/s
+11-19 16:13:08 feat 14500/21166 2.88 cases/s
+11-19 16:15:55 feat 15000/21166 2.88 cases/s
+11-19 16:18:42 feat 15500/21166 2.88 cases/s
+11-19 16:21:30 feat 16000/21166 2.89 cases/s
+11-19 16:24:16 feat 16500/21166 2.89 cases/s
+11-19 16:27:04 feat 17000/21166 2.89 cases/s
+11-19 16:29:52 feat 17500/21166 2.90 cases/s
+11-19 16:32:39 feat 18000/21166 2.90 cases/s
+11-19 16:35:26 feat 18500/21166 2.90 cases/s
+11-19 16:38:12 feat 19000/21166 2.90 cases/s
+11-19 16:40:59 feat 19500/21166 2.91 cases/s
+11-19 16:43:47 feat 20000/21166 2.91 cases/s
+11-19 16:46:34 feat 20500/21166 2.91 cases/s
+11-19 16:49:21 feat 21000/21166 2.91 cases/s
+11-19 16:50:17 feat done ['ts_fix', 'r18'] 7269.335395812988
+11-19 16:51:01 ts_c_fix {"epoch": 1, "train_loss": 1.0883, "val_loss": 1.1122, "val_M1": 0.4724}
+11-19 16:51:09 ts_c_fix {"epoch": 2, "train_loss": 1.0817, "val_loss": 1.1207, "val_M1": 0.4807}
+11-19 16:51:18 ts_c_fix {"epoch": 3, "train_loss": 1.0822, "val_loss": 1.1132, "val_M1": 0.4936}
+11-19 16:51:26 ts_c_fix {"epoch": 4, "train_loss": 1.0824, "val_loss": 1.1263, "val_M1": 0.5324}
+11-19 16:51:34 ts_c_fix {"epoch": 5, "train_loss": 1.0791, "val_loss": 1.1072, "val_M1": 0.5648}
+11-19 16:51:42 ts_c_fix {"epoch": 6, "train_loss": 1.0788, "val_loss": 1.1175, "val_M1": 0.5651}
+11-19 16:51:49 ts_c_fix {"epoch": 7, "train_loss": 1.0773, "val_loss": 1.11, "val_M1": 0.5693}
+11-19 16:51:59 ts_c_fix {"epoch": 8, "train_loss": 1.0741, "val_loss": 1.1036, "val_M1": 0.5764}
+11-19 16:52:07 ts_c_fix {"epoch": 9, "train_loss": 1.0765, "val_loss": 1.104, "val_M1": 0.5793}
+11-19 16:52:15 ts_c_fix {"epoch": 10, "train_loss": 1.0752, "val_loss": 1.1031, "val_M1": 0.5813}
+11-19 16:52:23 ts_c_fix {"epoch": 11, "train_loss": 1.0733, "val_loss": 1.1046, "val_M1": 0.5816}
+11-19 16:52:31 ts_c_fix {"epoch": 12, "train_loss": 1.0739, "val_loss": 1.1045, "val_M1": 0.5818}
+11-19 16:52:31 ts_c_fix done best_epoch 10 fold-0 M1 0.5839
+11-19 16:54:05 r18_frozen {"epoch": 1, "train_loss": 1.1894, "val_loss": 1.1193, "val_M1": 0.7374}
+11-19 16:54:13 r18_frozen {"epoch": 2, "train_loss": 1.1557, "val_loss": 1.2011, "val_M1": 0.7453}
+11-19 16:54:20 r18_frozen {"epoch": 3, "train_loss": 1.1597, "val_loss": 1.0742, "val_M1": 0.74}
+11-19 16:54:29 r18_frozen {"epoch": 4, "train_loss": 1.1311, "val_loss": 1.1413, "val_M1": 0.7459}
+11-19 16:54:37 r18_frozen {"epoch": 5, "train_loss": 1.1231, "val_loss": 1.0316, "val_M1": 0.7501}
+11-19 16:54:46 r18_frozen {"epoch": 6, "train_loss": 1.0984, "val_loss": 1.149, "val_M1": 0.7635}
+11-19 16:54:55 r18_frozen {"epoch": 7, "train_loss": 1.0776, "val_loss": 1.0628, "val_M1": 0.7746}
+11-19 16:55:03 r18_frozen {"epoch": 8, "train_loss": 1.0555, "val_loss": 1.1948, "val_M1": 0.7646}
+11-19 16:55:10 r18_frozen {"epoch": 9, "train_loss": 1.0338, "val_loss": 1.0207, "val_M1": 0.7798}
+11-19 16:55:18 r18_frozen {"epoch": 10, "train_loss": 1.0133, "val_loss": 1.0027, "val_M1": 0.7904}
+11-19 16:55:27 r18_frozen {"epoch": 11, "train_loss": 1.0066, "val_loss": 1.0287, "val_M1": 0.7876}
+11-19 16:55:35 r18_frozen {"epoch": 12, "train_loss": 0.998, "val_loss": 1.0225, "val_M1": 0.7863}
+11-19 16:55:35 r18_frozen done best_epoch 10 fold-0 M1 0.7634
+11-19 16:59:22 feat 500/21166 2.39 cases/s
+11-19 17:02:49 feat 1000/21166 2.40 cases/s

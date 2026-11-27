@@ -1,0 +1,58 @@
+{
+ "stage": "dev",
+ "C": 0.003,
+ "oof_main": 0.9068482040701417,
+ "bases_old": {
+  "S5gbm": {
+   "grid": {
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "max_iter": 300
+   },
+   "oof_macro": 0.6816144851967859
+  },
+  "M5lr": {
+   "C": 0.0001,
+   "oof_macro": 0.7340589509792642
+  },
+  "MIL": {
+   "hp": {
+    "wd": 0.1,
+    "ep": 10
+   },
+   "oof_macro": 0.7121472800953675
+  }
+ },
+ "bases_new": {
+  "S5gbm": {
+   "grid": {
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "max_iter": 600
+   },
+   "oof_macro": 0.7036522938755404
+  },
+  "M5lr": {
+   "C": 0.0001,
+   "oof_macro": 0.7442781068462981
+  },
+  "MIL": {
+   "hp": {
+    "wd": 0.1,
+    "ep": 10
+   },
+   "oof_macro": 0.7222107830213207
+  }
+ },
+ "tags": [
+  "d913_c5",
+  "det5v2_c5"
+ ],
+ "md5": [
+  "331a0e29fcfc3805fc76d84704e6cd57",
+  "ade2fdbf5cec5552c06d8d4dabd4f13a"
+ ],
+ "r4": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R4",
+ "dry": false,
+ "n": 2384
+}

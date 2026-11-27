@@ -1,0 +1,1 @@
+499817 | f0_gated_topk | normal | NVIDIA H100 80GB HBM3 x1 | 405s | gpu_h 0.113 | NT 2.8 | util all 92.9% (n=14) ; util after load 100.0% (n=13) | rc=0

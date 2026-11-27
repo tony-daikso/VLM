@@ -1,0 +1,163 @@
+{
+ "exp": "E2",
+ "agg": "sel",
+ "std": "unit",
+ "name": "E2__sel__stdunit",
+ "candidates": [
+  "E2__mean__stdunit",
+  "E2__max__stdunit"
+ ],
+ "choice": {
+  "medical_material": {
+   "run": "E2__max__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.8789696582399459,
+    "E2__max__stdunit": 0.8973497690764402
+   }
+  },
+  "arterial_wall_calcification": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.9282086786284389,
+    "E2__max__stdunit": 0.9268194336870116
+   }
+  },
+  "cardiomegaly": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.952601535410149,
+    "E2__max__stdunit": 0.9527077299292128
+   }
+  },
+  "pericardial_effusion": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.8869241248440487,
+    "E2__max__stdunit": 0.8874314760233931
+   }
+  },
+  "coronary_artery_wall_calcification": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.9034714815009045,
+    "E2__max__stdunit": 0.903611433118159
+   }
+  },
+  "hiatal_hernia": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.8251755880797561,
+    "E2__max__stdunit": 0.8175315965646708
+   }
+  },
+  "lymphadenopathy": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.8600734642682939,
+    "E2__max__stdunit": 0.8496774356575068
+   }
+  },
+  "emphysema": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.7710835864500712,
+    "E2__max__stdunit": 0.7628755366001542
+   }
+  },
+  "atelectasis": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.7598906267673319,
+    "E2__max__stdunit": 0.7545452395966753
+   }
+  },
+  "lung_nodule": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.6556190268633176,
+    "E2__max__stdunit": 0.6398810126823179
+   }
+  },
+  "lung_opacity": {
+   "run": "E2__max__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.7991905095575733,
+    "E2__max__stdunit": 0.8120698430555721
+   }
+  },
+  "pulmonary_fibrotic_sequela": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.691078521799355,
+    "E2__max__stdunit": 0.675378187814461
+   }
+  },
+  "pleural_effusion": {
+   "run": "E2__max__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.9801553408096683,
+    "E2__max__stdunit": 0.981660061514288
+   }
+  },
+  "mosaic_attenuation_pattern": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.855706568982847,
+    "E2__max__stdunit": 0.848322498954389
+   }
+  },
+  "peribronchial_thickening": {
+   "run": "E2__mean__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.7533655963558717,
+    "E2__max__stdunit": 0.744957552828142
+   }
+  },
+  "consolidation": {
+   "run": "E2__max__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.8284654872202333,
+    "E2__max__stdunit": 0.8522806875184926
+   }
+  },
+  "bronchiectasis": {
+   "run": "E2__max__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.7314144250276694,
+    "E2__max__stdunit": 0.7364830862881357
+   }
+  },
+  "interlobular_septal_thickening": {
+   "run": "E2__max__stdunit",
+   "oof": {
+    "E2__mean__stdunit": 0.8287670316334574,
+    "E2__max__stdunit": 0.8353863548736192
+   }
+  }
+ },
+ "chosen": {
+  "medical_material": "max",
+  "arterial_wall_calcification": "mean",
+  "cardiomegaly": "mean",
+  "pericardial_effusion": "mean",
+  "coronary_artery_wall_calcification": "mean",
+  "hiatal_hernia": "mean",
+  "lymphadenopathy": "mean",
+  "emphysema": "mean",
+  "atelectasis": "mean",
+  "lung_nodule": "mean",
+  "lung_opacity": "max",
+  "pulmonary_fibrotic_sequela": "mean",
+  "pleural_effusion": "max",
+  "mosaic_attenuation_pattern": "mean",
+  "peribronchial_thickening": "mean",
+  "consolidation": "max",
+  "bronchiectasis": "max",
+  "interlobular_septal_thickening": "max"
+ },
+ "models": "per finding: model_full.pt / model_folds.pt of the chosen run (column of that finding)",
+ "caveat": "per-finding choice mean vs MIL max (findings with >= 2 units) on the same OOF (mild optimism)",
+ "oof_macro": 0.8310238112376075,
+ "dev_macro": 0.8279587249772119,
+ "sec": 3612
+}

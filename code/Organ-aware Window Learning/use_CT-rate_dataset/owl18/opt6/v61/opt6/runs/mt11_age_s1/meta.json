@@ -1,0 +1,59 @@
+{
+ "name": "mt11_age_s1",
+ "tasks": [
+  "lung_nodule",
+  "pulmonary_fibrotic_sequela",
+  "atelectasis",
+  "bronchiectasis",
+  "peribronchial_thickening",
+  "emphysema",
+  "lung_opacity",
+  "consolidation",
+  "interlobular_septal_thickening",
+  "mosaic_attenuation_pattern",
+  "pleural_effusion"
+ ],
+ "head": "mt",
+ "w": "age",
+ "std": "unit",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "hid": 128,
+ "wd": 0.001,
+ "epochs": 4,
+ "lr": 0.001,
+ "selection": "train 5-fold OOF AUROC (original labels), mean over tasks",
+ "oof_auroc": {
+  "lung_nodule": 0.6406471133232117,
+  "pulmonary_fibrotic_sequela": 0.6565148234367371,
+  "atelectasis": 0.7091984748840332,
+  "bronchiectasis": 0.7108917832374573,
+  "peribronchial_thickening": 0.7089612483978271,
+  "emphysema": 0.7201470136642456,
+  "lung_opacity": 0.7736009359359741,
+  "consolidation": 0.825451672077179,
+  "interlobular_septal_thickening": 0.7901305556297302,
+  "mosaic_attenuation_pattern": 0.8236558437347412,
+  "pleural_effusion": 0.9747315049171448
+ },
+ "oof_age_matched": {
+  "lung_nodule": 0.628806850320173,
+  "pulmonary_fibrotic_sequela": 0.6521910365455514,
+  "atelectasis": 0.6682546153138956,
+  "bronchiectasis": 0.7084253572798885,
+  "peribronchial_thickening": 0.6969031561925474,
+  "emphysema": 0.698103540969626,
+  "lung_opacity": 0.7682951304800695,
+  "consolidation": 0.8191064840316051,
+  "interlobular_septal_thickening": 0.7838202018488678,
+  "mosaic_attenuation_pattern": 0.7950998586362568,
+  "pleural_effusion": 0.9677868453400547
+ },
+ "note": "weights / label rules change the TRAINING loss only; OOF AUROC uses the original v6 labels; dev not evaluated here",
+ "sec": 373
+}

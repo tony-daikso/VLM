@@ -1,0 +1,14 @@
+{
+ "set": "quant_all",
+ "kind": "hgb",
+ "dim": 794,
+ "n_keep_all": 794,
+ "n_train_all": 21406,
+ "oof_auc_all_allrows": 0.8440985400743511,
+ "oof_auc_all_op": 0.7291299296868069,
+ "n_keep_op": 793,
+ "n_train_op": 8808,
+ "oof_auc_op_allrows": 0.8229693615003,
+ "oof_auc_op_op": 0.7256887452064787,
+ "sec": 62
+}

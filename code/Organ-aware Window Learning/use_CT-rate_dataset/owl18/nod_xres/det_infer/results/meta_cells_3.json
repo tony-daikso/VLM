@@ -1,0 +1,56 @@
+{
+ "格3_noR4": {
+  "det": "det5v2",
+  "test_input": "thin",
+  "C": 0.003,
+  "oof_main_internal": 0.9122603075794844,
+  "bases": {
+   "S5gbm": {
+    "grid": {
+     "max_depth": 4,
+     "learning_rate": 0.03,
+     "max_iter": 600
+    },
+    "oof_macro": 0.7250030553894108
+   },
+   "M5lr": {
+    "C": 0.0001,
+    "oof_macro": 0.7592913567614593
+   },
+   "MIL": {
+    "hp": {
+     "wd": 0.1,
+     "ep": 10
+    },
+    "oof_macro": 0.740336265907375
+   }
+  }
+ },
+ "格3_R4": {
+  "det": "det5v2",
+  "test_input": "thin",
+  "C": 0.003,
+  "oof_main_internal": 0.915505617798497,
+  "bases": {
+   "S5gbm": {
+    "grid": {
+     "max_depth": 4,
+     "learning_rate": 0.03,
+     "max_iter": 600
+    },
+    "oof_macro": 0.7250030553894108
+   },
+   "M5lr": {
+    "C": 0.0001,
+    "oof_macro": 0.7592913567614593
+   },
+   "MIL": {
+    "hp": {
+     "wd": 0.1,
+     "ep": 10
+    },
+    "oof_macro": 0.740336265907375
+   }
+  }
+ }
+}

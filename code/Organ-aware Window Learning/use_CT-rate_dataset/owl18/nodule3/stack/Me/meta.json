@@ -1,0 +1,21 @@
+{
+ "set": "Me",
+ "blocks": "emb_mix",
+ "n_feat": 4,
+ "C_A": 0.03,
+ "C_B": 1.0,
+ "C_soft": 1.0,
+ "oof_A": 0.6946783062050756,
+ "oof_B": 0.7314340660358892,
+ "oof_cum_ovr": 0.6830339520243737,
+ "oof_soft_ovr": 0.6831173907019984,
+ "oof_soft_A": 0.6954821806932346,
+ "oof_soft_B": 0.7309451621188378,
+ "sec": 60,
+ "features": [
+  "lin_mr_cum:A",
+  "lin_mr_cum:B",
+  "lin_mr_soft:ge1",
+  "lin_mr_soft:ge2"
+ ]
+}

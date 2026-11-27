@@ -1,0 +1,56 @@
+{
+ "tag": "same5mm_train",
+ "time": "2026-11-19 19:26",
+ "case_info": {
+  "case_file": "/media/daikso/Tony/CT-rate/owl18/pbt_wall5/measure/compare/cases_same.txt",
+  "n_listed": 2699,
+  "n_test_dropped": 0,
+  "n_in_master": 2699
+ },
+ "sets": [
+  "train"
+ ],
+ "nboot": 1000,
+ "label": "v3 y3_L1",
+ "baseline": "H_B_p",
+ "verdict": {
+  "gates_thresholds": {
+   "G1_dAUC": 0.01,
+   "G1_dProxy": 0.015,
+   "G2_dProxy": 0.005,
+   "G3_dAUC": 0.02,
+   "STOP_dAUC": 0.005,
+   "D1_dProxy": 0.01,
+   "S0_prior_dProxy": 0.005,
+   "MIN_POS": 30,
+   "MIN_NEG": 30,
+   "SMALL_POS": 100
+  },
+  "primary": {
+   "measure": [
+    "量測5mm（全部特徵）+HB",
+    "registry primary"
+   ],
+   "a1": [
+    null,
+    null
+   ],
+   "s0": [
+    null,
+    null
+   ]
+  },
+  "measure": {
+   "route": "量測5mm（全部特徵）+HB",
+   "G1式過閘": false,
+   "G3": true,
+   "n確定": 700,
+   "ΔAUROC": -0.0007516483516483152,
+   "Δproxy": -0.002752750473094978
+  },
+  "D1_決策": "未判定：A1 尚無可比較的輸出（量測目前 沒過閘）"
+ },
+ "n_train": 2699,
+ "test_locked": "never read",
+ "dev_used": false
+}

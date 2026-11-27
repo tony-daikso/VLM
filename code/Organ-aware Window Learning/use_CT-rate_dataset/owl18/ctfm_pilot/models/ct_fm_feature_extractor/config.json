@@ -1,0 +1,12 @@
+{
+  "blocks_down": [
+    1,
+    2,
+    2,
+    4,
+    4
+  ],
+  "in_channels": 1,
+  "init_filters": 32,
+  "spatial_dims": 3
+}

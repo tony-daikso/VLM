@@ -1,0 +1,15 @@
+{
+"/media/daikso/Tony/CT-rate/owl18": 4,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/features": 2,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/features/masks": 23868,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/features/radar": 23868,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/lin_gate": 2,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/logs": 6,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/mlp_gate": 2,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/organ_attn": 2,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/shared_mlp": 2,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm/xgb": 2,
+"/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/data5mm": 4,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/E_R4/tables": 2,
+"/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/shared": 1
+}

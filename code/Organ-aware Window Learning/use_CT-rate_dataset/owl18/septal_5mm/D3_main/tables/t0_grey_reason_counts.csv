@@ -1,0 +1,3 @@
+split,gr_diffuse_opacity,gr_edema_hf,gr_covid_viral,gr_interstitial_reticular,gr_ild_honeycomb,gr_lymphangitic,gr_missed_kw,grey_n,only_missed_kw
+train,1104,71,3523,244,145,9,5,4155,3
+dev,131,13,390,33,17,1,1,473,1

@@ -1,0 +1,11 @@
+模型,OOF AUROC,dev AUROC,OOF 年齡配對
+radar:lin_gate,0.8483,0.8616,0.8134
+radar:mlp_gate,0.8510,0.8647,0.8172
+radar:shared_mlp,0.8517,0.8587,0.8183
+radar:organ_attn,0.8479,0.8602,0.8124
+radar:xgb,0.8443,0.8562,0.8074
+owl:E2__sel__stdunit,0.8354,0.8384,0.7965
+owl:E3_late__sel__stdunit,0.8334,0.8395,0.7931
+owl:E0__sel__stdunit,0.8296,0.8356,0.7888
+stack_radar5_owl3 5 mm,0.8643,0.8708,0.8337
+opt6 final 5 mm（校準）,0.8643,0.8708,0.8337

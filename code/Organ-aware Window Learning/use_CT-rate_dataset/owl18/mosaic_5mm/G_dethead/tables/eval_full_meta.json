@@ -1,0 +1,21 @@
+{
+ "tag": "full",
+ "rows": "full",
+ "n": 23868,
+ "n_train_lab": 21438,
+ "n_dev_lab": 2378,
+ "groups": {
+  "G_ves": 47,
+  "G_aw": 12,
+  "G_cpl": 65,
+  "G_R2": 8,
+  "G_all": 132,
+  "G_det": 124
+ },
+ "base": "s5",
+ "nboot": 1000,
+ "feat": "work/feat_d117_pilot_ct.jsonl,work/feat_d117_pilot_sparkhost.jsonl,work/feat_d117_full_rest.jsonl",
+ "bfeat": "",
+ "missing_feat_rows": 0,
+ "sec": 2878
+}

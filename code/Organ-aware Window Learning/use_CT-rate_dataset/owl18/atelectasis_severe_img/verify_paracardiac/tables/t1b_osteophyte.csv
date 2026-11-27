@@ -1,0 +1,11 @@
+split,組,骨刺字眼例數
+train,G1a,1
+train,G1b,7
+train,G2,8
+train,G3,1
+train,全部嚴重（含積液）,18
+dev,G1a,0
+dev,G1b,0
+dev,G2,2
+dev,G3,0
+dev,全部嚴重（含積液）,2

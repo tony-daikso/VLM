@@ -1,0 +1,12 @@
+{
+ "preset": "orig",
+ "radar_root": "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models",
+ "owl_root": "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/owl_probe/full/runs",
+ "opt6_runs": "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/opt6/runs",
+ "emb_runs": "/media/daikso/Tony/CT-rate/owl18/nodule3/emb/runs",
+ "radar_h5": "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/data/ctrate_radar.h5",
+ "out": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out_repro",
+ "arms": "A,B",
+ "pca_cache": "/media/daikso/Tony/CT-rate/owl18/fibrosis_3class/work/owl_pca640.npy",
+ "r2_dir": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out_repro/R2"
+}

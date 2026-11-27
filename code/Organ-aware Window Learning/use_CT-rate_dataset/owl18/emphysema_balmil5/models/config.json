@@ -1,0 +1,118 @@
+{
+ "task": "CT-RATE 肺氣腫 OFFICIAL 5 mm model (v2, 2026-11-27) = D0 + 平衡抽樣 MIL",
+ "official_since": "2026-11-27",
+ "decision": "user approved 2026-11-27: replace official D0 (F_D_nk, 2026-11-24) with D0 + balanced-sampling attention MIL stack",
+ "five_mm_only": "D0 = s5 + 5 mm lung-density quant (emphysema_5mm/final); MIL patches from all5mm vol5 + 5 mm TS mask (lineage asserted in e_cohort.py)",
+ "model": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/models/D0_plus_MIL_refit_full_train.joblib",
+ "model_md5": "5fe8190a24d74722f28d36980d5a849e",
+ "stacker": "StandardScaler + LogisticRegression(C=1, max_iter=1000) on [logit(D0 prob), MIL logit]; fit on all train rows (train OOF base scores)",
+ "raw_space_linear": {
+  "coef_lbest": 0.7928973591297482,
+  "coef_mil": 0.4926072507644595,
+  "intercept": -0.2172484794687628
+ },
+ "train_rows": 21440,
+ "d0_model": "/media/daikso/Tony/CT-rate/owl18/emphysema_5mm/final/models/emph5_official.joblib",
+ "d0_model_md5": "dd176e2a424aadaecc292f8d8ccc9149",
+ "d0_config": "/media/daikso/Tony/CT-rate/owl18/emphysema_5mm/final/final_config.json",
+ "mil_final_weights": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/runs/full/final.pt",
+ "mil_final_md5": "cc4e7f222fbf0e9725e453dcff8825c4",
+ "mil_config": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/runs/full/config_final.json",
+ "mil_fold_weights": {
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/runs/full/fold0.pt": "22add75b9613a36fe492c4d79da4b789",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/runs/full/fold1.pt": "0bac0a59aabf6f624a50702c01d09b84",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/runs/full/fold2.pt": "6091811fad759fae1dfddddbb1129850",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/runs/full/fold3.pt": "3da6831e84953f7d8901fef14ae668be",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/runs/full/fold4.pt": "8b13b9a754e50a8946d7825d8df90752"
+ },
+ "mil_code": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/src/e_train.py",
+ "fallback_no_mil": "scan without 5 mm MIL patches -> D0 official_D0 prob",
+ "fallback_rows": {
+  "train": 1,
+  "dev": 0
+ },
+ "repro_check_vs_I3_scores": {
+  "train_oof": {
+   "n": 21440,
+   "max_abs_diff": 1.2434497875801753e-14
+  },
+  "dev": {
+   "n": 2381,
+   "max_abs_diff": 0.0
+  }
+ },
+ "reload_max_abs_diff_dev": 0.0,
+ "raw_linear_max_abs_diff_dev": 1.7763568394002505e-15,
+ "auroc": {
+  "train_oof": {
+   "D0": 0.8132462777657125,
+   "D0_plus_MIL": 0.8255322633165273,
+   "n_pos": 4157,
+   "n_neg": 17284
+  },
+  "dev": {
+   "D0": 0.8090491456664489,
+   "D0_plus_MIL": 0.8246069979716024,
+   "n_pos": 493,
+   "n_neg": 1888
+  }
+ },
+ "i3_metrics": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/scores/metrics_full.csv",
+ "scores": {
+  "18class_train_oof": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/official/18class_with_emph_D0_plus_MIL_train_oof.csv",
+  "18class_dev": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/official/18class_with_emph_D0_plus_MIL_dev.csv",
+  "macro18": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/official/macro18_D0_plus_MIL_20261127.csv",
+  "emph_train_oof_stack": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/scores/full_train_oof.csv",
+  "emph_dev_stack": "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/scores/full_dev.csv"
+ },
+ "macro18": [
+  {
+   "split": "train 5-fold OOF",
+   "疾病": "18 類 macro",
+   "key": "macro",
+   "n 陽": NaN,
+   "AUROC 原 s5": 0.8569732838600277,
+   "AUROC D0 (前一版官方)": 0.8580491610568926,
+   "AUROC D0+MIL (新官方)": 0.8587317134900548,
+   "Δ 新 vs D0": 0.0006825524331622868,
+   "新 CI": "[0.8569, 0.8606]",
+   "Δ 新 vs D0 CI": "[+0.0005, +0.0008]",
+   "Δ 新 vs s5 CI": "[+0.0015, +0.0020]",
+   "Δ 肺氣腫 新 vs D0 CI": "[+0.0097, +0.0148]"
+  },
+  {
+   "split": "dev",
+   "疾病": "18 類 macro",
+   "key": "macro",
+   "n 陽": NaN,
+   "AUROC 原 s5": 0.8546416457185703,
+   "AUROC D0 (前一版官方)": 0.855949265006301,
+   "AUROC D0+MIL (新官方)": 0.8568136199777849,
+   "Δ 新 vs D0": 0.0008643549714839605,
+   "新 CI": "[0.8509, 0.8621]",
+   "Δ 新 vs D0 CI": "[+0.0005, +0.0012]",
+   "Δ 新 vs s5 CI": "[+0.0015, +0.0029]",
+   "Δ 肺氣腫 新 vs D0 CI": "[+0.0089, +0.0224]"
+  }
+ ],
+ "previous_official": {
+  "name": "D0 F_D_nk (2026-11-24)",
+  "model": "/media/daikso/Tony/CT-rate/owl18/emphysema_5mm/final/models/emph5_official.joblib",
+  "config": "/media/daikso/Tony/CT-rate/owl18/emphysema_5mm/final/final_config.json",
+  "status": "前一版 (superseded 2026-11-27); kept, not deleted; still used as the D0 input of v2"
+ },
+ "test_locked_opened": false,
+ "official_valid_opened": false,
+ "opened_dirs": [
+  "/media/daikso/Tony/CT-rate/owl18",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_5mm/final/models",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_5mm/final/scores",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/models",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/official",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/runs/full",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/scores",
+  "/media/daikso/Tony/CT-rate/owl18/emphysema_balmil5/work",
+  "/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/final"
+ ],
+ "sklearn": "1.9.1"
+}

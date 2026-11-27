@@ -1,0 +1,5 @@
+﻿group,A,B,C,D
+median_dev,0,4,0,1
+median_train,0,4,0,1
+top_dev,1,5,4,0
+top_train,6,25,7,2

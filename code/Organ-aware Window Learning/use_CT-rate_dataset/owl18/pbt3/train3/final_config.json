@@ -1,0 +1,172 @@
+{
+ "best_score_id": "H_B_p",
+ "label": "重訓 OWL head＋stacker・B",
+ "level": "H",
+ "variant": "B",
+ "stacker": "/media/daikso/Tony/CT-rate/owl18/pbt3/train3/models/stacker_H_B.pkl",
+ "inputs": [
+  "radar:lin_gate",
+  "radar:mlp_gate",
+  "radar:shared_mlp",
+  "radar:organ_attn",
+  "radar:xgb",
+  "owl:E2__sel__stdunit",
+  "owl:E3_late__sel__stdunit",
+  "owl:E0__sel__stdunit",
+  "ens3_mt11age_B:logit",
+  "pbtlin_B:logit"
+ ],
+ "input_dirs": [
+  "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models/lin_gate",
+  "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models/mlp_gate",
+  "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models/shared_mlp",
+  "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models/organ_attn",
+  "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models/xgb",
+  "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/owl_probe/full/runs/E2__sel__stdunit",
+  "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/owl_probe/full/runs/E3_late__sel__stdunit",
+  "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/owl_probe/full/runs/E0__sel__stdunit",
+  "/media/daikso/Tony/CT-rate/owl18/pbt3/train3/models/heads/mt11age_B_s0",
+  "/media/daikso/Tony/CT-rate/owl18/pbt3/train3/models/heads/mt11age_B_s1",
+  "/media/daikso/Tony/CT-rate/owl18/pbt3/train3/models/heads/mt11age_B_s2",
+  "/media/daikso/Tony/CT-rate/owl18/pbt3/train3/models/heads/pbtlin_B"
+ ],
+ "score": "P(pos)",
+ "C": 1.0,
+ "label_file": "/media/daikso/Tony/CT-rate/owl18/pbt3/labels/pbt3_labels.csv",
+ "label_done": {
+  "version": "v3",
+  "time": "2026-11-18 16:31:27",
+  "file": "/media/daikso/Tony/CT-rate/owl18/pbt3/labels/pbt3_labels.csv",
+  "rules": "/media/daikso/Tony/CT-rate/owl18/pbt3/labels/rules.py",
+  "label_codes": {
+   "2": "確定",
+   "1": "可能",
+   "0": "陰性"
+  },
+  "primary": "y3_L1",
+  "variants": {
+   "y_L0": "original v6 binary (NaN = 3 uncertain)",
+   "y3_L1": "main",
+   "y3_L2": "L1 + unmentioned emphysema -> 1",
+   "y3_L3": "a/b as L1; unmentioned -> 1 if neg_comorbid 高-tier finding or centrilobular nodules (no mosaic/septal/emphysema)"
+  },
+  "counts": {
+   "train": {
+    "n": 21484,
+    "L0": {
+     "pos": 2603,
+     "neg": 18878,
+     "nan_uncertain": 3
+    },
+    "L1": {
+     "2": 2385,
+     "1": 4017,
+     "0": 15082
+    },
+    "L2": {
+     "2": 2385,
+     "1": 6331,
+     "0": 12768
+    },
+    "L3": {
+     "2": 2385,
+     "1": 2563,
+     "0": 16536
+    },
+    "mild_in_2": 781,
+    "clear_in_2": 1259
+   },
+   "dev": {
+    "n": 2384,
+    "L0": {
+     "pos": 299,
+     "neg": 2085,
+     "nan_uncertain": 0
+    },
+    "L1": {
+     "2": 275,
+     "1": 467,
+     "0": 1642
+    },
+    "L2": {
+     "2": 275,
+     "1": 751,
+     "0": 1358
+    },
+    "L3": {
+     "2": 275,
+     "1": 301,
+     "0": 1808
+    },
+    "mild_in_2": 85,
+    "clear_in_2": 157
+   }
+  },
+  "note": "audit fixes: (1) 確定 quote rule drops bare wall (5 train wall-irregularity/dilatation -> 可能); (2) centrilobular/centriacinar emphysema no longer counts as tib (27 train); (3) implicit_wording drops air-bronchogram/compression/mass sentences; (4) mucus excludes non-airway organs and possible tumour; (5) L3 secretion/mucus_plug/air_trap hits filtered (esophageal, tracheal-only, emphysema-aeration). L1 primary.",
+  "test_locked": "never read",
+  "history": [
+   {
+    "version": "v1",
+    "time": "2026-11-18 16:26:48",
+    "note": "first version; c_tib fixed to drop centrilobular/centriacinar emphysema; audit pending"
+   },
+   {
+    "version": "v2",
+    "time": "2026-11-18 16:28:29",
+    "note": "adds y3_L3 (neg_comorbid high tier + centrilobular nodules); L1/L2 unchanged from v1; audit pending"
+   }
+  ]
+ },
+ "selection": "train OOF: 主 AUROC + 防捷徑指標（eval_existing 定義：肺病數配對、年齡+肺病數配對、proxy 十分位層內、單純確定 spec.80 敏感度）; H_B 在 OOF 主 AUROC 與三項配對/層內指標皆最高，且 Δ 的配對 bootstrap CI 不跨 0",
+ "oof_m1": 0.83239089622433,
+ "dev_m1": 0.8209921381906765,
+ "protocol": "train 5-fold OOF (split.csv) selection; dev evaluated once (work/final.done); test_locked never read",
+ "inference": "compute the frozen inputs (8 stack_radar5_owl3 bases [+ variant heads in models/heads/]) -> stacker full_model.predict_proba",
+ "anti_shortcut_oof_vs_label_only": {
+  "AUROC": [
+   0.8279,
+   0.8324,
+   "+.0045 [+.0028,+.0062]"
+  ],
+  "肺病數配對": [
+   0.7196,
+   0.7249,
+   "+.0053 [+.0020,+.0086]"
+  ],
+  "年齡+肺病數配對": [
+   0.731,
+   0.7339,
+   "+.0029"
+  ],
+  "proxy十分位層內": [
+   0.6376,
+   0.6499,
+   "+.0122 [+.0070,+.0177]"
+  ],
+  "spec80_單純確定敏感度(n=63)": [
+   0.222,
+   0.206,
+   "-1 例"
+  ]
+ },
+ "label_version_used": "v3 (all heads, stackers and evaluations)",
+ "weights": {
+  "stacker": "/media/daikso/Tony/CT-rate/owl18/pbt3/train3/models/stacker_H_B.pkl",
+  "heads": [
+   "/media/daikso/Tony/CT-rate/owl18/pbt3/train3/models/heads/mt11age_B_s0",
+   "/media/daikso/Tony/CT-rate/owl18/pbt3/train3/models/heads/mt11age_B_s1",
+   "/media/daikso/Tony/CT-rate/owl18/pbt3/train3/models/heads/mt11age_B_s2",
+   "/media/daikso/Tony/CT-rate/owl18/pbt3/train3/models/heads/pbtlin_B"
+  ],
+  "frozen_bases": [
+   "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models/lin_gate",
+   "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models/mlp_gate",
+   "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models/shared_mlp",
+   "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models/organ_attn",
+   "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/radar_models/xgb",
+   "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/owl_probe/full/runs/E2__sel__stdunit",
+   "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/owl_probe/full/runs/E3_late__sel__stdunit",
+   "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/ctrate_owl18/owl_probe/full/runs/E0__sel__stdunit"
+  ]
+ }
+}

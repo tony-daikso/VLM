@@ -1,0 +1,44 @@
+,count
+minimal[mild_i],1136
+mild[mild_i],651
+diffuse[sev_e],489
+widespread[sev_e],27
+significant[sev_i],27
+prominent[sev_i],23
+mildly[mild_i],14
+slight[mild_i],14
+small[bulla_desc],13
+advanced[sev_i],12
+extensive[sev_e],10
+occasional[mild_e],7
+small[mild_e],6
+large[bulla_desc],6
+occasionally[mild_e],6
+in places[mild_e],6
+focal[mild_e],5
+millimetric[bulla_desc],5
+few[bulla_desc],5
+in places[bulla_desc],4
+few[mild_e],4
+marked[sev_i],4
+locally[mild_e],4
+millimetric[mild_e],3
+milimal[mild_i],2
+diffuse[bulla_desc],2
+minial[mild_i],2
+prominent[bulla_desc],2
+minor[mild_i],2
+severe[sev_i],2
+large[sev_e],2
+widespread[bulla_desc],1
+wide[bulla_desc],1
+localized[bulla_desc],1
+in a focal area[mild_e],1
+general[sev_e],1
+markedly[sev_i],1
+small[mild_i],1
+giant[bulla_desc],1
+occasional[bulla_desc],1
+subtle[mild_i],1
+intense[sev_i],1
+dense[sev_i],1

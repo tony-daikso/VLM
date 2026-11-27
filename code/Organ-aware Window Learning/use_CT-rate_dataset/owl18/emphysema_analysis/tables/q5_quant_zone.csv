@@ -1,0 +1,11 @@
+資料,特徵,只寫上葉 n,只寫下葉 n,AUROC（上葉字眼 對 下葉字眼）
+train,x_up_minus_low_laa950,240,28.0,0.6336309523809524
+train,x_upper_minus_lower_laa950,240,28.0,0.5976190476190476
+train,x_up_minus_low_p15,240,28.0,0.6016369047619048
+train,x_up_minus_low_mean,240,28.0,0.5278273809523809
+train,x_up_minus_low_laa950：只寫上葉陽性 對 全部陰性,240,,0.6086624269563008
+dev,x_up_minus_low_laa950,33,4.0,0.6742424242424242
+dev,x_upper_minus_lower_laa950,33,4.0,0.5075757575757576
+dev,x_up_minus_low_p15,33,4.0,0.5681818181818182
+dev,x_up_minus_low_mean,33,4.0,0.553030303030303
+dev,x_up_minus_low_laa950：只寫上葉陽性 對 全部陰性,33,,0.5995038100301259

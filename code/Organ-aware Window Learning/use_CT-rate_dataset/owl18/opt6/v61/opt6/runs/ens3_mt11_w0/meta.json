@@ -1,0 +1,35 @@
+{
+ "name": "ens3_mt11_w0",
+ "tasks": [
+  "lung_nodule",
+  "pulmonary_fibrotic_sequela",
+  "atelectasis",
+  "bronchiectasis",
+  "peribronchial_thickening",
+  "emphysema",
+  "lung_opacity",
+  "consolidation",
+  "interlobular_septal_thickening",
+  "mosaic_attenuation_pattern",
+  "pleural_effusion"
+ ],
+ "ensemble_of": [
+  "mt11_w0",
+  "mt11_w0_s1",
+  "mt11_w0_s2"
+ ],
+ "models": "see member runs' model_folds.pt / model_full.pt",
+ "oof_auroc": {
+  "lung_nodule": 0.6623407212482133,
+  "pulmonary_fibrotic_sequela": 0.6974459625708239,
+  "atelectasis": 0.7621680130474167,
+  "bronchiectasis": 0.745304933178719,
+  "peribronchial_thickening": 0.7545848208182455,
+  "emphysema": 0.7810182780727984,
+  "lung_opacity": 0.8128658314600351,
+  "consolidation": 0.8488240040233749,
+  "interlobular_septal_thickening": 0.8420704334181539,
+  "mosaic_attenuation_pattern": 0.8605794548171072,
+  "pleural_effusion": 0.9808720031694751
+ }
+}

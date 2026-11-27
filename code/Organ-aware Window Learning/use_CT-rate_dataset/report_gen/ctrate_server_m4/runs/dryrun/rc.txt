@@ -1,0 +1,4 @@
+s1 rc 0
+s2 rc 0
+infer rc 0
+done

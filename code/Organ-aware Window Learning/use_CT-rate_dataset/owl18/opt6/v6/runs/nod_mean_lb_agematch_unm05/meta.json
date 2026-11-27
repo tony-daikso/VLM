@@ -1,0 +1,28 @@
+{
+ "name": "nod_mean_lb_agematch_unm05",
+ "tasks": [
+  "lung_nodule"
+ ],
+ "head": "mean",
+ "w": "agematch+unm0.5",
+ "std": "unit",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "hid": 128,
+ "solver": "lbfgs (full-batch weighted logistic regression)",
+ "lam": 0.03,
+ "selection": "train 5-fold OOF AUROC (original labels) over L2 lam",
+ "oof_auroc": {
+  "lung_nodule": 0.645245373249054
+ },
+ "oof_age_matched": {
+  "lung_nodule": 0.6336673124615054
+ },
+ "note": "weights / label rules change the TRAINING loss only; OOF AUROC uses the original v6 labels; dev not evaluated here",
+ "sec": 92
+}

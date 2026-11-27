@@ -1,0 +1,43 @@
+{
+ "lung_nodule": {
+  "extras": [
+   "ens3_mt11_w0"
+  ],
+  "cross": false
+ },
+ "pulmonary_fibrotic_sequela": {
+  "extras": [
+   "ens8_mt_age",
+   "mt6_rules",
+   "fs_meanr2_w0"
+  ],
+  "cross": true
+ },
+ "atelectasis": {
+  "extras": [
+   "ens5_mt6_w0",
+   "at_max_w0"
+  ],
+  "cross": true
+ },
+ "bronchiectasis": {
+  "extras": [
+   "ens5_mt6_age",
+   "bx_mean_lb_agematch_focal",
+   "bx_mean_lb_agematch"
+  ],
+  "cross": false
+ },
+ "peribronchial_thickening": {
+  "extras": [
+   "ens3_mt11_age"
+  ],
+  "cross": false
+ },
+ "emphysema": {
+  "extras": [
+   "ens8_mt_w0"
+  ],
+  "cross": false
+ }
+}

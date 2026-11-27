@@ -1,0 +1,11 @@
+{
+ "candidates": 15285,
+ "train": 2400,
+ "monitor": 100,
+ "qc": 150,
+ "train_be": 418,
+ "train_pbt": 481,
+ "qc_be": 50,
+ "pilot": 3567,
+ "rule": "train split only; patients disjoint from pilot, dev, test_locked, exclude; 1 vol/patient; chest; 5 mm mask present"
+}

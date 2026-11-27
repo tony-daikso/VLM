@@ -1,0 +1,43 @@
+{
+ "best_spec": "ed_s5+密度+異質性+年齡性別",
+ "selection_rule": "highest train 5-fold OOF age(+-2 y)+lung volume(+-150 mL) matched AUROC among a-e",
+ "components": [
+  "dens",
+  "het",
+  "@agesex"
+ ],
+ "inputs": {
+  "s5": "/media/daikso/Tony/CT-rate/owl18/redo5mm/atelectasis/opt6_5mm/final (mosaic_attenuation_pattern; logit)",
+  "dens": "/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/C_existing_feats/work/F_dens.pkl (emphysema_5mm B_quant eq5_extract, 5 mm)",
+  "het": "/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/D_full_stack/work/feat_full_*.jsonl (mh5_extract.py G2+G4, 5 mm)",
+  "age/sex": "/media/daikso/Tony/CT-rate/owl18/mosaic_5mm/shared/lung5mm_table.csv (age, male, sex_missing; age NaN -> train median)"
+ },
+ "first_level": "HistGradientBoostingClassifier(max_iter=300, learning_rate=0.05, max_leaf_nodes=15, min_samples_leaf=50, l2_regularization=1.0, early_stopping=False, random_state=0); decision_function",
+ "stacker": "StandardScaler -> LogisticRegression(C=1.0); inputs [logit s5, f_*, (age, male, sex_missing)]; fitted on full-train OOF f (5 folds = split.csv fold)",
+ "refit": "first level fitted on all 21,432 labelled train rows; stacker fitted on their OOF f",
+ "n_het": 106,
+ "n_dens": 249,
+ "sklearn": "1.9.1",
+ "lineage": {
+  "n_rows": 23868,
+  "img_z_5mm": 23868,
+  "mask_z_5mm": 23868,
+  "same_grid": 23868,
+  "img_in_all5mm_vol5": 23868,
+  "mask_5mm_ts": 23868,
+  "npz_sim_T5": 23008,
+  "nii_no_sim_record": 860,
+  "spark_rows": 21968,
+  "spark_mask_md5_equal_ct_all5mm": 21968,
+  "ct_mask_md5_equal_all5mm": 1900,
+  "sec_median": 1.03,
+  "sec_mean": 1.509979470420647,
+  "by_host_n": {
+   "spark": 13232,
+   "spark_relay": 8736,
+   "ctrate": 1900
+  },
+  "ALL_PASS": true
+ },
+ "usage": "b=joblib.load(...); f_c=b['first_level'][c].decision_function(X_c[cols]); sc,st,comps,a_med=b['stacker']; p=st.predict_proba(sc.transform(np.c_[logit(s5), f_..., (age,male,sexna)]))[:,1]"
+}

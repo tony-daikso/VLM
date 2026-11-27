@@ -1,0 +1,29 @@
+{
+ "name": "at_max_w0",
+ "tasks": [
+  "atelectasis"
+ ],
+ "head": "max",
+ "w": "w0",
+ "std": "unit",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "hid": 128,
+ "wd": 0.1,
+ "epochs": 20,
+ "lr": 0.001,
+ "selection": "train 5-fold OOF AUROC (original labels), mean over tasks",
+ "oof_auroc": {
+  "atelectasis": 0.7518215179443359
+ },
+ "oof_age_matched": {
+  "atelectasis": 0.6705394993944375
+ },
+ "note": "weights / label rules change the TRAINING loss only; OOF AUROC uses the original v6 labels; dev not evaluated here",
+ "sec": 164
+}

@@ -1,0 +1,37 @@
+{
+ "NOTE": "fake labels: no metric from this run is meaningful or reported",
+ "nboot": 200,
+ "bronchiectasis": {
+  "oof_seconds": 378.5731954574585,
+  "train rows": 17155,
+  "eval rows (with a score)": 17155,
+  "metric rows": 28,
+  "delta rows": 35,
+  "selected(fake)": "b",
+  "any NaN score": false,
+  "dev_seconds": 1.0335204601287842,
+  "dev metric rows": 21,
+  "dev delta rows": 14
+ },
+ "peribronchial_thickening": {
+  "oof_seconds": 173.5620415210724,
+  "train rows": 17152,
+  "eval rows (with a score)": 17152,
+  "metric rows": 16,
+  "delta rows": 20,
+  "selected(fake)": "c",
+  "any NaN score": false,
+  "dev_seconds": 0.9571435451507568,
+  "dev metric rows": 12,
+  "dev delta rows": 8
+ },
+ "reads": [
+  "/media/daikso/Tony/CT-rate/owl18/airway_5mm_restack/s0_5mm/oof_scores.csv",
+  "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/data5mm/labels_traindev.csv",
+  "/media/daikso/Tony/CT-rate/owl18/bronchiectasis_mil5/runs/full_c2/oof.csv",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_full/results/frozen_full.json",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_full/work/emb5_matrix.pkl",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_full/work/quant5_raw.pkl",
+  "/media/daikso/Tony/CT-rate/owl18/split.csv"
+ ]
+}

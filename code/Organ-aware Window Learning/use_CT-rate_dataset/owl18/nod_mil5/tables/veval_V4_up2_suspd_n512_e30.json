@@ -1,0 +1,147 @@
+{
+ "cfg": "V4_up2_suspd_n512_e30",
+ "args": {
+  "cfg": "V4_up2_suspd_n512_e30",
+  "epochs": 30,
+  "n_train": 512,
+  "bs": 4,
+  "lr": 0.0001,
+  "lr_head": 0.001,
+  "wd": 0.0001,
+  "drop": 0.25,
+  "seed": 0,
+  "threads": 6,
+  "chunk": 1024,
+  "max_cases": 0,
+  "up": 2,
+  "susp": "d",
+  "eval_every": 3,
+  "init_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "script": "nm_train2.py",
+  "hu": [
+   -1000.0,
+   400.0
+  ],
+  "ps": 64,
+  "stride": 32,
+  "lung_frac": 0.2
+ },
+ "best_epoch": 18,
+ "epochs": 30,
+ "train_loss_first3_last3": [
+  1.0988,
+  1.0189
+ ],
+ "train_loss_curve": [
+  1.117,
+  1.089,
+  1.09,
+  1.089,
+  1.08,
+  1.087,
+  1.094,
+  1.084,
+  1.074,
+  1.083,
+  1.065,
+  1.11,
+  1.099,
+  1.081,
+  1.093,
+  1.021,
+  1.1,
+  1.048,
+  1.066,
+  1.036,
+  1.009,
+  1.075,
+  1.003,
+  1.026,
+  1.049,
+  1.002,
+  0.994,
+  1.023,
+  1.006,
+  1.027
+ ],
+ "last": {
+  "確定vs明確否認": [
+   0.675,
+   0.589,
+   0.758
+  ],
+  "確定vs陰性": [
+   0.644,
+   0.577,
+   0.714
+  ],
+  "OvR陰性": [
+   0.617,
+   0.563,
+   0.673
+  ],
+  "OvR可能": [
+   0.584,
+   0.521,
+   0.644
+  ],
+  "OvR確定": [
+   0.604,
+   0.545,
+   0.666
+  ]
+ },
+ "attn_last_def": {
+  "cases": 85,
+  "nodule_in_bag": 0.965,
+  "top1": 0.024,
+  "chance_top1": 0.026,
+  "top10": 0.244,
+  "chance_top10": 0.22,
+  "mass_ratio_median": 1.08
+ },
+ "attn_last_deny_mass_ratio_median": 1.59,
+ "best": {
+  "確定vs明確否認": [
+   0.674,
+   0.589,
+   0.761
+  ],
+  "確定vs陰性": [
+   0.629,
+   0.564,
+   0.697
+  ],
+  "OvR陰性": [
+   0.601,
+   0.547,
+   0.656
+  ],
+  "OvR可能": [
+   0.568,
+   0.506,
+   0.627
+  ],
+  "OvR確定": [
+   0.61,
+   0.553,
+   0.67
+  ]
+ },
+ "attn_best_def": {
+  "cases": 85,
+  "nodule_in_bag": 0.965,
+  "top1": 0.024,
+  "chance_top1": 0.026,
+  "top10": 0.22,
+  "chance_top10": 0.22,
+  "mass_ratio_median": 1.05
+ },
+ "attn_best_deny_mass_ratio_median": 1.5,
+ "epoch_sec_mean": 111.7,
+ "img_per_s": 7346,
+ "val_sec_mean": 26.6,
+ "gpu_util_mean_all": 88.8,
+ "gpu_util_mean_active": 96.8,
+ "wall": "V4_up2_suspd_n512_e30 rc=0 sec=3939 gpu_util_mean=88.8% (n=788) end=2026-11-25 18:53:05"
+}

@@ -1,0 +1,24 @@
+{
+ "gate": {
+  "fake": {
+   "ft_oof_lung6": 0.7165,
+   "cond1_lung6_ge_737": false,
+   "q0ft_minus_q0_oof_macro": 0.0034,
+   "ci": [
+    0.0023,
+    0.0046
+   ],
+   "cond2": false,
+   "PASS": false
+  }
+ },
+ "n_train": 3000,
+ "n_dev": 500,
+ "missing": {
+  "train": 0,
+  "dev": 0
+ },
+ "runs": {
+  "fake": "smoke_runs/fake"
+ }
+}

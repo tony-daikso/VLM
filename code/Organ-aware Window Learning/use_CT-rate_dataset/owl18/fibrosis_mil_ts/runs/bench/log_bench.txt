@@ -1,0 +1,11 @@
+[     1.4s] encoder {"n_avgpool_even": 5, "mean": -199105.703125, "std": 13220217.0, "clip": [-1024.0, 100.0], "stem_w_absmax_orig": 1.9698646068572998, "stem_w_absmax_reparam": 1.0, "alpha": 11941.692698932982, "stem_norm_eps": 1426.0402451574932, "pad_value": -353.4585464857651, "reparam_rel_err_fp64": 3.391207501976583e-13, "epoch_ckpt": 175, "trainer": "nnUNetTrainer_D5FT", "n_params": 90296576}
+[     2.9s] loaded 2500 cases to CPU RAM in 1 s (13.3 GB)
+[     2.9s] fold 0: train 1605 inner-val 180 test(all fold-0) 517  class counts train [1120, 372, 113]
+[   178.6s] bench ep1 step 200/10000 loss~1.1196 0.869 s/step
+[   187.4s] BENCH train {"cfg": "8x64", "compile": 0, "freeze": 0, "s_per_step": 0.8272361969947815, "inst_per_s": 618.9284292201129, "est_epoch_s_fold0": 165.4472393989563, "mem_gb": 55.19811584}
+[   201.5s] BENCH predict(192 inst) {"pred_bags_per_s": 6.809304685268529, "pred_inst_per_s": 1307.3864995715576}
+[   201.5s] BENCH summary {"cfg": "8x64", "compile": 0, "freeze": 0, "s_per_step": 0.8272361969947815, "inst_per_s": 618.9284292201129, "est_epoch_s_fold0": 1419.537314043045, "mem_gb": 55.19811584, "pred_bags_per_s": 6.809304685268529, "pred_inst_per_s": 1307.3864995715576, "n_train_bags_fold0": 13730}
+[   363.8s] bench ep1 step 200/10000 loss~1.1235 0.806 s/step
+[   425.4s] BENCH train {"cfg": "8x64", "compile": 1, "freeze": 0, "s_per_step": 0.4718304738402367, "inst_per_s": 1085.1355060490748, "est_epoch_s_fold0": 94.36609476804733, "mem_gb": 42.374016}
+[   437.2s] BENCH predict(192 inst) {"pred_bags_per_s": 8.186384685065573, "pred_inst_per_s": 1571.78585953259}
+[   437.2s] BENCH summary {"cfg": "8x64", "compile": 1, "freeze": 0, "s_per_step": 0.4718304738402367, "inst_per_s": 1085.1355060490748, "est_epoch_s_fold0": 809.6610931098462, "mem_gb": 42.374016, "pred_bags_per_s": 8.186384685065573, "pred_inst_per_s": 1571.78585953259, "n_train_bags_fold0": 13730}

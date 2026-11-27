@@ -1,0 +1,83 @@
+{
+ "fus_name": "e1_int_a_ALL",
+ "blocks": {
+  "base_radar": [
+   "radar:lin_gate",
+   "radar:mlp_gate",
+   "radar:shared_mlp",
+   "radar:organ_attn",
+   "radar:xgb"
+  ],
+  "base_owl": [
+   "owl:E0",
+   "owl:E2",
+   "owl:E3_late"
+  ],
+  "cross_radar": [
+   "xr:medical_material",
+   "xr:arterial_wall_calcification",
+   "xr:cardiomegaly",
+   "xr:pericardial_effusion",
+   "xr:coronary_artery_wall_calcification",
+   "xr:hiatal_hernia",
+   "xr:lymphadenopathy",
+   "xr:emphysema",
+   "xr:atelectasis",
+   "xr:lung_nodule",
+   "xr:lung_opacity",
+   "xr:pulmonary_fibrotic_sequela",
+   "xr:pleural_effusion",
+   "xr:mosaic_attenuation_pattern",
+   "xr:peribronchial_thickening",
+   "xr:consolidation",
+   "xr:bronchiectasis"
+  ],
+  "cross8": [
+   "x8:medical_material",
+   "x8:arterial_wall_calcification",
+   "x8:cardiomegaly",
+   "x8:pericardial_effusion",
+   "x8:coronary_artery_wall_calcification",
+   "x8:hiatal_hernia",
+   "x8:lymphadenopathy",
+   "x8:emphysema",
+   "x8:atelectasis",
+   "x8:lung_nodule",
+   "x8:lung_opacity",
+   "x8:pulmonary_fibrotic_sequela",
+   "x8:pleural_effusion",
+   "x8:mosaic_attenuation_pattern",
+   "x8:peribronchial_thickening",
+   "x8:consolidation",
+   "x8:bronchiectasis"
+  ],
+  "opt6_radar": [
+   "opt6_radar:sep_rflat_lb_w0"
+  ],
+  "opt6_owl": [
+   "opt6_owl:mt11_age",
+   "opt6_owl:mt11_age_s1",
+   "opt6_owl:mt11_age_s2",
+   "opt6_owl:mt11_w0",
+   "opt6_owl:mt11_w0_s1",
+   "opt6_owl:mt11_w0_s2"
+  ],
+  "emb_radar": [
+   "emb_radar:A",
+   "emb_radar:B"
+  ],
+  "emb_owl": [
+   "emb_owl:A",
+   "emb_owl:B"
+  ],
+  "armC": [
+   "armC:lgn",
+   "armC:lpn"
+  ],
+  "fus": [
+   "fus:lgn",
+   "fus:lpn"
+  ]
+ },
+ "gfull_agree": "23784/23784; NaN 一致 True"
+}

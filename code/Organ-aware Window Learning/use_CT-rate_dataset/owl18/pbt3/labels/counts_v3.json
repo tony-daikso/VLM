@@ -1,0 +1,72 @@
+{
+ "version": "v3",
+ "time": "2026-11-18 16:31:27",
+ "file": "/media/daikso/Tony/CT-rate/owl18/pbt3/labels/pbt3_labels.csv",
+ "rules": "/media/daikso/Tony/CT-rate/owl18/pbt3/labels/rules.py",
+ "label_codes": {
+  "2": "確定",
+  "1": "可能",
+  "0": "陰性"
+ },
+ "primary": "y3_L1",
+ "variants": {
+  "y_L0": "original v6 binary (NaN = 3 uncertain)",
+  "y3_L1": "main",
+  "y3_L2": "L1 + unmentioned emphysema -> 1",
+  "y3_L3": "a/b as L1; unmentioned -> 1 if neg_comorbid 高-tier finding or centrilobular nodules (no mosaic/septal/emphysema)"
+ },
+ "counts": {
+  "train": {
+   "n": 21484,
+   "L0": {
+    "pos": 2603,
+    "neg": 18878,
+    "nan_uncertain": 3
+   },
+   "L1": {
+    "2": 2385,
+    "1": 4017,
+    "0": 15082
+   },
+   "L2": {
+    "2": 2385,
+    "1": 6331,
+    "0": 12768
+   },
+   "L3": {
+    "2": 2385,
+    "1": 2563,
+    "0": 16536
+   },
+   "mild_in_2": 781,
+   "clear_in_2": 1259
+  },
+  "dev": {
+   "n": 2384,
+   "L0": {
+    "pos": 299,
+    "neg": 2085,
+    "nan_uncertain": 0
+   },
+   "L1": {
+    "2": 275,
+    "1": 467,
+    "0": 1642
+   },
+   "L2": {
+    "2": 275,
+    "1": 751,
+    "0": 1358
+   },
+   "L3": {
+    "2": 275,
+    "1": 301,
+    "0": 1808
+   },
+   "mild_in_2": 85,
+   "clear_in_2": 157
+  }
+ },
+ "note": "audit fixes: (1) 確定 quote rule drops bare wall (5 train wall-irregularity/dilatation -> 可能); (2) centrilobular/centriacinar emphysema no longer counts as tib (27 train); (3) implicit_wording drops air-bronchogram/compression/mass sentences; (4) mucus excludes non-airway organs and possible tumour; (5) L3 secretion/mucus_plug/air_trap hits filtered (esophageal, tracheal-only, emphysema-aeration). L1 primary.",
+ "test_locked": "never read"
+}

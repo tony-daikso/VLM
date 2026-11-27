@@ -1,0 +1,110 @@
+{
+ "格2_noR4": {
+  "det": "d913",
+  "test_input": "5mm",
+  "C": 0.003,
+  "oof_main_internal": 0.8854633943088763,
+  "bases": {
+   "S5gbm": {
+    "grid": {
+     "max_depth": 3,
+     "learning_rate": 0.05,
+     "max_iter": 300
+    },
+    "oof_macro": 0.6816144851967859
+   },
+   "M5lr": {
+    "C": 0.0001,
+    "oof_macro": 0.7340589509792642
+   },
+   "MIL": {
+    "hp": {
+     "wd": 0.1,
+     "ep": 10
+    },
+    "oof_macro": 0.7121472800953675
+   }
+  }
+ },
+ "格2_R4": {
+  "det": "d913",
+  "test_input": "5mm",
+  "C": 0.003,
+  "oof_main_internal": 0.8916483851574162,
+  "bases": {
+   "S5gbm": {
+    "grid": {
+     "max_depth": 3,
+     "learning_rate": 0.05,
+     "max_iter": 300
+    },
+    "oof_macro": 0.6816144851967859
+   },
+   "M5lr": {
+    "C": 0.0001,
+    "oof_macro": 0.7340589509792642
+   },
+   "MIL": {
+    "hp": {
+     "wd": 0.1,
+     "ep": 10
+    },
+    "oof_macro": 0.7121472800953675
+   }
+  }
+ },
+ "格4_noR4": {
+  "det": "det5v2",
+  "test_input": "5mm",
+  "C": 0.003,
+  "oof_main_internal": 0.8976724449480843,
+  "bases": {
+   "S5gbm": {
+    "grid": {
+     "max_depth": 4,
+     "learning_rate": 0.03,
+     "max_iter": 600
+    },
+    "oof_macro": 0.7036522938755404
+   },
+   "M5lr": {
+    "C": 0.0001,
+    "oof_macro": 0.7442781068462981
+   },
+   "MIL": {
+    "hp": {
+     "wd": 0.1,
+     "ep": 10
+    },
+    "oof_macro": 0.7222107830213207
+   }
+  }
+ },
+ "格4_R4": {
+  "det": "det5v2",
+  "test_input": "5mm",
+  "C": 0.003,
+  "oof_main_internal": 0.9026533408580554,
+  "bases": {
+   "S5gbm": {
+    "grid": {
+     "max_depth": 4,
+     "learning_rate": 0.03,
+     "max_iter": 600
+    },
+    "oof_macro": 0.7036522938755404
+   },
+   "M5lr": {
+    "C": 0.0001,
+    "oof_macro": 0.7442781068462981
+   },
+   "MIL": {
+    "hp": {
+     "wd": 0.1,
+     "ep": 10
+    },
+    "oof_macro": 0.7222107830213207
+   }
+  }
+ }
+}

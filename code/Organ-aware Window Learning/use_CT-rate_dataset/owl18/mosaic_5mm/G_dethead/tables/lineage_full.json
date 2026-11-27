@@ -1,0 +1,21 @@
+{
+ "n_rows": 23868,
+ "n_ok": 23868,
+ "errors": 0,
+ "img_z_5mm": 23868,
+ "mask_z_5mm": 23868,
+ "same_grid": 23868,
+ "img_in_all5mm_vol5": 23868,
+ "mask_all5mm_or_copy": 23868,
+ "seg5_d117_5mm_full": 23868,
+ "d117_bbox_match": 23868,
+ "d117_sim_thin_false": 23868,
+ "forbidden_tokens_in_paths": 0,
+ "sec_median_by_host": {
+  "daikso-System-Product-Name": 56.23,
+  "spark-6736": 3.43
+ },
+ "spark_rows": 23815,
+ "spark_mask_md5_equal_ct_all5mm": 23815,
+ "spark_seg5_md5_equal_ct_d117": 23815
+}

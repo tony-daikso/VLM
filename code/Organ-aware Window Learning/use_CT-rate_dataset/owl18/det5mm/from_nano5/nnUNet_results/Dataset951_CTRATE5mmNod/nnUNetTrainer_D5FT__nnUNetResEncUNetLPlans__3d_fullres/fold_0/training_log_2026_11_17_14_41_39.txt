@@ -1,0 +1,31 @@
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+ 
+2026-11-17 14:41:41.657981: Using torch.compile... 
+2026-11-17 14:41:43.446833: D5: loaded ALL 956 tensors (incl. seg heads) from /work/james128333/Tony/nodule_enc/ts_home/nnunet/results/Dataset913_lung_nodules/nnUNetTrainer_MOSAIC_1k_QuarterLR_NoMirroring__nnUNetPlans__3d_fullres/fold_0/checkpoint_final.pth (trainer nnUNetTrainer_MOSAIC_1k_QuarterLR_NoMirroring) 
+2026-11-17 14:41:43.458335: D5: lr 0.001, epochs 200 (max 200, min 30), deadline 2026-11-17 17:26:33, save_every 2, DA procs 10 
+2026-11-17 14:41:43.459191: do_dummy_2d_data_aug: False 
+2026-11-17 14:41:43.642136: Using splits from existing split file: /work/james128333/Tony/det5mm/nnUNet_preprocessed/Dataset951_CTRATE5mmNod/splits_final.json 
+2026-11-17 14:41:43.643695: The split file contains 1 splits. 
+2026-11-17 14:41:43.644054: Desired fold for training: 0 
+2026-11-17 14:41:43.644383: This split has 7998 training and 2000 validation cases. 
+
+This is the configuration used by this training:
+Configuration name: 3d_fullres
+ {'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 3, 'patch_size': [128, 192, 192], 'median_image_size_in_voxels': [261.0, 485.0, 485.0], 'spacing': [1.25, 0.7421877384185791, 0.7421877384185791], 'normalization_schemes': ['CTNormalization'], 'use_mask_for_norm': [False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': True} 
+ 
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset951_CTRATE5mmNod', 'plans_name': 'nnUNetResEncUNetLPlans', 'original_median_spacing_after_transp': [1.25, 0.7421877384185791, 0.7421877384185791], 'original_median_shape_after_transp': [237, 512, 512], 'image_reader_writer': 'NibabelIOWithReorient', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'nnUNetPlannerResEncL', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 3943.0, 'mean': -199105.703125, 'median': -843.0, 'min': -1207959552.0, 'percentile_00_5': -1024.0, 'percentile_99_5': 100.0, 'std': 13220217.0}}} 
+ 
+2026-11-17 14:41:45.284580: Unable to plot network architecture: nnUNet_compile is enabled! 
+2026-11-17 14:41:45.319484:  
+2026-11-17 14:41:45.320004: Epoch 0 
+2026-11-17 14:41:45.320482: Current learning rate: 0.001 
+2026-11-17 14:44:00.915716: train_loss -0.4448 
+2026-11-17 14:44:00.916841: val_loss -0.5512 
+2026-11-17 14:44:00.917232: Pseudo dice [np.float32(0.9858), np.float32(0.2024)] 
+2026-11-17 14:44:00.917628: Epoch time: 135.6 s 
+2026-11-17 14:44:00.917956: Yayy! New best EMA pseudo Dice: 0.5940999984741211 

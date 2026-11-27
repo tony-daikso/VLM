@@ -1,0 +1,28 @@
+{
+ "name": "ma_rflat2_w0",
+ "tasks": [
+  "mosaic_attenuation_pattern"
+ ],
+ "head": "rflat",
+ "w": "w0",
+ "std": "unit",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "hid": 128,
+ "solver": "lbfgs (full-batch weighted logistic regression)",
+ "lam": 1.0,
+ "selection": "train 5-fold OOF AUROC (original labels) over L2 lam",
+ "oof_auroc": {
+  "mosaic_attenuation_pattern": 0.8340221047401428
+ },
+ "oof_age_matched": {
+  "mosaic_attenuation_pattern": 0.7761581475260408
+ },
+ "note": "weights / label rules change the TRAINING loss only; OOF AUROC uses the original v6 labels; dev not evaluated here",
+ "sec": 621
+}

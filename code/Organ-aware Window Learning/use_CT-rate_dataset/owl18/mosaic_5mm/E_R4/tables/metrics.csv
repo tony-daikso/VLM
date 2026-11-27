@@ -1,0 +1,181 @@
+part,條件,分數,AUROC,lo,hi
+OOF,不配對,s5,0.8660,0.8559,0.8755
+OOF,不配對,R4,0.8478,0.8369,0.8573
+OOF,不配對,R4+s5 融合,0.8656,0.8554,0.8751
+OOF,不配對,R4特徵+s5 一層,0.8653,0.8550,0.8744
+OOF,不配對,R4 去 emb（消融）,0.8477,,
+OOF,不配對,RADAR 5 base（消融）,0.8477,,
+OOF,不配對,單頭 radar:lin_gate,0.8340,,
+OOF,不配對,單頭 radar:mlp_gate,0.8397,,
+OOF,不配對,單頭 radar:shared_mlp,0.8403,,
+OOF,不配對,單頭 radar:organ_attn,0.8245,,
+OOF,不配對,單頭 radar:xgb,0.8213,,
+OOF,不配對,單頭 ma_rflat2_w0,0.8340,,
+OOF,不配對,單頭 ma_rflat2_age,0.7958,,
+OOF,不配對,單頭 ma_rflat2_unm05,0.8330,,
+OOF,不配對,單頭 ma_rflat2_kg_age,0.7904,,
+OOF,不配對,單頭 ma_rflat_lb_w0,0.8331,,
+OOF,不配對,單頭 ma_rflat_lb_kg,0.8290,,
+OOF,不配對,單頭 lin_r:A,0.8340,,
+OOF,年齡 ±2,s5,0.8254,0.8123,0.8375
+OOF,年齡 ±2,R4,0.7962,0.7829,0.8091
+OOF,年齡 ±2,R4+s5 融合,0.8247,0.8114,0.8370
+OOF,年齡 ±2,R4特徵+s5 一層,0.8242,0.8106,0.8362
+OOF,年齡 ±2,R4 去 emb（消融）,0.7964,,
+OOF,年齡 ±2,RADAR 5 base（消融）,0.7964,,
+OOF,年齡 ±2,單頭 radar:lin_gate,0.7775,,
+OOF,年齡 ±2,單頭 radar:mlp_gate,0.7854,,
+OOF,年齡 ±2,單頭 radar:shared_mlp,0.7869,,
+OOF,年齡 ±2,單頭 radar:organ_attn,0.7622,,
+OOF,年齡 ±2,單頭 radar:xgb,0.7538,,
+OOF,年齡 ±2,單頭 ma_rflat2_w0,0.7762,,
+OOF,年齡 ±2,單頭 ma_rflat2_age,0.7657,,
+OOF,年齡 ±2,單頭 ma_rflat2_unm05,0.7751,,
+OOF,年齡 ±2,單頭 ma_rflat2_kg_age,0.7612,,
+OOF,年齡 ±2,單頭 ma_rflat_lb_w0,0.7763,,
+OOF,年齡 ±2,單頭 ma_rflat_lb_kg,0.7699,,
+OOF,年齡 ±2,單頭 lin_r:A,0.7762,,
+OOF,肺容積 ±150 mL,s5,0.8126,0.7997,0.8254
+OOF,肺容積 ±150 mL,R4,0.7843,0.7710,0.7964
+OOF,肺容積 ±150 mL,R4+s5 融合,0.8119,0.7992,0.8247
+OOF,肺容積 ±150 mL,R4特徵+s5 一層,0.8113,0.7988,0.8236
+OOF,肺容積 ±150 mL,R4 去 emb（消融）,0.7841,,
+OOF,肺容積 ±150 mL,RADAR 5 base（消融）,0.7840,,
+OOF,肺容積 ±150 mL,單頭 radar:lin_gate,0.7623,,
+OOF,肺容積 ±150 mL,單頭 radar:mlp_gate,0.7707,,
+OOF,肺容積 ±150 mL,單頭 radar:shared_mlp,0.7758,,
+OOF,肺容積 ±150 mL,單頭 radar:organ_attn,0.7582,,
+OOF,肺容積 ±150 mL,單頭 radar:xgb,0.7431,,
+OOF,肺容積 ±150 mL,單頭 ma_rflat2_w0,0.7612,,
+OOF,肺容積 ±150 mL,單頭 ma_rflat2_age,0.7072,,
+OOF,肺容積 ±150 mL,單頭 ma_rflat2_unm05,0.7606,,
+OOF,肺容積 ±150 mL,單頭 ma_rflat2_kg_age,0.6962,,
+OOF,肺容積 ±150 mL,單頭 ma_rflat_lb_w0,0.7609,,
+OOF,肺容積 ±150 mL,單頭 ma_rflat_lb_kg,0.7529,,
+OOF,肺容積 ±150 mL,單頭 lin_r:A,0.7612,,
+OOF,年齡＋肺容積,s5,0.7778,0.7622,0.7930
+OOF,年齡＋肺容積,R4,0.7391,0.7246,0.7537
+OOF,年齡＋肺容積,R4+s5 融合,0.7769,0.7615,0.7920
+OOF,年齡＋肺容積,R4特徵+s5 一層,0.7761,0.7607,0.7912
+OOF,年齡＋肺容積,R4 去 emb（消融）,0.7394,,
+OOF,年齡＋肺容積,RADAR 5 base（消融）,0.7394,,
+OOF,年齡＋肺容積,單頭 radar:lin_gate,0.7123,,
+OOF,年齡＋肺容積,單頭 radar:mlp_gate,0.7234,,
+OOF,年齡＋肺容積,單頭 radar:shared_mlp,0.7295,,
+OOF,年齡＋肺容積,單頭 radar:organ_attn,0.7070,,
+OOF,年齡＋肺容積,單頭 radar:xgb,0.6804,,
+OOF,年齡＋肺容積,單頭 ma_rflat2_w0,0.7089,,
+OOF,年齡＋肺容積,單頭 ma_rflat2_age,0.6955,,
+OOF,年齡＋肺容積,單頭 ma_rflat2_unm05,0.7099,,
+OOF,年齡＋肺容積,單頭 ma_rflat2_kg_age,0.6866,,
+OOF,年齡＋肺容積,單頭 ma_rflat_lb_w0,0.7113,,
+OOF,年齡＋肺容積,單頭 ma_rflat_lb_kg,0.6997,,
+OOF,年齡＋肺容積,單頭 lin_r:A,0.7089,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,s5,0.6934,0.6746,0.7120
+OOF,1:1 年齡＋性別＋肺容積配對子集,R4,0.6716,0.6506,0.6903
+OOF,1:1 年齡＋性別＋肺容積配對子集,R4+s5 融合,0.6926,0.6738,0.7117
+OOF,1:1 年齡＋性別＋肺容積配對子集,R4特徵+s5 一層,0.6964,0.6773,0.7153
+OOF,1:1 年齡＋性別＋肺容積配對子集,R4 去 emb（消融）,0.6692,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,RADAR 5 base（消融）,0.6696,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 radar:lin_gate,0.6507,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 radar:mlp_gate,0.6578,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 radar:shared_mlp,0.6735,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 radar:organ_attn,0.6587,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 radar:xgb,0.6215,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat2_w0,0.6367,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat2_age,0.6552,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat2_unm05,0.6442,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat2_kg_age,0.6486,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat_lb_w0,0.6500,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat_lb_kg,0.6455,,
+OOF,1:1 年齡＋性別＋肺容積配對子集,單頭 lin_r:A,0.6368,,
+dev,不配對,s5,0.8481,0.8176,0.8771
+dev,不配對,R4,0.8287,0.7971,0.8593
+dev,不配對,R4+s5 融合,0.8481,0.8178,0.8772
+dev,不配對,R4特徵+s5 一層,0.8490,0.8179,0.8781
+dev,不配對,R4 去 emb（消融）,0.8278,,
+dev,不配對,RADAR 5 base（消融）,0.8277,,
+dev,不配對,單頭 radar:lin_gate,0.8130,,
+dev,不配對,單頭 radar:mlp_gate,0.8210,,
+dev,不配對,單頭 radar:shared_mlp,0.8235,,
+dev,不配對,單頭 radar:organ_attn,0.8106,,
+dev,不配對,單頭 radar:xgb,0.7928,,
+dev,不配對,單頭 ma_rflat2_w0,0.8117,,
+dev,不配對,單頭 ma_rflat2_age,0.7892,,
+dev,不配對,單頭 ma_rflat2_unm05,0.8135,,
+dev,不配對,單頭 ma_rflat2_kg_age,0.7870,,
+dev,不配對,單頭 ma_rflat_lb_w0,0.8135,,
+dev,不配對,單頭 ma_rflat_lb_kg,0.8114,,
+dev,不配對,單頭 lin_r:A,0.8116,,
+dev,年齡 ±2,s5,0.8134,0.7778,0.8478
+dev,年齡 ±2,R4,0.7857,0.7484,0.8225
+dev,年齡 ±2,R4+s5 融合,0.8138,0.7788,0.8484
+dev,年齡 ±2,R4特徵+s5 一層,0.8148,0.7786,0.8496
+dev,年齡 ±2,R4 去 emb（消融）,0.7857,,
+dev,年齡 ±2,RADAR 5 base（消融）,0.7854,,
+dev,年齡 ±2,單頭 radar:lin_gate,0.7597,,
+dev,年齡 ±2,單頭 radar:mlp_gate,0.7726,,
+dev,年齡 ±2,單頭 radar:shared_mlp,0.7806,,
+dev,年齡 ±2,單頭 radar:organ_attn,0.7600,,
+dev,年齡 ±2,單頭 radar:xgb,0.7294,,
+dev,年齡 ±2,單頭 ma_rflat2_w0,0.7594,,
+dev,年齡 ±2,單頭 ma_rflat2_age,0.7571,,
+dev,年齡 ±2,單頭 ma_rflat2_unm05,0.7624,,
+dev,年齡 ±2,單頭 ma_rflat2_kg_age,0.7542,,
+dev,年齡 ±2,單頭 ma_rflat_lb_w0,0.7616,,
+dev,年齡 ±2,單頭 ma_rflat_lb_kg,0.7573,,
+dev,年齡 ±2,單頭 lin_r:A,0.7594,,
+dev,肺容積 ±150 mL,s5,0.7969,0.7585,0.8332
+dev,肺容積 ±150 mL,R4,0.7642,0.7254,0.8019
+dev,肺容積 ±150 mL,R4+s5 融合,0.7966,0.7585,0.8327
+dev,肺容積 ±150 mL,R4特徵+s5 一層,0.7980,0.7592,0.8347
+dev,肺容積 ±150 mL,R4 去 emb（消融）,0.7628,,
+dev,肺容積 ±150 mL,RADAR 5 base（消融）,0.7622,,
+dev,肺容積 ±150 mL,單頭 radar:lin_gate,0.7388,,
+dev,肺容積 ±150 mL,單頭 radar:mlp_gate,0.7537,,
+dev,肺容積 ±150 mL,單頭 radar:shared_mlp,0.7570,,
+dev,肺容積 ±150 mL,單頭 radar:organ_attn,0.7391,,
+dev,肺容積 ±150 mL,單頭 radar:xgb,0.7104,,
+dev,肺容積 ±150 mL,單頭 ma_rflat2_w0,0.7357,,
+dev,肺容積 ±150 mL,單頭 ma_rflat2_age,0.7045,,
+dev,肺容積 ±150 mL,單頭 ma_rflat2_unm05,0.7421,,
+dev,肺容積 ±150 mL,單頭 ma_rflat2_kg_age,0.6988,,
+dev,肺容積 ±150 mL,單頭 ma_rflat_lb_w0,0.7421,,
+dev,肺容積 ±150 mL,單頭 ma_rflat_lb_kg,0.7368,,
+dev,肺容積 ±150 mL,單頭 lin_r:A,0.7356,,
+dev,年齡＋肺容積,s5,0.7791,0.7254,0.8305
+dev,年齡＋肺容積,R4,0.7267,0.6711,0.7839
+dev,年齡＋肺容積,R4+s5 融合,0.7779,0.7240,0.8298
+dev,年齡＋肺容積,R4特徵+s5 一層,0.7791,0.7247,0.8325
+dev,年齡＋肺容積,R4 去 emb（消融）,0.7254,,
+dev,年齡＋肺容積,RADAR 5 base（消融）,0.7230,,
+dev,年齡＋肺容積,單頭 radar:lin_gate,0.6974,,
+dev,年齡＋肺容積,單頭 radar:mlp_gate,0.7132,,
+dev,年齡＋肺容積,單頭 radar:shared_mlp,0.7145,,
+dev,年齡＋肺容積,單頭 radar:organ_attn,0.6931,,
+dev,年齡＋肺容積,單頭 radar:xgb,0.6553,,
+dev,年齡＋肺容積,單頭 ma_rflat2_w0,0.6894,,
+dev,年齡＋肺容積,單頭 ma_rflat2_age,0.6772,,
+dev,年齡＋肺容積,單頭 ma_rflat2_unm05,0.6986,,
+dev,年齡＋肺容積,單頭 ma_rflat2_kg_age,0.6785,,
+dev,年齡＋肺容積,單頭 ma_rflat_lb_w0,0.6974,,
+dev,年齡＋肺容積,單頭 ma_rflat_lb_kg,0.6815,,
+dev,年齡＋肺容積,單頭 lin_r:A,0.6894,,
+dev,1:1 年齡＋性別＋肺容積配對子集,s5,0.7038,0.6475,0.7622
+dev,1:1 年齡＋性別＋肺容積配對子集,R4,0.6678,0.6071,0.7291
+dev,1:1 年齡＋性別＋肺容積配對子集,R4+s5 融合,0.7033,0.6466,0.7608
+dev,1:1 年齡＋性別＋肺容積配對子集,R4特徵+s5 一層,0.7053,0.6465,0.7631
+dev,1:1 年齡＋性別＋肺容積配對子集,R4 去 emb（消融）,0.6649,,
+dev,1:1 年齡＋性別＋肺容積配對子集,RADAR 5 base（消融）,0.6685,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 radar:lin_gate,0.6615,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 radar:mlp_gate,0.6647,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 radar:shared_mlp,0.6775,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 radar:organ_attn,0.6458,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 radar:xgb,0.6257,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat2_w0,0.6444,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat2_age,0.6653,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat2_unm05,0.6491,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat2_kg_age,0.6569,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat_lb_w0,0.6548,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 ma_rflat_lb_kg,0.6423,,
+dev,1:1 年齡＋性別＋肺容積配對子集,單頭 lin_r:A,0.6444,,

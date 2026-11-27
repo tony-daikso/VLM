@@ -1,0 +1,40 @@
+{
+ "train": {
+  "rows": 21484,
+  "written": 21484,
+  "no_scores": 0,
+  "no_features": 0,
+  "empty_target": 1,
+  "target_words": {
+   "mean": 211.2,
+   "max": 1095
+  }
+ },
+ "val": {
+  "rows": 2384,
+  "written": 2384,
+  "no_scores": 0,
+  "no_features": 0,
+  "empty_target": 0,
+  "target_words": {
+   "mean": 212.0,
+   "max": 675
+  }
+ },
+ "_args": {
+  "targets": [
+   "inputs/targets_train.jsonl",
+   "inputs/targets_dev.jsonl"
+  ],
+  "scores": [
+   "inputs/scores_train_oof_prob.csv",
+   "inputs/scores_dev_prob.csv"
+  ],
+  "manifest": "features/owl_radar/manifest.csv",
+  "feat_root": "/home/advantech/Desktop/Tony/VLM/ctrate_report_gen_m4/features/owl_radar/",
+  "target_mode": "findings_full",
+  "drop_comparison": false,
+  "out": "data/owlradar_owlstackcal",
+  "limit": 0
+ }
+}

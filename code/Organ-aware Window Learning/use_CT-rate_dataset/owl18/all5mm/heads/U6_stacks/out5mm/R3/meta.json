@@ -1,0 +1,80 @@
+{
+ "model": "R3 fibrosis 3-class softmax head (fib3.py)",
+ "selection": {
+  "arm": "A",
+  "C": 0.01,
+  "rule": "max train-OOF M1 AUROC (明顯 vs 陰性, grey removed)"
+ },
+ "oof_selected": {
+  "arm": "A",
+  "C": 0.01,
+  "n_feat": 28,
+  "M1 AUROC": 0.8198958222126138,
+  "M1 年齡配對": 0.7555810259530034,
+  "M2 AUROC": 0.7129048473531149,
+  "M2 年齡配對": 0.670433647296184,
+  "M3 AUROC": 0.7363994389521386,
+  "M3 年齡配對": 0.6856989454167893,
+  "M4 AUROC": 0.7119029305396084,
+  "M4 年齡配對": 0.6720124432228061,
+  "M5 AUROC": 0.6564988476342266,
+  "M5 年齡配對": 0.6181547723929942
+ },
+ "sanity": {
+  "binary_recipe_oof_D0": 0.7142338095007421,
+  "opt6_v6_file_oof_D0": 0.714622302056235,
+  "spearman_vs_file": 0.9990661398544975,
+  "n_features_A": 28
+ },
+ "features": [
+  "radar:lin_gate",
+  "radar:mlp_gate",
+  "radar:shared_mlp",
+  "radar:organ_attn",
+  "radar:xgb",
+  "owl:E2__sel__stdunit",
+  "owl:E3_late__sel__stdunit",
+  "owl:E0__sel__stdunit",
+  "ens8_mt_age",
+  "mt6_rules",
+  "fs_meanr2_w0",
+  "cross17:medical_material",
+  "cross17:arterial_wall_calcification",
+  "cross17:cardiomegaly",
+  "cross17:pericardial_effusion",
+  "cross17:coronary_artery_wall_calcification",
+  "cross17:hiatal_hernia",
+  "cross17:lymphadenopathy",
+  "cross17:emphysema",
+  "cross17:atelectasis",
+  "cross17:lung_nodule",
+  "cross17:lung_opacity",
+  "cross17:pleural_effusion",
+  "cross17:mosaic_attenuation_pattern",
+  "cross17:peribronchial_thickening",
+  "cross17:consolidation",
+  "cross17:bronchiectasis",
+  "cross17:interlobular_septal_thickening"
+ ],
+ "files": [
+  "dev_probs.npz",
+  "meta.json",
+  "models.pkl",
+  "oof_probs.npz",
+  "selection.json",
+  "tables",
+  "u6_cfg_oof.json",
+  "u6_cfg_predict.json"
+ ],
+ "cfg": {
+  "preset": "5mm",
+  "radar_root": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U3_radar_base/out5mm",
+  "owl_root": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U4_owl_probe/out5mm",
+  "opt6_runs": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U5_opt6/out5mm",
+  "emb_runs": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/nodule3_emb/runs",
+  "radar_h5": "/media/daikso/Tony/CT-rate/owl18/all5mm/features/radar5/ctrate_radar5.h5",
+  "out": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm",
+  "arms": "A",
+  "r2_dir": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R2"
+ }
+}

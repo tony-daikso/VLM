@@ -1,0 +1,22 @@
+{
+ "name": "rubi_spline__C0.1",
+ "cfg": {
+  "method": "rubi",
+  "g": "spline",
+  "C": 0.1
+ },
+ "level": "S",
+ "bases": [
+  "radar:lin_gate",
+  "radar:mlp_gate",
+  "radar:shared_mlp",
+  "radar:organ_attn",
+  "radar:xgb",
+  "owl:E2__sel__stdunit",
+  "owl:E3_late__sel__stdunit",
+  "owl:E0__sel__stdunit"
+ ],
+ "kind": "same",
+ "sec": 186,
+ "oof_macro_f": 0.8513262315798831
+}

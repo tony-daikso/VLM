@@ -1,0 +1,21 @@
+{
+    "name": "Dataset952_CTRATE5mmAirway",
+    "description": "5.0 mm-sim input only (s5 phase 0 + p5 random phase, fixed 5.0 mm) -> thin-slice Dataset117 teacher labels, ignore where pmax < TAU",
+    "reference": "Jakob",
+    "licence": "-",
+    "release": "0.0",
+    "channel_names": {
+        "0": "CT"
+    },
+    "labels": {
+        "background": 0,
+        "lung_airways": 1,
+        "lung_airways_wall": 2,
+        "lung_arteries": 3,
+        "lung_veins": 4,
+        "ignore": 5
+    },
+    "numTraining": 282,
+    "file_ending": ".nii.gz",
+    "overwrite_image_reader_writer": "NibabelIOWithReorient"
+}

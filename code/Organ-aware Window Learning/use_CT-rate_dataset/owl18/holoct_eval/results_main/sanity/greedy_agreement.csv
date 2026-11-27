@@ -1,0 +1,2 @@
+template,n_q,n_cases,n_yesno_parse,agree,n_disagree,greedy_yes_frac,score_gt05_frac,max_kv_vs_gen_diff,median_kv_vs_gen_diff
+holo_binary,1962,109,1962,0.9964322120285423,7,0.30428134556574926,0.30275229357798167,0.029366999999999976,1.000000000001e-06

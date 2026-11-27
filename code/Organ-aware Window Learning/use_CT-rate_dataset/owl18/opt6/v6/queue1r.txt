@@ -1,0 +1,12 @@
+--name nod_rflat_lb_w0 --tasks lung_nodule --head rflat --solver lbfgs --gpu_gb 3.5
+--name fs_rflat_lb_w0 --tasks pulmonary_fibrotic_sequela --head rflat --solver lbfgs --gpu_gb 3.5
+--name at_rflat_lb_w0 --tasks atelectasis --head rflat --solver lbfgs --gpu_gb 3.5
+--name bx_rflat_lb_w0 --tasks bronchiectasis --head rflat --solver lbfgs --gpu_gb 3.5
+--name pbt_rflat_lb_w0 --tasks peribronchial_thickening --head rflat --solver lbfgs --gpu_gb 3.5
+--name em_rflat_lb_w0 --tasks emphysema --head rflat --solver lbfgs --gpu_gb 3.5
+--name nod_meanr_lb_w0 --tasks lung_nodule --head mean_r --solver lbfgs --gpu_gb 3.5
+--name fs_meanr_lb_w0 --tasks pulmonary_fibrotic_sequela --head mean_r --solver lbfgs --gpu_gb 3.5
+--name at_meanr_lb_w0 --tasks atelectasis --head mean_r --solver lbfgs --gpu_gb 3.5
+--name pbt_meanr_lb_w0 --tasks peribronchial_thickening --head mean_r --solver lbfgs --gpu_gb 3.5
+--name nod_rflat_lb_kg --tasks lung_nodule --head rflat --solver lbfgs --std kgroup --gpu_gb 3.5
+--name pbt_rflat_lb_kg --tasks peribronchial_thickening --head rflat --solver lbfgs --std kgroup --gpu_gb 3.5

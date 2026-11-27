@@ -1,0 +1,82 @@
+{
+ "model": "stack",
+ "model_dir": "/home/advantech/Desktop/Tony/VLM/ctrate_owl18/radar_models/stack",
+ "platt": {
+  "medical_material": {
+   "a": 0.98341890087547,
+   "b": -1.7871765338407153
+  },
+  "arterial_wall_calcification": {
+   "a": 0.9932712556462333,
+   "b": -1.2668082214570298
+  },
+  "cardiomegaly": {
+   "a": 0.963813890251746,
+   "b": -2.109444766107272
+  },
+  "pericardial_effusion": {
+   "a": 0.9998810745842494,
+   "b": -2.5928868035808152
+  },
+  "coronary_artery_wall_calcification": {
+   "a": 0.9708908764469427,
+   "b": -1.351298223823229
+  },
+  "hiatal_hernia": {
+   "a": 0.9931057520209408,
+   "b": -1.8080221818309792
+  },
+  "lymphadenopathy": {
+   "a": 1.0234866046026223,
+   "b": -2.487705089111249
+  },
+  "emphysema": {
+   "a": 1.0111343989364239,
+   "b": -1.4248943162736643
+  },
+  "atelectasis": {
+   "a": 1.002829944790618,
+   "b": -0.9319191937518198
+  },
+  "lung_nodule": {
+   "a": 0.9963661885834876,
+   "b": 0.018710365359314536
+  },
+  "lung_opacity": {
+   "a": 1.0055050950491708,
+   "b": -0.32174171384772665
+  },
+  "pulmonary_fibrotic_sequela": {
+   "a": 0.9925895250553045,
+   "b": -0.9126724327527599
+  },
+  "pleural_effusion": {
+   "a": 0.9494760538044535,
+   "b": -1.9770044042354566
+  },
+  "mosaic_attenuation_pattern": {
+   "a": 1.0054978073655367,
+   "b": -2.4841377773969007
+  },
+  "peribronchial_thickening": {
+   "a": 0.9821506732653178,
+   "b": -1.9797391719935997
+  },
+  "consolidation": {
+   "a": 0.9949709170803732,
+   "b": -1.5047515884317235
+  },
+  "bronchiectasis": {
+   "a": 0.9772641612674877,
+   "b": -2.1260213277270856
+  },
+  "interlobular_septal_thickening": {
+   "a": 0.9890490163080692,
+   "b": -2.145507220904519
+  }
+ },
+ "fit": "per finding, p = sigmoid(a * logit(raw) + b), fitted on train OOF scores vs v6 labels (NaN masked) only",
+ "scores_train_oof_prob": "OOF raw scores calibrated with the in-sample Platt fit (2 parameters per finding)",
+ "scores_dev_prob": "full-train model on dev, calibrated",
+ "scores_test_locked_prob": "full-train model on test_locked, calibrated; INFERENCE ONLY - labels never read, NOT EVALUATED"
+}

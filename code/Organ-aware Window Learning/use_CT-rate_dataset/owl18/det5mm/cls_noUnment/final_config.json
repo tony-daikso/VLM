@@ -1,0 +1,41 @@
+{
+ "final": "新偵測器",
+ "labels": "v3_noUnment",
+ "C": 0.003,
+ "oof_main": 0.9075093558604946,
+ "rules_new": {
+  "argmax": {
+   "kind": "argmax"
+  },
+  "youden": {
+   "kind": "youden",
+   "tA": 0.6181647139329804,
+   "tB": 0.19127763033455253
+  }
+ },
+ "counts": {
+  "train(main)": {
+   "確定": 2127,
+   "可能": 5471,
+   "否認": 4721,
+   "訓練用合計": 12319,
+   "沒提到(排除)": 2761,
+   "其他遮蔽(uncertain 等)": 341,
+   "總數": 15421
+  },
+  "dev": {
+   "確定": 355,
+   "可能": 865,
+   "否認": 697,
+   "訓練用合計": 1917,
+   "沒提到(排除)": 420,
+   "其他遮蔽(uncertain 等)": 47,
+   "總數": 2384
+  }
+ },
+ "models": {
+  "old": "/media/daikso/Tony/CT-rate/owl18/det5mm/cls_noUnment/cache/models_main_noUnment_old.pkl",
+  "new": "/media/daikso/Tony/CT-rate/owl18/det5mm/cls_noUnment/cache/models_main_noUnment_new.pkl",
+  "both_stack": "/media/daikso/Tony/CT-rate/owl18/det5mm/cls_noUnment/cache/models_main_noUnment_both.pkl"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "stage": "dev",
+ "mil_oof": "FAKE (random Dirichlet, dry-run only)",
+ "mil_dev": "FAKE (random Dirichlet, dry-run only)",
+ "r3_dir": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R3",
+ "r2_dir": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R2",
+ "cohort_train": "/media/daikso/Tony/CT-rate/owl18/fib5/work/cohort_full.csv",
+ "cohort_dev": "/media/daikso/Tony/CT-rate/owl18/fib5/work/cohort_dev.csv",
+ "recipe": "StandardScaler + multinomial LR C=1 balanced on [MIL ov, MIL mild, R3 ov, R3 mild, logit R2]; folds = cohort fold",
+ "n_train": 21167,
+ "n_train_labelled": 19031,
+ "folds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "n_dev": 2357
+}

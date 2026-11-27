@@ -1,0 +1,46 @@
+{
+ "H2 wt_med_all orig: corr(wt,dlum)": 0.005325698485854666,
+ "H2 wt_med_all orig: AUROC wt resid on dlum": 0.49475700223020275,
+ "H2 wt_med_p30 orig: corr(wt,dlum)": 0.029219085802608347,
+ "H2 wt_med_p30 orig: AUROC wt resid on dlum": 0.49659405593698835,
+ "H2 wt_med_p20 orig: corr(wt,dlum)": 0.154796792993049,
+ "H2 wt_med_p20 orig: AUROC wt resid on dlum": 0.5011514853419756,
+ "H2 wt_med_all ft: corr(wt,dlum)": 0.09832816439097491,
+ "H2 wt_med_all ft: AUROC wt resid on dlum": 0.5091306925756484,
+ "H2 wt_med_p30 ft: corr(wt,dlum)": 0.11332547157300155,
+ "H2 wt_med_p30 ft: AUROC wt resid on dlum": 0.5109946973729425,
+ "H2 wt_med_p20 ft: corr(wt,dlum)": 0.13439402769189346,
+ "H2 wt_med_p20 ft: AUROC wt resid on dlum": 0.5126178267988168,
+ "H3 pooling region voxel counts": {
+  "n_lum_0 orig 中位數(log1p 反轉)": 23243.00390625,
+  "n_wall_0 orig 中位數(log1p 反轉)": 91503.0078125,
+  "n_ring_0 orig 中位數(log1p 反轉)": 164767.015625,
+  "n_skel_0 orig 中位數(log1p 反轉)": 11220.9970703125,
+  "n_per_0 orig 中位數(log1p 反轉)": 98756.953125,
+  "n_lum_0 ft 中位數(log1p 反轉)": 33908.99609375,
+  "n_wall_0 ft 中位數(log1p 反轉)": 142512.9375,
+  "n_ring_0 ft 中位數(log1p 反轉)": 280151.09375,
+  "n_skel_0 ft 中位數(log1p 反轉)": 20058.9921875,
+  "n_per_0 ft 中位數(log1p 反轉)": 140325.015625
+ },
+ "H5 composition": {
+  "pilot train": 2699,
+  "PBT+": 769,
+  "BE+": 698,
+  "both": 280,
+  "PBT+ only": 489,
+  "BE+ only": 418,
+  "neither": 1511,
+  "IPW others weight": 3.536
+ },
+ "opened_image_derived_files_unique_prefixes": [
+  "/media/daikso/Tony/CT-rate/owl18/airway_5mm_restack/s0_5mm",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_ft/emb5_ft",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_ft/emb5_orig",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_ft/quant5_ft",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_ft/quant5_orig",
+  "/media/daikso/Tony/CT-rate/owl18/d117_5mm_ft/work"
+ ],
+ "n_opened_image_files": 5483,
+ "dev_ids_touched": 0
+}

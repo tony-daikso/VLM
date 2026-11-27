@@ -1,0 +1,75 @@
+{
+ "summary": {
+  "v3": {
+   "old": {
+    "C": 0.003,
+    "oof_main": 1.0,
+    "bases": {
+     "S5gbm": {
+      "grid": {
+       "max_depth": 2,
+       "learning_rate": 0.05,
+       "max_iter": 400
+      },
+      "oof_macro": 0.8042713717664348
+     },
+     "M5lr": {
+      "C": 0.003,
+      "oof_macro": 0.989738176841211
+     },
+     "MIL": {
+      "hp": {
+       "wd": 0.01,
+       "ep": 40
+      },
+      "oof_macro": 0.9954525219395579
+     }
+    }
+   },
+   "new": {
+    "C": 0.003,
+    "oof_main": 1.0,
+    "bases": {
+     "S5gbm": {
+      "grid": {
+       "max_depth": 2,
+       "learning_rate": 0.05,
+       "max_iter": 400
+      },
+      "oof_macro": 0.7969430051495022
+     },
+     "M5lr": {
+      "C": 0.003,
+      "oof_macro": 0.9882328905518935
+     },
+     "MIL": {
+      "hp": {
+       "wd": 0.01,
+       "ep": 40
+      },
+      "oof_macro": 0.9932608153551788
+     }
+    }
+   },
+   "both": {
+    "C": 0.003,
+    "oof_main": 1.0,
+    "bases": "nod5 old(D913)+new(det5v2) f3b bases + R4-5mm"
+   }
+  }
+ },
+ "cls": "/media/daikso/Tony/CT-rate/owl18/nod5/cls_dryrun",
+ "feats": "/media/daikso/Tony/CT-rate/owl18/nod5/c_smoke/fake_feats",
+ "tags": [
+  "dry_d913",
+  "dry_det5v2"
+ ],
+ "md5": [
+  "dryrun",
+  "dryrun"
+ ],
+ "r4": "/media/daikso/Tony/CT-rate/owl18/all5mm/heads/U6_stacks/out5mm/R4",
+ "dry": true,
+ "n_train": 3000,
+ "n_dev": 500
+}

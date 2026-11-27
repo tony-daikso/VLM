@@ -1,0 +1,44 @@
+{
+ "name": "mt6_age_s4",
+ "tasks": [
+  "lung_nodule",
+  "pulmonary_fibrotic_sequela",
+  "atelectasis",
+  "bronchiectasis",
+  "peribronchial_thickening",
+  "emphysema"
+ ],
+ "head": "mt",
+ "w": "age",
+ "std": "unit",
+ "units": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "hid": 128,
+ "wd": 0.001,
+ "epochs": 8,
+ "lr": 0.001,
+ "selection": "train 5-fold OOF AUROC (original labels), mean over tasks",
+ "oof_auroc": {
+  "lung_nodule": 0.625586211681366,
+  "pulmonary_fibrotic_sequela": 0.6643815636634827,
+  "atelectasis": 0.7104023694992065,
+  "bronchiectasis": 0.7079120874404907,
+  "peribronchial_thickening": 0.7006158232688904,
+  "emphysema": 0.7199109196662903
+ },
+ "oof_age_matched": {
+  "lung_nodule": 0.6142119874582986,
+  "pulmonary_fibrotic_sequela": 0.6467394279653164,
+  "atelectasis": 0.6676292535763954,
+  "bronchiectasis": 0.7104810192838771,
+  "peribronchial_thickening": 0.6789778738313913,
+  "emphysema": 0.68910024897725
+ },
+ "note": "weights / label rules change the TRAINING loss only; OOF AUROC uses the original v6 labels; dev not evaluated here",
+ "sec": 341
+}

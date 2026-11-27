@@ -1,0 +1,11 @@
+{
+ "t_f1": 0.249547,
+ "top20_cut": 0.31758,
+ "top20_age_median_train": 66.0,
+ "rest_age_median_train": 42.0,
+ "top20_neg_share_train": 0.5125523012552301,
+ "top20_neg_unmentioned_age_ge65_share": 0.26592282659228267,
+ "unstated_position_severity": 0.32312895286202364,
+ "unstated_position_severity_intensity_only": 0.47526571519617383,
+ "unstated_position_severity_no_diffuse": 0.4815430003633018
+}

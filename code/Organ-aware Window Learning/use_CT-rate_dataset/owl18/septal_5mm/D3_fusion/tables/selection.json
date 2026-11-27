@@ -1,0 +1,25 @@
+{
+ "b8_source": "self (8 base logits -> multinomial LR, D3_fusion)",
+ "chosen": "e1_int_a_ALL",
+ "opacity_thr_logit": -0.36989105803368527,
+ "counts": {
+  "train": {
+   "0.0": 15022,
+   "1.0": 4155,
+   "2.0": 2229,
+   "nan": 78
+  },
+  "dev": {
+   "0.0": 1655,
+   "1.0": 473,
+   "2.0": 250,
+   "nan": 6
+  },
+  "train_op": {
+   "1.0": 3849,
+   "0.0": 3087,
+   "2.0": 1872,
+   "nan": 65
+  }
+ }
+}

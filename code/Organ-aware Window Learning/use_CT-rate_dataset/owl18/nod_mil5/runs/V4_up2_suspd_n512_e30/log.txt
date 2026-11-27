@@ -1,0 +1,34 @@
+[     0.8s] cohort 2000 rows, with crops 2000
+[   304.2s] loaded 2000 crops in 303 s, RAM 13.6 GB, patches/case median 368
+[   304.2s] train 1600 [720, 520, 360]  val 400 [180, 130, 90] val deny 68
+[   418.0s] {"epoch": 1, "train_loss": 1.1167, "epoch_sec": 113.5058, "img_per_s": 7217.2528}
+[   529.2s] {"epoch": 2, "train_loss": 1.0893, "epoch_sec": 111.1299, "img_per_s": 7371.5566}
+[   666.7s] {"epoch": 3, "train_loss": 1.0904, "val_loss": 1.087, "auc_ovr_neg": 0.5945, "auc_ovr_possible": 0.5526, "auc_ovr_definite": 0.5861, "auc_def_vs_deny": 0.616, "auc_def_vs_neg": 0.6287, "auc_any_vs_neg": 0.5945, "epoch_sec": 111.1676, "img_per_s": 7369.0532, "data_wait_sec": 0.3052, "val_sec": 26.0653, "val_img_per_s": 5864.2306, "val_patches": 152853, "gpu_mem_gb": 8.6219}
+[   778.5s] {"epoch": 4, "train_loss": 1.0894, "epoch_sec": 111.2617, "img_per_s": 7362.821}
+[   890.1s] {"epoch": 5, "train_loss": 1.0803, "epoch_sec": 111.2876, "img_per_s": 7361.1102}
+[  1027.5s] {"epoch": 6, "train_loss": 1.0868, "val_loss": 1.0943, "auc_ovr_neg": 0.6249, "auc_ovr_possible": 0.6399, "auc_ovr_definite": 0.592, "auc_def_vs_deny": 0.6415, "auc_def_vs_neg": 0.6267, "auc_any_vs_neg": 0.6249, "epoch_sec": 111.5393, "img_per_s": 7344.4938, "data_wait_sec": 0.3373, "val_sec": 25.5061, "val_img_per_s": 5992.8031, "val_patches": 152853, "gpu_mem_gb": 8.6219}
+[  1139.0s] {"epoch": 7, "train_loss": 1.0943, "epoch_sec": 111.2722, "img_per_s": 7362.1277}
+[  1250.7s] {"epoch": 8, "train_loss": 1.0839, "epoch_sec": 111.3843, "img_per_s": 7354.7177}
+[  1388.2s] {"epoch": 9, "train_loss": 1.0743, "val_loss": 1.0827, "auc_ovr_neg": 0.6036, "auc_ovr_possible": 0.5817, "auc_ovr_definite": 0.5741, "auc_def_vs_deny": 0.5714, "auc_def_vs_neg": 0.6067, "auc_any_vs_neg": 0.6036, "epoch_sec": 111.4345, "img_per_s": 7351.4015, "data_wait_sec": 0.2044, "val_sec": 25.6467, "val_img_per_s": 5959.956, "val_patches": 152853, "gpu_mem_gb": 8.6219}
+[  1500.1s] {"epoch": 10, "train_loss": 1.0828, "epoch_sec": 111.3103, "img_per_s": 7359.6054}
+[  1612.0s] {"epoch": 11, "train_loss": 1.0647, "epoch_sec": 111.6995, "img_per_s": 7333.9611}
+[  1749.5s] {"epoch": 12, "train_loss": 1.1097, "val_loss": 1.1131, "auc_ovr_neg": 0.6174, "auc_ovr_possible": 0.6153, "auc_ovr_definite": 0.5621, "auc_def_vs_deny": 0.5319, "auc_def_vs_neg": 0.5913, "auc_any_vs_neg": 0.6174, "epoch_sec": 111.686, "img_per_s": 7334.8517, "data_wait_sec": 0.2564, "val_sec": 25.6858, "val_img_per_s": 5950.8713, "val_patches": 152853, "gpu_mem_gb": 8.6219}
+[  1861.1s] {"epoch": 13, "train_loss": 1.0986, "epoch_sec": 111.4383, "img_per_s": 7351.1534}
+[  1973.4s] {"epoch": 14, "train_loss": 1.081, "epoch_sec": 111.7703, "img_per_s": 7329.3158}
+[  2113.6s] {"epoch": 15, "train_loss": 1.0934, "val_loss": 1.0681, "auc_ovr_neg": 0.6255, "auc_ovr_possible": 0.5947, "auc_ovr_definite": 0.5825, "auc_def_vs_deny": 0.6188, "auc_def_vs_neg": 0.6315, "auc_any_vs_neg": 0.6255, "epoch_sec": 111.6059, "img_per_s": 7340.1119, "data_wait_sec": 0.1195, "val_sec": 28.107, "val_img_per_s": 5438.2584, "val_patches": 152853, "gpu_mem_gb": 8.6219}
+[  2229.7s] {"epoch": 16, "train_loss": 1.021, "epoch_sec": 111.4679, "img_per_s": 7349.1978}
+[  2341.4s] {"epoch": 17, "train_loss": 1.0997, "epoch_sec": 111.5623, "img_per_s": 7342.9792}
+[  2482.4s] {"epoch": 18, "train_loss": 1.048, "val_loss": 1.0635, "auc_ovr_neg": 0.6012, "auc_ovr_possible": 0.568, "auc_ovr_definite": 0.6099, "auc_def_vs_deny": 0.6737, "auc_def_vs_neg": 0.6292, "auc_any_vs_neg": 0.6012, "epoch_sec": 111.5055, "img_per_s": 7346.726, "data_wait_sec": 0.1626, "val_sec": 29.2311, "val_img_per_s": 5229.1177, "val_patches": 152853, "gpu_mem_gb": 8.6219}
+[  2595.0s] {"epoch": 19, "train_loss": 1.0663, "epoch_sec": 112.0106, "img_per_s": 7313.5949}
+[  2707.5s] {"epoch": 20, "train_loss": 1.0364, "epoch_sec": 112.3048, "img_per_s": 7294.4364}
+[  2847.4s] {"epoch": 21, "train_loss": 1.0088, "val_loss": 1.0982, "auc_ovr_neg": 0.5924, "auc_ovr_possible": 0.5657, "auc_ovr_definite": 0.5935, "auc_def_vs_deny": 0.6647, "auc_def_vs_neg": 0.6181, "auc_any_vs_neg": 0.5924, "epoch_sec": 113.856, "img_per_s": 7195.0534, "data_wait_sec": 0.9906, "val_sec": 25.8479, "val_img_per_s": 5913.5534, "val_patches": 152853, "gpu_mem_gb": 8.6219}
+[  2959.2s] {"epoch": 22, "train_loss": 1.0747, "epoch_sec": 111.5732, "img_per_s": 7342.2667}
+[  3072.0s] {"epoch": 23, "train_loss": 1.0031, "epoch_sec": 112.5888, "img_per_s": 7276.0365}
+[  3213.3s] {"epoch": 24, "train_loss": 1.0264, "val_loss": 1.0884, "auc_ovr_neg": 0.6246, "auc_ovr_possible": 0.5803, "auc_ovr_definite": 0.5836, "auc_def_vs_deny": 0.6595, "auc_def_vs_neg": 0.6354, "auc_any_vs_neg": 0.6246, "epoch_sec": 112.3664, "img_per_s": 7290.4372, "data_wait_sec": 0.5331, "val_sec": 28.7326, "val_img_per_s": 5319.8441, "val_patches": 152853, "gpu_mem_gb": 8.6219}
+[  3325.2s] {"epoch": 25, "train_loss": 1.0489, "epoch_sec": 111.6078, "img_per_s": 7339.989}
+[  3437.0s] {"epoch": 26, "train_loss": 1.0018, "epoch_sec": 111.6519, "img_per_s": 7337.0909}
+[  3574.3s] {"epoch": 27, "train_loss": 0.9938, "val_loss": 1.0867, "auc_ovr_neg": 0.6174, "auc_ovr_possible": 0.5826, "auc_ovr_definite": 0.5986, "auc_def_vs_deny": 0.6696, "auc_def_vs_neg": 0.6404, "auc_any_vs_neg": 0.6174, "epoch_sec": 111.3718, "img_per_s": 7355.5427, "data_wait_sec": 0.1541, "val_sec": 25.7144, "val_img_per_s": 5944.2659, "val_patches": 152853, "gpu_mem_gb": 8.6219}
+[  3685.7s] {"epoch": 28, "train_loss": 1.0231, "epoch_sec": 111.3053, "img_per_s": 7359.9377}
+[  3797.3s] {"epoch": 29, "train_loss": 1.0062, "epoch_sec": 111.4218, "img_per_s": 7352.2427}
+[  3934.4s] {"epoch": 30, "train_loss": 1.0275, "val_loss": 1.0814, "auc_ovr_neg": 0.6172, "auc_ovr_possible": 0.5836, "auc_ovr_definite": 0.6041, "auc_def_vs_deny": 0.6748, "auc_def_vs_neg": 0.6436, "auc_any_vs_neg": 0.6172, "epoch_sec": 111.2988, "img_per_s": 7360.3689, "data_wait_sec": 0.1956, "val_sec": 25.6738, "val_img_per_s": 5953.6527, "val_patches": 152853, "gpu_mem_gb": 8.6219}
+[  3934.8s] done; best epoch 18 opened data dirs ['/media/daikso/Tony/CT-rate/owl18/fib5/weights', '/media/daikso/Tony/CT-rate/owl18/nod_mil5/runs/V4_up2_suspd_n512_e30', '/media/daikso/Tony/CT-rate/owl18/nod_mil5/src', '/media/daikso/Tony/CT-rate/owl18/nod_mil5/work', '/media/daikso/Tony/CT-rate/owl18/nod_mil5/work/crops', '/media/daikso/Tony/CT-rate/owl18/nod_mil5/work/meta', '/media/daikso/Tony/CT-rate/owl18/nod_mil5/work/susp_d']

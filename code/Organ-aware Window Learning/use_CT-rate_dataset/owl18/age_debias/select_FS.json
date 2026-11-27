@@ -1,0 +1,59 @@
+{
+ "rule": "max OOF macro age-matched AUROC s.t. OOF macro AUROC >= baseline - .010 (ref: max OOF macro AUROC)",
+ "level": "FS",
+ "baseline_oof_auroc": 0.8517911303146161,
+ "selected": {
+  "plain": {
+   "family": "plain",
+   "cfg": "base__C0.1",
+   "key": "f",
+   "auroc": 0.8517922494162343,
+   "age_matched": 0.8084893616266176,
+   "ok": true
+  },
+  "add": {
+   "family": "add",
+   "cfg": "add_joint_spline__C1",
+   "key": "f",
+   "auroc": 0.8516331711716202,
+   "age_matched": 0.8083587287397694,
+   "ok": true
+  },
+  "rubi": {
+   "family": "rubi",
+   "cfg": "rubi_mlp__C0.01",
+   "key": "f",
+   "auroc": 0.8513616268983065,
+   "age_matched": 0.8076974600569164,
+   "ok": true
+  },
+  "grl": {
+   "family": "grl",
+   "cfg": "grl_lam0.1__C0.1",
+   "key": "f",
+   "auroc": 0.8517831392014072,
+   "age_matched": 0.8084881850565625,
+   "ok": true
+  },
+  "resid": {
+   "family": "resid",
+   "cfg": "resid__C0.1",
+   "key": "f",
+   "auroc": 0.7844230060000262,
+   "age_matched": 0.807258362255272,
+   "ok": false
+  },
+  "ref": {
+   "family": "ref",
+   "cfg": "add_joint_spline__C0.1",
+   "key": "fg",
+   "auroc": 0.8520046529064269,
+   "age_matched": 0.808310794600907,
+   "ok": true
+  }
+ },
+ "recommended": {
+  "family": "plain",
+  "ok": true
+ }
+}

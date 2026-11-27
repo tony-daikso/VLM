@@ -1,0 +1,9 @@
+{
+ "tag": "v2test",
+ "n_ids": 5,
+ "present": 5,
+ "ok": 5,
+ "failed": 0,
+ "seconds": 42,
+ "finished": "2026-11-23 11:30:41"
+}
