@@ -1,0 +1,469 @@
+{
+ "arm": "W1",
+ "samples": 18660,
+ "report_samples": 7653,
+ "qa_samples": 11007,
+ "qa_extra_samples": 3354,
+ "qa_split_chunks": 23,
+ "qa_items": 72619,
+ "qa_items_per_sample": 6.5975288452802765,
+ "steps_at_16": 1166,
+ "label_items_by_template": {
+  "attr:abdominal_aortic_aneurysm.repaired": {
+   "No.": 104,
+   "Yes.": 104
+  },
+  "attr:appendicitis.appendicolith": {
+   "Yes.": 100,
+   "No.": 76
+  },
+  "attr:ascites.amount": {
+   "Small.": 400,
+   "Moderate.": 400,
+   "Large.": 400
+  },
+  "attr:atherosclerosis.grade": {
+   "Moderate.": 400,
+   "Mild.": 400,
+   "Severe.": 400
+  },
+  "attr:fracture.acute": {
+   "Both acute and chronic fractures.": 306,
+   "Chronic.": 306,
+   "Acute.": 306
+  },
+  "attr:fracture.vertebral_compression": {
+   "Yes.": 400,
+   "No.": 400
+  },
+  "attr:free_air.postoperative": {
+   "Yes.": 254,
+   "No.": 254
+  },
+  "attr:gallstones.calcified": {
+   "Yes.": 100,
+   "No.": 56
+  },
+  "attr:hepatic_steatosis.grade": {
+   "Mild.": 100,
+   "Severe.": 100,
+   "Moderate.": 86
+  },
+  "attr:hydronephrosis.grade": {
+   "Mild.": 226,
+   "Moderate.": 226,
+   "Severe.": 226
+  },
+  "attr:hydronephrosis.side": {
+   "Right.": 400,
+   "Left.": 400,
+   "Bilateral.": 400
+  },
+  "pres:abdominal_aortic_aneurysm": {
+   "Yes.": 320,
+   "No.": 320
+  },
+  "pres:appendicitis": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:ascites": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:atherosclerosis": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:biliary_ductal_dilation": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:fracture": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:free_air": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:gallstones": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:hepatic_steatosis": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:hydronephrosis": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:osteopenia": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:splenomegaly": {
+   "Yes.": 600,
+   "No.": 600
+  },
+  "pres:surgically_absent_gallbladder": {
+   "Yes.": 600,
+   "No.": 600
+  }
+ },
+ "items_by_src_presence_yn": {
+  "label_attr|other|-": 5482,
+  "label_attr|other|no": 814,
+  "label_attr|other|yes": 858,
+  "label_attr|presence|no": 76,
+  "label_attr|presence|yes": 100,
+  "label_pres|presence|yes": 7520,
+  "label_pres_neg|presence|no": 7520,
+  "qwen|other|-": 25955,
+  "qwen|other|no": 2128,
+  "qwen|other|yes": 4225,
+  "qwen|presence|no": 3732,
+  "qwen|presence|other": 119,
+  "qwen|presence|yes": 14090
+ },
+ "yes_no_total_after": {
+  "no": 14270,
+  "yes": 26793
+ },
+ "before_item_counts": {
+  "presence_all": {
+   "yes": 60416,
+   "no": 17920,
+   "other": 434
+  },
+  "detail_all": {
+   "n": 74298
+  },
+  "presence_cue14": {
+   "no": 4159,
+   "yes": 6145,
+   "other": 46
+  }
+ },
+ "before_expected_per_epoch": {
+  "detail|-": 65447,
+  "presence_cue14|no": 4047,
+  "presence_cue14|other": 45,
+  "presence_cue14|yes": 5543,
+  "presence_other|no": 13510,
+  "presence_other|other": 361,
+  "presence_other|yes": 48370
+ },
+ "template_stats": {
+  "pres:hepatic_steatosis": {
+   "train_pos": 2209,
+   "train_neg_explicit": 7983,
+   "train_neg_not_mentioned": 4957,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 295,
+   "cf_pool": 1363
+  },
+  "pres:surgically_absent_gallbladder": {
+   "train_pos": 3381,
+   "train_neg_explicit": 11728,
+   "train_neg_not_mentioned": 158,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 308,
+   "cf_pool": 34
+  },
+  "pres:splenomegaly": {
+   "train_pos": 971,
+   "train_neg_explicit": 13439,
+   "train_neg_not_mentioned": 789,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 276,
+   "cf_pool": 319
+  },
+  "pres:hydronephrosis": {
+   "train_pos": 1113,
+   "train_neg_explicit": 13917,
+   "train_neg_not_mentioned": 166,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 288,
+   "cf_pool": 1363
+  },
+  "pres:abdominal_aortic_aneurysm": {
+   "train_pos": 160,
+   "train_neg_explicit": 7717,
+   "train_neg_not_mentioned": 7424,
+   "T": 320,
+   "yes": 320,
+   "no": 320,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 155,
+   "cf_pool": 112
+  },
+  "pres:atherosclerosis": {
+   "train_pos": 5050,
+   "train_neg_explicit": 666,
+   "train_neg_not_mentioned": 9548,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 316,
+   "cf_pool": 546
+  },
+  "pres:osteopenia": {
+   "train_pos": 712,
+   "train_neg_explicit": 43,
+   "train_neg_not_mentioned": 14498,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 557,
+   "no_counterfactual_wording": 297,
+   "cf_pool": 47
+  },
+  "pres:bowel_obstruction": {
+   "train_pos": 1154,
+   "train_neg_explicit": 12708,
+   "train_neg_not_mentioned": 1175,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 0,
+   "cf_pool": 0
+  },
+  "pres:appendicitis": {
+   "train_pos": 407,
+   "train_neg_explicit": 7996,
+   "train_neg_not_mentioned": 6791,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 300,
+   "cf_pool": 513
+  },
+  "pres:ascites": {
+   "train_pos": 3015,
+   "train_neg_explicit": 11371,
+   "train_neg_not_mentioned": 696,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 297,
+   "cf_pool": 1916
+  },
+  "pres:free_air": {
+   "train_pos": 762,
+   "train_neg_explicit": 8132,
+   "train_neg_not_mentioned": 6257,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 308,
+   "cf_pool": 1651
+  },
+  "pres:gallstones": {
+   "train_pos": 1343,
+   "train_neg_explicit": 13003,
+   "train_neg_not_mentioned": 764,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 311,
+   "cf_pool": 1118
+  },
+  "pres:biliary_ductal_dilation": {
+   "train_pos": 1929,
+   "train_neg_explicit": 12012,
+   "train_neg_not_mentioned": 1237,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 321,
+   "cf_pool": 950
+  },
+  "pres:fracture": {
+   "train_pos": 1675,
+   "train_neg_explicit": 12690,
+   "train_neg_not_mentioned": 689,
+   "T": 600,
+   "yes": 600,
+   "no": 600,
+   "no_from_not_mentioned": 0,
+   "no_counterfactual_wording": 296,
+   "cf_pool": 208
+  },
+  "attr:hydronephrosis.grade": {
+   "train_counts": {
+    "mild": 596,
+    "moderate": 306,
+    "severe": 113
+   },
+   "T": 226,
+   "targets": {
+    "mild": 226,
+    "moderate": 226,
+    "severe": 226
+   }
+  },
+  "attr:hydronephrosis.side": {
+   "train_counts": {
+    "right": 442,
+    "left": 321,
+    "bilateral": 335
+   },
+   "T": 400,
+   "targets": {
+    "right": 400,
+    "left": 400,
+    "bilateral": 400
+   }
+  },
+  "attr:fracture.vertebral_compression": {
+   "train_counts": {
+    "yes": 902,
+    "no": 759
+   },
+   "T": 400,
+   "targets": {
+    "yes": 400,
+    "no": 400
+   }
+  },
+  "attr:fracture.acute": {
+   "train_counts": {
+    "mixed": 153,
+    "no": 964,
+    "yes": 193
+   },
+   "T": 306,
+   "targets": {
+    "mixed": 306,
+    "no": 306,
+    "yes": 306
+   }
+  },
+  "attr:ascites.amount": {
+   "train_counts": {
+    "small": 1637,
+    "moderate": 794,
+    "large": 325
+   },
+   "T": 400,
+   "targets": {
+    "small": 400,
+    "moderate": 400,
+    "large": 400
+   }
+  },
+  "attr:hepatic_steatosis.grade": {
+   "train_counts": {
+    "mild": 395,
+    "severe": 66,
+    "moderate": 43
+   },
+   "T": 100,
+   "targets": {
+    "mild": 100,
+    "severe": 100,
+    "moderate": 86
+   }
+  },
+  "attr:gallstones.calcified": {
+   "train_counts": {
+    "yes": 240,
+    "no": 28
+   },
+   "T": 100,
+   "targets": {
+    "yes": 100,
+    "no": 56
+   }
+  },
+  "attr:atherosclerosis.grade": {
+   "train_counts": {
+    "moderate": 415,
+    "mild": 826,
+    "severe": 489
+   },
+   "T": 400,
+   "targets": {
+    "moderate": 400,
+    "mild": 400,
+    "severe": 400
+   }
+  },
+  "attr:free_air.postoperative": {
+   "train_counts": {
+    "yes": 572,
+    "no": 127
+   },
+   "T": 254,
+   "targets": {
+    "yes": 254,
+    "no": 254
+   }
+  },
+  "attr:appendicitis.appendicolith": {
+   "train_counts": {
+    "yes": 138,
+    "no": 38
+   },
+   "T": 100,
+   "targets": {
+    "yes": 100,
+    "no": 76
+   }
+  },
+  "attr:abdominal_aortic_aneurysm.repaired": {
+   "train_counts": {
+    "no": 103,
+    "yes": 52
+   },
+   "T": 104,
+   "targets": {
+    "no": 104,
+    "yes": 104
+   }
+  }
+ },
+ "w1_dropped_by_heldout_filter": {
+  "pres:bowel_obstruction": 1200,
+  "filler": 16
+ },
+ "w1_heldout_leak_final_check": 0,
+ "heldout_templates_in_plan": [],
+ "cf_pool_sizes": {
+  "ascites": 1916,
+  "free_air": 1651,
+  "hepatic_steatosis": 1363,
+  "gallstones": 1118,
+  "biliary_ductal_dilation": 950,
+  "hydronephrosis": 1363,
+  "splenomegaly": 319,
+  "appendicitis": 513,
+  "fracture": 208,
+  "osteopenia": 47,
+  "atherosclerosis": 546,
+  "surgically_absent_gallbladder": 34,
+  "abdominal_aortic_aneurysm": 112,
+  "bowel_obstruction": 0
+ }
+}

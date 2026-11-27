@@ -1,0 +1,1337 @@
+{
+ "name": "T1",
+ "source": "Y1",
+ "readout": "L14",
+ "calib_n": 1200,
+ "calib_list_micro_f1": 0.6473818395763875,
+ "readout_calib_micro_f1": {
+  "L14": 0.6473818395763875,
+  "L27": 0.6471165162808945,
+  "mean": 0.6469896058050598
+ },
+ "min_pos": 5,
+ "cfg": {
+  "hepatic_steatosis": {
+   "src": "cue",
+   "t": 0.28,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.5329153605015674,
+   "calib_pos_cases": 186,
+   "fallback": false
+  },
+  "surgically_absent_gallbladder": {
+   "src": "cue",
+   "t": 0.45,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.8735177865612648,
+   "calib_pos_cases": 249,
+   "fallback": false
+  },
+  "splenomegaly": {
+   "src": "cue",
+   "t": 0.36,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.7939698492462312,
+   "calib_pos_cases": 96,
+   "fallback": false
+  },
+  "hydronephrosis": {
+   "src": "aux+cue-gate",
+   "t": 0.1,
+   "k": 2,
+   "g": 0.5,
+   "calib_f1": 0.6390532544378699,
+   "calib_pos_cases": 71,
+   "fallback": false
+  },
+  "abdominal_aortic_aneurysm": {
+   "src": "cue",
+   "t": 0.5,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.0,
+   "calib_pos_cases": 0,
+   "fallback": true
+  },
+  "atherosclerosis": {
+   "src": "cue",
+   "t": 0.43,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.7755610972568578,
+   "calib_pos_cases": 376,
+   "fallback": false
+  },
+  "osteopenia": {
+   "src": "cue",
+   "t": 0.1,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.3516483516483517,
+   "calib_pos_cases": 44,
+   "fallback": false
+  },
+  "bowel_obstruction": {
+   "src": "cue",
+   "t": 0.5,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.7305389221556886,
+   "calib_pos_cases": 92,
+   "fallback": false
+  },
+  "appendicitis": {
+   "src": "cue",
+   "t": 0.1,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.2692307692307692,
+   "calib_pos_cases": 15,
+   "fallback": false
+  },
+  "ascites": {
+   "src": "cue",
+   "t": 0.23,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.6980392156862745,
+   "calib_pos_cases": 222,
+   "fallback": false
+  },
+  "free_air": {
+   "src": "cue",
+   "t": 0.26,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.5102040816326531,
+   "calib_pos_cases": 47,
+   "fallback": false
+  },
+  "gallstones": {
+   "src": "cue",
+   "t": 0.25,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.6031746031746031,
+   "calib_pos_cases": 100,
+   "fallback": false
+  },
+  "biliary_ductal_dilation": {
+   "src": "cue",
+   "t": 0.28,
+   "k": 99,
+   "g": 0.0,
+   "calib_f1": 0.6081081081081081,
+   "calib_pos_cases": 134,
+   "fallback": false
+  },
+  "fracture": {
+   "src": "aux+cue-gate",
+   "t": 0.38,
+   "k": 3,
+   "g": 0.5,
+   "calib_f1": 0.3269230769230769,
+   "calib_pos_cases": 70,
+   "fallback": false
+  }
+ },
+ "calib": {
+  "list": {
+   "micro_f1": 0.6473818395763875,
+   "tp": 3301,
+   "fp": 2513,
+   "fn": 1083,
+   "unit_macro_f1": 0.5573590372011062,
+   "n_units_macro": 31,
+   "exact_list": 502,
+   "n": 1200,
+   "per_disease": {
+    "hepatic_steatosis": {
+     "f1": 0.5329153605015674,
+     "tp": 85,
+     "fp": 48,
+     "fn": 101,
+     "pos": 186
+    },
+    "surgically_absent_gallbladder": {
+     "f1": 0.8735177865612648,
+     "tp": 221,
+     "fp": 36,
+     "fn": 28,
+     "pos": 249
+    },
+    "splenomegaly": {
+     "f1": 0.7939698492462312,
+     "tp": 79,
+     "fp": 24,
+     "fn": 17,
+     "pos": 96
+    },
+    "hydronephrosis": {
+     "f1": 0.6390532544378699,
+     "tp": 54,
+     "fp": 19,
+     "fn": 42,
+     "pos": 96
+    },
+    "abdominal_aortic_aneurysm": {
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 21,
+     "fn": 0,
+     "pos": 0
+    },
+    "atherosclerosis": {
+     "f1": 0.7755610972568578,
+     "tp": 1555,
+     "fp": 575,
+     "fn": 325,
+     "pos": 1880
+    },
+    "osteopenia": {
+     "f1": 0.3516483516483517,
+     "tp": 352,
+     "fp": 1166,
+     "fn": 132,
+     "pos": 484
+    },
+    "bowel_obstruction": {
+     "f1": 0.7305389221556886,
+     "tp": 183,
+     "fp": 42,
+     "fn": 93,
+     "pos": 276
+    },
+    "appendicitis": {
+     "f1": 0.2692307692307692,
+     "tp": 7,
+     "fp": 30,
+     "fn": 8,
+     "pos": 15
+    },
+    "ascites": {
+     "f1": 0.6980392156862745,
+     "tp": 534,
+     "fp": 330,
+     "fn": 132,
+     "pos": 666
+    },
+    "free_air": {
+     "f1": 0.5102040816326531,
+     "tp": 50,
+     "fp": 52,
+     "fn": 44,
+     "pos": 94
+    },
+    "gallstones": {
+     "f1": 0.6031746031746031,
+     "tp": 57,
+     "fp": 32,
+     "fn": 43,
+     "pos": 100
+    },
+    "biliary_ductal_dilation": {
+     "f1": 0.6081081081081081,
+     "tp": 90,
+     "fp": 72,
+     "fn": 44,
+     "pos": 134
+    },
+    "fracture": {
+     "f1": 0.3269230769230769,
+     "tp": 34,
+     "fp": 66,
+     "fn": 74,
+     "pos": 108
+    }
+   },
+   "kidney_set_exact": [
+    34,
+    71
+   ],
+   "vert_set_exact": [
+    6,
+    70
+   ]
+  },
+  "masked": {
+   "micro_f1": 0.8107577060051578,
+   "tp": 3301,
+   "fp": 458,
+   "fn": 1083,
+   "unit_macro_f1": 0.7567016822788543,
+   "n_units_macro": 31,
+   "exact_list": 652,
+   "n": 1200,
+   "per_disease": {
+    "hepatic_steatosis": {
+     "f1": 0.5821917808219178,
+     "tp": 85,
+     "fp": 21,
+     "fn": 101,
+     "pos": 186
+    },
+    "surgically_absent_gallbladder": {
+     "f1": 0.8893360160965795,
+     "tp": 221,
+     "fp": 27,
+     "fn": 28,
+     "pos": 249
+    },
+    "splenomegaly": {
+     "f1": 0.8102564102564103,
+     "tp": 79,
+     "fp": 20,
+     "fn": 17,
+     "pos": 96
+    },
+    "hydronephrosis": {
+     "f1": 0.6708074534161491,
+     "tp": 54,
+     "fp": 11,
+     "fn": 42,
+     "pos": 96
+    },
+    "abdominal_aortic_aneurysm": {
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 9,
+     "fn": 0,
+     "pos": 0
+    },
+    "atherosclerosis": {
+     "f1": 0.9014492753623189,
+     "tp": 1555,
+     "fp": 15,
+     "fn": 325,
+     "pos": 1880
+    },
+    "osteopenia": {
+     "f1": 0.8421052631578947,
+     "tp": 352,
+     "fp": 0,
+     "fn": 132,
+     "pos": 484
+    },
+    "bowel_obstruction": {
+     "f1": 0.7349397590361446,
+     "tp": 183,
+     "fp": 39,
+     "fn": 93,
+     "pos": 276
+    },
+    "appendicitis": {
+     "f1": 0.35,
+     "tp": 7,
+     "fp": 18,
+     "fn": 8,
+     "pos": 15
+    },
+    "ascites": {
+     "f1": 0.7558386411889597,
+     "tp": 534,
+     "fp": 213,
+     "fn": 132,
+     "pos": 666
+    },
+    "free_air": {
+     "f1": 0.6329113924050633,
+     "tp": 50,
+     "fp": 14,
+     "fn": 44,
+     "pos": 94
+    },
+    "gallstones": {
+     "f1": 0.6298342541436464,
+     "tp": 57,
+     "fp": 24,
+     "fn": 43,
+     "pos": 100
+    },
+    "biliary_ductal_dilation": {
+     "f1": 0.6766917293233082,
+     "tp": 90,
+     "fp": 42,
+     "fn": 44,
+     "pos": 134
+    },
+    "fracture": {
+     "f1": 0.46258503401360546,
+     "tp": 34,
+     "fp": 5,
+     "fn": 74,
+     "pos": 108
+    }
+   },
+   "kidney_set_exact": [
+    34,
+    71
+   ],
+   "vert_set_exact": [
+    6,
+    70
+   ]
+  }
+ },
+ "val600": {
+  "T1": {
+   "n_none": 94,
+   "list": {
+    "micro_f1": 0.6684434968017058,
+    "tp": 2508,
+    "fp": 1554,
+    "fn": 934,
+    "unit_macro_f1": 0.601475714793081,
+    "n_units_macro": 31,
+    "exact_list": 157,
+    "n": 600,
+    "per_disease": {
+     "hepatic_steatosis": {
+      "f1": 0.5205479452054794,
+      "tp": 38,
+      "fp": 12,
+      "fn": 58,
+      "pos": 96
+     },
+     "surgically_absent_gallbladder": {
+      "f1": 0.8944099378881988,
+      "tp": 144,
+      "fp": 18,
+      "fn": 16,
+      "pos": 160
+     },
+     "splenomegaly": {
+      "f1": 0.7866666666666666,
+      "tp": 59,
+      "fp": 15,
+      "fn": 17,
+      "pos": 76
+     },
+     "hydronephrosis": {
+      "f1": 0.60431654676259,
+      "tp": 42,
+      "fp": 12,
+      "fn": 43,
+      "pos": 85
+     },
+     "abdominal_aortic_aneurysm": {
+      "f1": 0.6938775510204082,
+      "tp": 51,
+      "fp": 3,
+      "fn": 42,
+      "pos": 93
+     },
+     "atherosclerosis": {
+      "f1": 0.8269230769230769,
+      "tp": 1075,
+      "fp": 325,
+      "fn": 125,
+      "pos": 1200
+     },
+     "osteopenia": {
+      "f1": 0.43209876543209874,
+      "tp": 385,
+      "fp": 781,
+      "fn": 231,
+      "pos": 616
+     },
+     "bowel_obstruction": {
+      "f1": 0.706766917293233,
+      "tp": 141,
+      "fp": 30,
+      "fn": 87,
+      "pos": 228
+     },
+     "appendicitis": {
+      "f1": 0.5,
+      "tp": 16,
+      "fp": 11,
+      "fn": 21,
+      "pos": 37
+     },
+     "ascites": {
+      "f1": 0.7283582089552239,
+      "tp": 366,
+      "fp": 174,
+      "fn": 99,
+      "pos": 465
+     },
+     "free_air": {
+      "f1": 0.6521739130434783,
+      "tp": 60,
+      "fp": 12,
+      "fn": 52,
+      "pos": 112
+     },
+     "gallstones": {
+      "f1": 0.5584415584415584,
+      "tp": 43,
+      "fp": 29,
+      "fn": 39,
+      "pos": 82
+     },
+     "biliary_ductal_dilation": {
+      "f1": 0.5714285714285714,
+      "tp": 58,
+      "fp": 49,
+      "fn": 38,
+      "pos": 96
+     },
+     "fracture": {
+      "f1": 0.28708133971291866,
+      "tp": 30,
+      "fp": 83,
+      "fn": 66,
+      "pos": 96
+     }
+    },
+    "kidney_set_exact": [
+     25,
+     63
+    ],
+    "vert_set_exact": [
+     3,
+     60
+    ]
+   },
+   "masked": {
+    "micro_f1": 0.8050072219547424,
+    "tp": 2508,
+    "fp": 281,
+    "fn": 934,
+    "unit_macro_f1": 0.7417786609933779,
+    "n_units_macro": 31,
+    "exact_list": 216,
+    "n": 600,
+    "per_disease": {
+     "hepatic_steatosis": {
+      "f1": 0.5428571428571428,
+      "tp": 38,
+      "fp": 6,
+      "fn": 58,
+      "pos": 96
+     },
+     "surgically_absent_gallbladder": {
+      "f1": 0.9,
+      "tp": 144,
+      "fp": 16,
+      "fn": 16,
+      "pos": 160
+     },
+     "splenomegaly": {
+      "f1": 0.7866666666666666,
+      "tp": 59,
+      "fp": 15,
+      "fn": 17,
+      "pos": 76
+     },
+     "hydronephrosis": {
+      "f1": 0.6363636363636364,
+      "tp": 42,
+      "fp": 5,
+      "fn": 43,
+      "pos": 85
+     },
+     "abdominal_aortic_aneurysm": {
+      "f1": 0.6938775510204082,
+      "tp": 51,
+      "fp": 3,
+      "fn": 42,
+      "pos": 93
+     },
+     "atherosclerosis": {
+      "f1": 0.945054945054945,
+      "tp": 1075,
+      "fp": 0,
+      "fn": 125,
+      "pos": 1200
+     },
+     "osteopenia": {
+      "f1": 0.7692307692307693,
+      "tp": 385,
+      "fp": 0,
+      "fn": 231,
+      "pos": 616
+     },
+     "bowel_obstruction": {
+      "f1": 0.706766917293233,
+      "tp": 141,
+      "fp": 30,
+      "fn": 87,
+      "pos": 228
+     },
+     "appendicitis": {
+      "f1": 0.5423728813559322,
+      "tp": 16,
+      "fp": 6,
+      "fn": 21,
+      "pos": 37
+     },
+     "ascites": {
+      "f1": 0.7601246105919003,
+      "tp": 366,
+      "fp": 132,
+      "fn": 99,
+      "pos": 465
+     },
+     "free_air": {
+      "f1": 0.6818181818181818,
+      "tp": 60,
+      "fp": 4,
+      "fn": 52,
+      "pos": 112
+     },
+     "gallstones": {
+      "f1": 0.5850340136054422,
+      "tp": 43,
+      "fp": 22,
+      "fn": 39,
+      "pos": 82
+     },
+     "biliary_ductal_dilation": {
+      "f1": 0.6203208556149733,
+      "tp": 58,
+      "fp": 33,
+      "fn": 38,
+      "pos": 96
+     },
+     "fracture": {
+      "f1": 0.4444444444444444,
+      "tp": 30,
+      "fp": 9,
+      "fn": 66,
+      "pos": 96
+     }
+    },
+    "kidney_set_exact": [
+     25,
+     63
+    ],
+    "vert_set_exact": [
+     3,
+     60
+    ]
+   }
+  },
+  "Y1 自生": {
+   "n_none": 102,
+   "list": {
+    "micro_f1": 0.6877212859368361,
+    "tp": 2428,
+    "fp": 1191,
+    "fn": 1014,
+    "unit_macro_f1": 0.6073045438771205,
+    "n_units_macro": 31,
+    "exact_list": 161,
+    "n": 600,
+    "per_disease": {
+     "hepatic_steatosis": {
+      "f1": 0.5106382978723404,
+      "tp": 36,
+      "fp": 9,
+      "fn": 60,
+      "pos": 96
+     },
+     "surgically_absent_gallbladder": {
+      "f1": 0.8923076923076924,
+      "tp": 145,
+      "fp": 20,
+      "fn": 15,
+      "pos": 160
+     },
+     "splenomegaly": {
+      "f1": 0.7843137254901961,
+      "tp": 60,
+      "fp": 17,
+      "fn": 16,
+      "pos": 76
+     },
+     "hydronephrosis": {
+      "f1": 0.6107784431137725,
+      "tp": 51,
+      "fp": 31,
+      "fn": 34,
+      "pos": 85
+     },
+     "abdominal_aortic_aneurysm": {
+      "f1": 0.7037037037037037,
+      "tp": 57,
+      "fp": 12,
+      "fn": 36,
+      "pos": 93
+     },
+     "atherosclerosis": {
+      "f1": 0.8195488721804511,
+      "tp": 1090,
+      "fp": 370,
+      "fn": 110,
+      "pos": 1200
+     },
+     "osteopenia": {
+      "f1": 0.45901639344262296,
+      "tp": 308,
+      "fp": 418,
+      "fn": 308,
+      "pos": 616
+     },
+     "bowel_obstruction": {
+      "f1": 0.7261146496815286,
+      "tp": 171,
+      "fp": 72,
+      "fn": 57,
+      "pos": 228
+     },
+     "appendicitis": {
+      "f1": 0.509090909090909,
+      "tp": 14,
+      "fp": 4,
+      "fn": 23,
+      "pos": 37
+     },
+     "ascites": {
+      "f1": 0.7375415282392026,
+      "tp": 333,
+      "fp": 105,
+      "fn": 132,
+      "pos": 465
+     },
+     "free_air": {
+      "f1": 0.6595744680851063,
+      "tp": 62,
+      "fp": 14,
+      "fn": 50,
+      "pos": 112
+     },
+     "gallstones": {
+      "f1": 0.5333333333333333,
+      "tp": 36,
+      "fp": 17,
+      "fn": 46,
+      "pos": 82
+     },
+     "biliary_ductal_dilation": {
+      "f1": 0.6136363636363636,
+      "tp": 54,
+      "fp": 26,
+      "fn": 42,
+      "pos": 96
+     },
+     "fracture": {
+      "f1": 0.12021857923497267,
+      "tp": 11,
+      "fp": 76,
+      "fn": 85,
+      "pos": 96
+     }
+    },
+    "kidney_set_exact": [
+     31,
+     63
+    ],
+    "vert_set_exact": [
+     4,
+     60
+    ]
+   },
+   "masked": {
+    "micro_f1": 0.7955439056356488,
+    "tp": 2428,
+    "fp": 234,
+    "fn": 1014,
+    "unit_macro_f1": 0.7098433050072617,
+    "n_units_macro": 31,
+    "exact_list": 217,
+    "n": 600,
+    "per_disease": {
+     "hepatic_steatosis": {
+      "f1": 0.5255474452554745,
+      "tp": 36,
+      "fp": 5,
+      "fn": 60,
+      "pos": 96
+     },
+     "surgically_absent_gallbladder": {
+      "f1": 0.90625,
+      "tp": 145,
+      "fp": 15,
+      "fn": 15,
+      "pos": 160
+     },
+     "splenomegaly": {
+      "f1": 0.7947019867549668,
+      "tp": 60,
+      "fp": 15,
+      "fn": 16,
+      "pos": 76
+     },
+     "hydronephrosis": {
+      "f1": 0.6754966887417219,
+      "tp": 51,
+      "fp": 15,
+      "fn": 34,
+      "pos": 85
+     },
+     "abdominal_aortic_aneurysm": {
+      "f1": 0.7450980392156863,
+      "tp": 57,
+      "fp": 3,
+      "fn": 36,
+      "pos": 93
+     },
+     "atherosclerosis": {
+      "f1": 0.9519650655021834,
+      "tp": 1090,
+      "fp": 0,
+      "fn": 110,
+      "pos": 1200
+     },
+     "osteopenia": {
+      "f1": 0.6666666666666666,
+      "tp": 308,
+      "fp": 0,
+      "fn": 308,
+      "pos": 616
+     },
+     "bowel_obstruction": {
+      "f1": 0.75,
+      "tp": 171,
+      "fp": 57,
+      "fn": 57,
+      "pos": 228
+     },
+     "appendicitis": {
+      "f1": 0.5283018867924528,
+      "tp": 14,
+      "fp": 2,
+      "fn": 23,
+      "pos": 37
+     },
+     "ascites": {
+      "f1": 0.7655172413793103,
+      "tp": 333,
+      "fp": 72,
+      "fn": 132,
+      "pos": 465
+     },
+     "free_air": {
+      "f1": 0.6966292134831461,
+      "tp": 62,
+      "fp": 4,
+      "fn": 50,
+      "pos": 112
+     },
+     "gallstones": {
+      "f1": 0.5454545454545454,
+      "tp": 36,
+      "fp": 14,
+      "fn": 46,
+      "pos": 82
+     },
+     "biliary_ductal_dilation": {
+      "f1": 0.6352941176470588,
+      "tp": 54,
+      "fp": 20,
+      "fn": 42,
+      "pos": 96
+     },
+     "fracture": {
+      "f1": 0.18487394957983194,
+      "tp": 11,
+      "fp": 12,
+      "fn": 85,
+      "pos": 96
+     }
+    },
+    "kidney_set_exact": [
+     31,
+     63
+    ],
+    "vert_set_exact": [
+     4,
+     60
+    ]
+   }
+  },
+  "Y1dec 自生": {
+   "n_none": 102,
+   "list": {
+    "micro_f1": 0.6819803110286774,
+    "tp": 2390,
+    "fp": 1177,
+    "fn": 1052,
+    "unit_macro_f1": 0.6057938491197373,
+    "n_units_macro": 31,
+    "exact_list": 158,
+    "n": 600,
+    "per_disease": {
+     "hepatic_steatosis": {
+      "f1": 0.5106382978723404,
+      "tp": 36,
+      "fp": 9,
+      "fn": 60,
+      "pos": 96
+     },
+     "surgically_absent_gallbladder": {
+      "f1": 0.8923076923076924,
+      "tp": 145,
+      "fp": 20,
+      "fn": 15,
+      "pos": 160
+     },
+     "splenomegaly": {
+      "f1": 0.7843137254901961,
+      "tp": 60,
+      "fp": 17,
+      "fn": 16,
+      "pos": 76
+     },
+     "hydronephrosis": {
+      "f1": 0.6107784431137725,
+      "tp": 51,
+      "fp": 31,
+      "fn": 34,
+      "pos": 85
+     },
+     "abdominal_aortic_aneurysm": {
+      "f1": 0.7037037037037037,
+      "tp": 57,
+      "fp": 12,
+      "fn": 36,
+      "pos": 93
+     },
+     "atherosclerosis": {
+      "f1": 0.8036669213139801,
+      "tp": 1052,
+      "fp": 366,
+      "fn": 148,
+      "pos": 1200
+     },
+     "osteopenia": {
+      "f1": 0.45901639344262296,
+      "tp": 308,
+      "fp": 418,
+      "fn": 308,
+      "pos": 616
+     },
+     "bowel_obstruction": {
+      "f1": 0.7261146496815286,
+      "tp": 171,
+      "fp": 72,
+      "fn": 57,
+      "pos": 228
+     },
+     "appendicitis": {
+      "f1": 0.509090909090909,
+      "tp": 14,
+      "fp": 4,
+      "fn": 23,
+      "pos": 37
+     },
+     "ascites": {
+      "f1": 0.7375415282392026,
+      "tp": 333,
+      "fp": 105,
+      "fn": 132,
+      "pos": 465
+     },
+     "free_air": {
+      "f1": 0.6595744680851063,
+      "tp": 62,
+      "fp": 14,
+      "fn": 50,
+      "pos": 112
+     },
+     "gallstones": {
+      "f1": 0.5333333333333333,
+      "tp": 36,
+      "fp": 17,
+      "fn": 46,
+      "pos": 82
+     },
+     "biliary_ductal_dilation": {
+      "f1": 0.6136363636363636,
+      "tp": 54,
+      "fp": 26,
+      "fn": 42,
+      "pos": 96
+     },
+     "fracture": {
+      "f1": 0.12716763005780346,
+      "tp": 11,
+      "fp": 66,
+      "fn": 85,
+      "pos": 96
+     }
+    },
+    "kidney_set_exact": [
+     31,
+     63
+    ],
+    "vert_set_exact": [
+     4,
+     60
+    ]
+   },
+   "masked": {
+    "micro_f1": 0.7889090609011388,
+    "tp": 2390,
+    "fp": 227,
+    "fn": 1052,
+    "unit_macro_f1": 0.7085207989894696,
+    "n_units_macro": 31,
+    "exact_list": 212,
+    "n": 600,
+    "per_disease": {
+     "hepatic_steatosis": {
+      "f1": 0.5255474452554745,
+      "tp": 36,
+      "fp": 5,
+      "fn": 60,
+      "pos": 96
+     },
+     "surgically_absent_gallbladder": {
+      "f1": 0.90625,
+      "tp": 145,
+      "fp": 15,
+      "fn": 15,
+      "pos": 160
+     },
+     "splenomegaly": {
+      "f1": 0.7947019867549668,
+      "tp": 60,
+      "fp": 15,
+      "fn": 16,
+      "pos": 76
+     },
+     "hydronephrosis": {
+      "f1": 0.6754966887417219,
+      "tp": 51,
+      "fp": 15,
+      "fn": 34,
+      "pos": 85
+     },
+     "abdominal_aortic_aneurysm": {
+      "f1": 0.7450980392156863,
+      "tp": 57,
+      "fp": 3,
+      "fn": 36,
+      "pos": 93
+     },
+     "atherosclerosis": {
+      "f1": 0.9342806394316163,
+      "tp": 1052,
+      "fp": 0,
+      "fn": 148,
+      "pos": 1200
+     },
+     "osteopenia": {
+      "f1": 0.6666666666666666,
+      "tp": 308,
+      "fp": 0,
+      "fn": 308,
+      "pos": 616
+     },
+     "bowel_obstruction": {
+      "f1": 0.75,
+      "tp": 171,
+      "fp": 57,
+      "fn": 57,
+      "pos": 228
+     },
+     "appendicitis": {
+      "f1": 0.5283018867924528,
+      "tp": 14,
+      "fp": 2,
+      "fn": 23,
+      "pos": 37
+     },
+     "ascites": {
+      "f1": 0.7655172413793103,
+      "tp": 333,
+      "fp": 72,
+      "fn": 132,
+      "pos": 465
+     },
+     "free_air": {
+      "f1": 0.6966292134831461,
+      "tp": 62,
+      "fp": 4,
+      "fn": 50,
+      "pos": 112
+     },
+     "gallstones": {
+      "f1": 0.5454545454545454,
+      "tp": 36,
+      "fp": 14,
+      "fn": 46,
+      "pos": 82
+     },
+     "biliary_ductal_dilation": {
+      "f1": 0.6352941176470588,
+      "tp": 54,
+      "fp": 20,
+      "fn": 42,
+      "pos": 96
+     },
+     "fracture": {
+      "f1": 0.19642857142857142,
+      "tp": 11,
+      "fp": 5,
+      "fn": 85,
+      "pos": 96
+     }
+    },
+    "kidney_set_exact": [
+     31,
+     63
+    ],
+    "vert_set_exact": [
+     4,
+     60
+    ]
+   }
+  },
+  "oracle": {
+   "n_none": 54,
+   "list": {
+    "micro_f1": 1.0,
+    "tp": 3442,
+    "fp": 0,
+    "fn": 0,
+    "unit_macro_f1": 1.0,
+    "n_units_macro": 31,
+    "exact_list": 600,
+    "n": 600,
+    "per_disease": {
+     "hepatic_steatosis": {
+      "f1": 1.0,
+      "tp": 96,
+      "fp": 0,
+      "fn": 0,
+      "pos": 96
+     },
+     "surgically_absent_gallbladder": {
+      "f1": 1.0,
+      "tp": 160,
+      "fp": 0,
+      "fn": 0,
+      "pos": 160
+     },
+     "splenomegaly": {
+      "f1": 1.0,
+      "tp": 76,
+      "fp": 0,
+      "fn": 0,
+      "pos": 76
+     },
+     "hydronephrosis": {
+      "f1": 1.0,
+      "tp": 85,
+      "fp": 0,
+      "fn": 0,
+      "pos": 85
+     },
+     "abdominal_aortic_aneurysm": {
+      "f1": 1.0,
+      "tp": 93,
+      "fp": 0,
+      "fn": 0,
+      "pos": 93
+     },
+     "atherosclerosis": {
+      "f1": 1.0,
+      "tp": 1200,
+      "fp": 0,
+      "fn": 0,
+      "pos": 1200
+     },
+     "osteopenia": {
+      "f1": 1.0,
+      "tp": 616,
+      "fp": 0,
+      "fn": 0,
+      "pos": 616
+     },
+     "bowel_obstruction": {
+      "f1": 1.0,
+      "tp": 228,
+      "fp": 0,
+      "fn": 0,
+      "pos": 228
+     },
+     "appendicitis": {
+      "f1": 1.0,
+      "tp": 37,
+      "fp": 0,
+      "fn": 0,
+      "pos": 37
+     },
+     "ascites": {
+      "f1": 1.0,
+      "tp": 465,
+      "fp": 0,
+      "fn": 0,
+      "pos": 465
+     },
+     "free_air": {
+      "f1": 1.0,
+      "tp": 112,
+      "fp": 0,
+      "fn": 0,
+      "pos": 112
+     },
+     "gallstones": {
+      "f1": 1.0,
+      "tp": 82,
+      "fp": 0,
+      "fn": 0,
+      "pos": 82
+     },
+     "biliary_ductal_dilation": {
+      "f1": 1.0,
+      "tp": 96,
+      "fp": 0,
+      "fn": 0,
+      "pos": 96
+     },
+     "fracture": {
+      "f1": 1.0,
+      "tp": 96,
+      "fp": 0,
+      "fn": 0,
+      "pos": 96
+     }
+    },
+    "kidney_set_exact": [
+     63,
+     63
+    ],
+    "vert_set_exact": [
+     60,
+     60
+    ]
+   },
+   "masked": {
+    "micro_f1": 1.0,
+    "tp": 3442,
+    "fp": 0,
+    "fn": 0,
+    "unit_macro_f1": 1.0,
+    "n_units_macro": 31,
+    "exact_list": 600,
+    "n": 600,
+    "per_disease": {
+     "hepatic_steatosis": {
+      "f1": 1.0,
+      "tp": 96,
+      "fp": 0,
+      "fn": 0,
+      "pos": 96
+     },
+     "surgically_absent_gallbladder": {
+      "f1": 1.0,
+      "tp": 160,
+      "fp": 0,
+      "fn": 0,
+      "pos": 160
+     },
+     "splenomegaly": {
+      "f1": 1.0,
+      "tp": 76,
+      "fp": 0,
+      "fn": 0,
+      "pos": 76
+     },
+     "hydronephrosis": {
+      "f1": 1.0,
+      "tp": 85,
+      "fp": 0,
+      "fn": 0,
+      "pos": 85
+     },
+     "abdominal_aortic_aneurysm": {
+      "f1": 1.0,
+      "tp": 93,
+      "fp": 0,
+      "fn": 0,
+      "pos": 93
+     },
+     "atherosclerosis": {
+      "f1": 1.0,
+      "tp": 1200,
+      "fp": 0,
+      "fn": 0,
+      "pos": 1200
+     },
+     "osteopenia": {
+      "f1": 1.0,
+      "tp": 616,
+      "fp": 0,
+      "fn": 0,
+      "pos": 616
+     },
+     "bowel_obstruction": {
+      "f1": 1.0,
+      "tp": 228,
+      "fp": 0,
+      "fn": 0,
+      "pos": 228
+     },
+     "appendicitis": {
+      "f1": 1.0,
+      "tp": 37,
+      "fp": 0,
+      "fn": 0,
+      "pos": 37
+     },
+     "ascites": {
+      "f1": 1.0,
+      "tp": 465,
+      "fp": 0,
+      "fn": 0,
+      "pos": 465
+     },
+     "free_air": {
+      "f1": 1.0,
+      "tp": 112,
+      "fp": 0,
+      "fn": 0,
+      "pos": 112
+     },
+     "gallstones": {
+      "f1": 1.0,
+      "tp": 82,
+      "fp": 0,
+      "fn": 0,
+      "pos": 82
+     },
+     "biliary_ductal_dilation": {
+      "f1": 1.0,
+      "tp": 96,
+      "fp": 0,
+      "fn": 0,
+      "pos": 96
+     },
+     "fracture": {
+      "f1": 1.0,
+      "tp": 96,
+      "fp": 0,
+      "fn": 0,
+      "pos": 96
+     }
+    },
+    "kidney_set_exact": [
+     63,
+     63
+    ],
+    "vert_set_exact": [
+     60,
+     60
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,624 @@
+{
+ "label_set": [
+  {
+   "unit": "liver",
+   "label": "liver",
+   "disease": "hepatic_steatosis",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "hilum",
+   "label": "hepatic hilum and bile ducts",
+   "disease": "biliary_ductal_dilation",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "gallbladder",
+   "label": "gallbladder",
+   "disease": "surgically_absent_gallbladder",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "gallbladder",
+   "label": "gallbladder",
+   "disease": "gallstones",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "spleen",
+   "label": "spleen",
+   "disease": "splenomegaly",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "kidney_right",
+   "label": "right kidney",
+   "disease": "hydronephrosis",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "kidney_left",
+   "label": "left kidney",
+   "disease": "hydronephrosis",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "duodenum",
+   "label": "duodenum",
+   "disease": "bowel_obstruction",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "small_bowel",
+   "label": "small bowel",
+   "disease": "bowel_obstruction",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "colon",
+   "label": "colon",
+   "disease": "bowel_obstruction",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "rlq",
+   "label": "right lower quadrant and appendix",
+   "disease": "appendicitis",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "morison",
+   "label": "hepatorenal recess",
+   "disease": "ascites",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "perisplenic",
+   "label": "perisplenic space",
+   "disease": "ascites",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "pelvic_recess",
+   "label": "pelvic cul-de-sac",
+   "disease": "ascites",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "subdiaphragm",
+   "label": "subdiaphragmatic space",
+   "disease": "free_air",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "ant_abdomen",
+   "label": "anterior abdomen",
+   "disease": "free_air",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "aorta",
+   "label": "abdominal aorta",
+   "disease": "abdominal_aortic_aneurysm",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "aorta",
+   "label": "abdominal aorta",
+   "disease": "atherosclerosis",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "aorta_infrarenal",
+   "label": "infrarenal aortic wall",
+   "disease": "abdominal_aortic_aneurysm",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "aorta_infrarenal",
+   "label": "infrarenal aortic wall",
+   "disease": "atherosclerosis",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "aorta_bifurcation",
+   "label": "aortic bifurcation",
+   "disease": "abdominal_aortic_aneurysm",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "aorta_bifurcation",
+   "label": "aortic bifurcation",
+   "disease": "atherosclerosis",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "cia_right",
+   "label": "right common iliac artery",
+   "disease": "atherosclerosis",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "cia_left",
+   "label": "left common iliac artery",
+   "disease": "atherosclerosis",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "lumbar_spine",
+   "label": "lumbar spine",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_T8",
+   "label": "T8 vertebra",
+   "disease": "fracture",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_T8",
+   "label": "T8 vertebra",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_T9",
+   "label": "T9 vertebra",
+   "disease": "fracture",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_T9",
+   "label": "T9 vertebra",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_T10",
+   "label": "T10 vertebra",
+   "disease": "fracture",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_T10",
+   "label": "T10 vertebra",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_T11",
+   "label": "T11 vertebra",
+   "disease": "fracture",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_T11",
+   "label": "T11 vertebra",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_T12",
+   "label": "T12 vertebra",
+   "disease": "fracture",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_T12",
+   "label": "T12 vertebra",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_L1",
+   "label": "L1 vertebra",
+   "disease": "fracture",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_L1",
+   "label": "L1 vertebra",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_L2",
+   "label": "L2 vertebra",
+   "disease": "fracture",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_L2",
+   "label": "L2 vertebra",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_L3",
+   "label": "L3 vertebra",
+   "disease": "fracture",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_L3",
+   "label": "L3 vertebra",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_L4",
+   "label": "L4 vertebra",
+   "disease": "fracture",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_L4",
+   "label": "L4 vertebra",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_L5",
+   "label": "L5 vertebra",
+   "disease": "fracture",
+   "source": "unit",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "vert_L5",
+   "label": "L5 vertebra",
+   "disease": "osteopenia",
+   "source": "case",
+   "in_list": "if 1"
+  },
+  {
+   "unit": "sacrum",
+   "label": "sacrum",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "hip_right",
+   "label": "right hip",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "hip_left",
+   "label": "left hip",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "pubic",
+   "label": "pubic rami",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "femur_right",
+   "label": "right femur",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "femur_left",
+   "label": "left femur",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "ribs_right",
+   "label": "right ribs overall",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_right_1_4",
+   "label": "right ribs 1-4",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_right_5",
+   "label": "right rib 5",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_right_6",
+   "label": "right rib 6",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_right_7",
+   "label": "right rib 7",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_right_8",
+   "label": "right rib 8",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_right_9",
+   "label": "right rib 9",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_right_10",
+   "label": "right rib 10",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_right_11",
+   "label": "right rib 11",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_right_12",
+   "label": "right rib 12",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "ribs_left",
+   "label": "left ribs overall",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_left_1_4",
+   "label": "left ribs 1-4",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_left_5",
+   "label": "left rib 5",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_left_6",
+   "label": "left rib 6",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_left_7",
+   "label": "left rib 7",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_left_8",
+   "label": "left rib 8",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_left_9",
+   "label": "left rib 9",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_left_10",
+   "label": "left rib 10",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_left_11",
+   "label": "left rib 11",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  },
+  {
+   "unit": "rib_left_12",
+   "label": "left rib 12",
+   "disease": "fracture",
+   "source": "case_bone",
+   "in_list": "never (neg semantics: positives masked)"
+  }
+ ],
+ "checks": {
+  "units_with_bile_duct_label": [
+   "hilum"
+  ],
+  "units_with_appendicitis_label": [
+   "rlq"
+  ],
+  "ascites_units": [
+   "morison",
+   "perisplenic",
+   "pelvic_recess"
+  ],
+  "bowel_units": [
+   "duodenum",
+   "small_bowel",
+   "colon"
+  ],
+  "nonvertebral_bone_units": [
+   "sacrum",
+   "hip_right",
+   "hip_left",
+   "pubic",
+   "femur_right",
+   "femur_left",
+   "ribs_right",
+   "rib_right_1_4",
+   "rib_right_5",
+   "rib_right_6",
+   "rib_right_7",
+   "rib_right_8",
+   "rib_right_9",
+   "rib_right_10",
+   "rib_right_11",
+   "rib_right_12",
+   "ribs_left",
+   "rib_left_1_4",
+   "rib_left_5",
+   "rib_left_6",
+   "rib_left_7",
+   "rib_left_8",
+   "rib_left_9",
+   "rib_left_10",
+   "rib_left_11",
+   "rib_left_12"
+  ],
+  "unit_level_sources": [
+   "kidney_left:hydronephrosis",
+   "kidney_right:hydronephrosis",
+   "vert_L1:fracture",
+   "vert_L2:fracture",
+   "vert_L3:fracture",
+   "vert_L4:fracture",
+   "vert_L5:fracture",
+   "vert_T10:fracture",
+   "vert_T11:fracture",
+   "vert_T12:fracture",
+   "vert_T8:fracture",
+   "vert_T9:fracture"
+  ],
+  "violations": {}
+ },
+ "stats": {
+  "train": {
+   "rows": 15306,
+   "rows_list_none": 3712,
+   "pairs_per_row": {
+    "p50": 3.0,
+    "p95": 12.0,
+    "p99": 19.0,
+    "max": 29.0
+   },
+   "mean_pairs": 3.982359858878871,
+   "list_tokens": {
+    "p50": 27.0,
+    "p95": 88.0,
+    "p99": 127.0,
+    "max": 186.0
+   },
+   "total_tokens": {
+    "p50": 1155.0,
+    "p95": 1294.0,
+    "p99": 1365.9500000000007,
+    "max": 1600.0
+   },
+   "n_over_1536": 4,
+   "n_over_1664": 0
+  },
+  "val": {
+   "rows": 5055,
+   "rows_list_none": 1321,
+   "pairs_per_row": {
+    "p50": 2.0,
+    "p95": 12.0,
+    "p99": 19.0,
+    "max": 26.0
+   },
+   "mean_pairs": 3.8306627101879327,
+   "list_tokens": {
+    "p50": 26.0,
+    "p95": 86.0,
+    "p99": 123.0,
+    "max": 170.0
+   },
+   "total_tokens": {
+    "p50": 1150.0,
+    "p95": 1291.0,
+    "p99": 1369.0,
+    "max": 1590.0
+   },
+   "n_over_1536": 1,
+   "n_over_1664": 0
+  }
+ },
+ "examples": [
+  "Abnormal units: duodenum, small bowel, colon (bowel obstruction)",
+  "Abnormal units: abdominal aorta, infrarenal aortic wall, aortic bifurcation (abdominal aortic aneurysm); abdominal aorta, infrarenal aortic wall, aortic bifurcation, right common iliac artery, left common iliac artery (atherosclerosis); lumbar spine, T8 vertebra, T9 vertebra, T10 vertebra, T11 vertebra, T12 vertebra, L1 vertebra, L2 vertebra, L3 vertebra, L4 vertebra, L5 vertebra (osteopenia); L1 vertebra, L5 vertebra (fracture)",
+  "Abnormal units: liver (hepatic steatosis); hepatorenal recess, perisplenic space, pelvic cul-de-sac (ascites)",
+  "Abnormal units: hepatic hilum and bile ducts (biliary ductal dilation); gallbladder (surgically absent gallbladder); hepatorenal recess, perisplenic space, pelvic cul-de-sac (ascites); abdominal aorta, infrarenal aortic wall, aortic bifurcation, right common iliac artery, left common iliac artery (atherosclerosis)",
+  "Abnormal units: abdominal aorta, infrarenal aortic wall, aortic bifurcation, right common iliac artery, left common iliac artery (atherosclerosis); lumbar spine, T8 vertebra, T9 vertebra, T10 vertebra, T11 vertebra, T12 vertebra, L1 vertebra, L2 vertebra, L3 vertebra, L4 vertebra, L5 vertebra (osteopenia); T11 vertebra, L1 vertebra (fracture)",
+  "Abnormal units: right kidney (hydronephrosis)",
+  "Abnormal units: none",
+  "Abnormal units: gallbladder (gallstones); spleen (splenomegaly); abdominal aorta, infrarenal aortic wall, aortic bifurcation, right common iliac artery, left common iliac artery (atherosclerosis)"
+ ]
+}

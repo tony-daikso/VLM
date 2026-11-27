@@ -1,0 +1,29 @@
+[
+ {
+  "arm": "M1",
+  "n": 600,
+  "cap": 800,
+  "n_cap": 33,
+  "loop": 34,
+  "mean_new_tok": 169.6,
+  "rows_tag_repaired": 0
+ },
+ {
+  "arm": "M2",
+  "n": 600,
+  "cap": 800,
+  "n_cap": 44,
+  "loop": 46,
+  "mean_new_tok": 179.3,
+  "rows_tag_repaired": 0
+ },
+ {
+  "arm": "M2dec",
+  "n": 600,
+  "cap": 800,
+  "n_cap": 0,
+  "loop": 2,
+  "mean_new_tok": 135.9,
+  "rows_tag_repaired": 50
+ }
+]

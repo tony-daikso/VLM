@@ -1,0 +1,83 @@
+[
+ {
+  "arm": "Y1",
+  "n": 600,
+  "cap": 800,
+  "n_cap": 41,
+  "loop": 43,
+  "mean_new_tok": 220.8,
+  "rows_tag_repaired": 0
+ },
+ {
+  "arm": "Y1dec",
+  "n": 600,
+  "cap": 800,
+  "n_cap": 0,
+  "loop": 2,
+  "mean_new_tok": 183.4,
+  "rows_tag_repaired": 0
+ },
+ {
+  "arm": "T1",
+  "n": 600,
+  "cap": 800,
+  "n_cap": 31,
+  "loop": 32,
+  "mean_new_tok": 167.6,
+  "rows_tag_repaired": 0
+ },
+ {
+  "arm": "T1dec",
+  "n": 600,
+  "cap": 800,
+  "n_cap": 0,
+  "loop": 1,
+  "mean_new_tok": 137.2,
+  "rows_tag_repaired": 37
+ },
+ {
+  "arm": "T2",
+  "n": 600,
+  "cap": 800,
+  "n_cap": 33,
+  "loop": 34,
+  "mean_new_tok": 168.9,
+  "rows_tag_repaired": 0
+ },
+ {
+  "arm": "T2dec",
+  "n": 600,
+  "cap": 800,
+  "n_cap": 0,
+  "loop": 2,
+  "mean_new_tok": 136.9,
+  "rows_tag_repaired": 39
+ },
+ {
+  "arm": "O",
+  "n": 600,
+  "cap": 800,
+  "n_cap": 38,
+  "loop": 41,
+  "mean_new_tok": 181.8,
+  "rows_tag_repaired": 0
+ },
+ {
+  "arm": "Y2",
+  "n": 600,
+  "cap": 600,
+  "n_cap": 8,
+  "loop": 12,
+  "mean_new_tok": 142.2,
+  "rows_tag_repaired": 0
+ },
+ {
+  "arm": "Y2dec",
+  "n": 600,
+  "cap": 600,
+  "n_cap": 0,
+  "loop": 0,
+  "mean_new_tok": 137.5,
+  "rows_tag_repaired": 0
+ }
+]

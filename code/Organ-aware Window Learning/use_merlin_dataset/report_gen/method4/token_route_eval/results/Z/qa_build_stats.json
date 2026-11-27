@@ -1,0 +1,397 @@
+{
+ "counts": {
+  "train_cases": 15306,
+  "train_ok": 15301,
+  "train_items": 176957,
+  "train_items_z1": 153068,
+  "train_items_removed": 23889,
+  "z2_canonical_fracture.sites_nonvert": 820,
+  "z2_canonical_bowel_obstruction.type": 1128,
+  "z2_canonical_biliary_ductal_dilation.site": 1896,
+  "val_cases": 600,
+  "val_ok": 600,
+  "val600_items_removed": 1051,
+  "z2_canonical_ascites.hemorrhagic": 1325,
+  "z2_canonical_appendicitis.perforated": 344
+ },
+ "removed_by_reason": {
+  "qwen_flag:bowel_obstruction_type": 9771,
+  "bo:bowel_obstruction": 5887,
+  "bil:site": 3350,
+  "asc:fluid_character": 3261,
+  "bo:bowel_dilation": 3048,
+  "qwen_flag:ascites_character": 2947,
+  "bil:intra_extra_word": 2875,
+  "qwen_flag:biliary_dilation_site": 2379,
+  "app:appendix_non_presence": 2188,
+  "qwen_flag:fracture_site": 1857,
+  "bo:obstruction_word": 1416,
+  "qwen_flag:appendicitis_complication": 1210,
+  "bo:obstruction_site": 1035,
+  "fx:nonvertebral_bone": 823,
+  "asc:cavity_hemorrhage": 263,
+  "bo:bowel_gas_fluid": 244,
+  "asc:hemo_word": 163,
+  "fx:flag_not_vertebral": 115,
+  "fx:site_answer_not_vertebral": 10
+ },
+ "removed_items_by_heldout_attr": {
+  "bowel_obstruction.type 腸阻塞類型": 11142,
+  "biliary_ductal_dilation.site 膽管擴張部位": 4227,
+  "ascites.hemorrhagic 腹水出血性": 3752,
+  "fracture.sites_nonvert 骨折部位－非椎體": 1973,
+  "appendicitis.perforated 闌尾炎穿孔": 2853
+ },
+ "z1_items_by_attr_type": {
+  "presence": 78770,
+  "size": 23431,
+  "location": 15342,
+  "character": 13746,
+  "status": 5908,
+  "complication": 3517,
+  "severity": 3028,
+  "count": 1821,
+  "side": 1699,
+  "other": 1270,
+  "type": 1224,
+  "extent": 1061,
+  "chronicity": 835,
+  "cause": 813,
+  "level": 359,
+  "density": 232,
+  "shape": 12
+ },
+ "all_items_by_attr_type": {
+  "presence": 89368,
+  "size": 25845,
+  "location": 17718,
+  "character": 16892,
+  "status": 6802,
+  "complication": 4454,
+  "severity": 3380,
+  "other": 2570,
+  "type": 2182,
+  "count": 1919,
+  "side": 1758,
+  "extent": 1335,
+  "cause": 998,
+  "chronicity": 976,
+  "level": 485,
+  "density": 261,
+  "shape": 14
+ },
+ "z1_organ_attr_types_ge50": 233,
+ "z1_top_organ_attr": [
+  [
+   "peritoneum|presence",
+   11374
+  ],
+  [
+   "liver|presence",
+   8423
+  ],
+  [
+   "kidney|presence",
+   7172
+  ],
+  [
+   "gallbladder|presence",
+   4867
+  ],
+  [
+   "abdominal wall|presence",
+   4512
+  ],
+  [
+   "colon|presence",
+   4510
+  ],
+  [
+   "liver|size",
+   4160
+  ],
+  [
+   "lung base|presence",
+   4087
+  ],
+  [
+   "kidney|size",
+   3707
+  ],
+  [
+   "kidney|character",
+   3146
+  ],
+  [
+   "liver|character",
+   3025
+  ],
+  [
+   "bowel|presence",
+   2754
+  ],
+  [
+   "liver|location",
+   2540
+  ],
+  [
+   "kidney|location",
+   2538
+  ],
+  [
+   "lymph nodes|presence",
+   2443
+  ],
+  [
+   "pancreas|presence",
+   2387
+  ],
+  [
+   "spine|presence",
+   2164
+  ],
+  [
+   "spleen|presence",
+   2035
+  ],
+  [
+   "appendix|presence",
+   2015
+  ],
+  [
+   "lung|presence",
+   1933
+  ],
+  [
+   "lymph nodes|size",
+   1898
+  ],
+  [
+   "gallbladder|status",
+   1851
+  ],
+  [
+   "bladder|presence",
+   1632
+  ],
+  [
+   "pancreas|size",
+   1359
+  ],
+  [
+   "abdominal wall|size",
+   1353
+  ],
+  [
+   "spleen|size",
+   1264
+  ],
+  [
+   "lung|size",
+   1243
+  ],
+  [
+   "peritoneum|location",
+   1234
+  ],
+  [
+   "abdominal wall|location",
+   1209
+  ],
+  [
+   "colon|complication",
+   1167
+  ],
+  [
+   "abdominal wall|character",
+   1157
+  ],
+  [
+   "lung|location",
+   1121
+  ],
+  [
+   "adrenal|presence",
+   1041
+  ],
+  [
+   "colon|location",
+   1037
+  ],
+  [
+   "peritoneum|size",
+   1030
+  ],
+  [
+   "bile ducts|presence",
+   1024
+  ],
+  [
+   "ureter|presence",
+   984
+  ],
+  [
+   "vessels|presence",
+   966
+  ],
+  [
+   "peritoneal cavity|presence",
+   964
+  ],
+  [
+   "lung base|location",
+   961
+  ],
+  [
+   "uterus|presence",
+   957
+  ],
+  [
+   "aorta|presence",
+   924
+  ],
+  [
+   "ovary|size",
+   807
+  ],
+  [
+   "lung base|size",
+   755
+  ],
+  [
+   "abdomen|presence",
+   752
+  ],
+  [
+   "ovary|presence",
+   751
+  ],
+  [
+   "kidney|side",
+   745
+  ],
+  [
+   "bowel|location",
+   722
+  ],
+  [
+   "stomach|presence",
+   679
+  ],
+  [
+   "adrenal|size",
+   668
+  ],
+  [
+   "pancreas|character",
+   641
+  ],
+  [
+   "liver|count",
+   613
+  ],
+  [
+   "pelvis|presence",
+   606
+  ],
+  [
+   "heart|presence",
+   605
+  ],
+  [
+   "pelvis|size",
+   565
+  ],
+  [
+   "prostate|presence",
+   564
+  ],
+  [
+   "gastrointestinal tract|presence",
+   533
+  ],
+  [
+   "spine|location",
+   510
+  ],
+  [
+   "uterus|size",
+   501
+  ],
+  [
+   "gallbladder|character",
+   442
+  ]
+ ],
+ "z1_cases_with_qa": 15301,
+ "z2_cases_with_qa": 15305,
+ "z1_items_per_case_mean": 10.003790601921443,
+ "heldout_val_questions": {
+  "ascites.hemorrhagic 腹水出血性": 419,
+  "appendicitis.perforated 闌尾炎穿孔": 104,
+  "biliary_ductal_dilation.site 膽管擴張部位": 567,
+  "fracture.sites_nonvert 骨折部位－非椎體": 296,
+  "bowel_obstruction.type 腸阻塞類型": 377
+ },
+ "majority": {
+  "ascites.hemorrhagic": {
+   "value": "no",
+   "train_dist": {
+    "\"no\"": 1164,
+    "\"yes\"": 161
+   }
+  },
+  "appendicitis.perforated": {
+   "value": "no",
+   "train_dist": {
+    "\"no\"": 240,
+    "\"yes\"": 104
+   }
+  },
+  "biliary_ductal_dilation.site": {
+   "value": "intrahepatic",
+   "train_dist": {
+    "\"intrahepatic\"": 835,
+    "\"both\"": 814,
+    "\"extrahepatic\"": 247
+   }
+  },
+  "fracture.sites_nonvert": {
+   "value": [
+    "rib"
+   ],
+   "train_dist": {
+    "[\"rib\"]": 417,
+    "[\"pelvis\"]": 137,
+    "[\"other\"]": 60,
+    "[\"hip_femur\"]": 42,
+    "[\"other\", \"rib\"]": 34,
+    "[\"pelvis\", \"rib\"]": 33,
+    "[\"sacrum\"]": 24,
+    "[\"pelvis\", \"sacrum\"]": 22,
+    "[\"hip_femur\", \"pelvis\"]": 9,
+    "[\"other\", \"pelvis\"]": 8,
+    "[\"other\", \"pelvis\", \"sacrum\"]": 8,
+    "[\"hip_femur\", \"rib\"]": 5,
+    "[\"pelvis\", \"rib\", \"sacrum\"]": 4,
+    "[\"other\", \"sacrum\"]": 3,
+    "[\"hip_femur\", \"pelvis\", \"rib\", \"sacrum\"]": 3,
+    "[\"rib\", \"sacrum\"]": 2,
+    "[\"other\", \"pelvis\", \"rib\", \"sacrum\"]": 2,
+    "[\"other\", \"pelvis\", \"rib\"]": 2,
+    "[\"hip_femur\", \"pelvis\", \"sacrum\"]": 2,
+    "[\"hip_femur\", \"pelvis\", \"rib\"]": 2,
+    "[\"hip_femur\", \"other\", \"pelvis\", \"rib\"]": 1
+   }
+  },
+  "bowel_obstruction.type": {
+   "value": "SBO",
+   "train_dist": {
+    "\"SBO\"": 1017,
+    "\"LBO\"": 87,
+    "\"both\"": 24
+   }
+  }
+ },
+ "val600_trained_items": 1799
+}
