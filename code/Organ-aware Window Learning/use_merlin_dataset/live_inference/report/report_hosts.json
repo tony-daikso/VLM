@@ -1,0 +1,23 @@
+{
+ "_doc": "report_runner.py hosts. mode slurm | plain | local. root = <Tony folder>/owl_live on that host (code/report, models/T_unit_gt_pil, jobs/). env -> report.sh (OWL_PY, OWL_LLM, OWL_RUN, OWL_BATCH, OWL_ROOT). Never put credentials here.",
+ "hosts": {
+  "nano5b": {
+   "mode": "slurm",
+   "via": ["sparks"],
+   "host": "nano5b",
+   "master_check": ["sparks", "nano5b"],
+   "root": "/work/u3254574/Tony/owl_live",
+   "sbatch_args": "-A MST113181 -p dev --gres=gpu:1 -c 8 -t 00:15:00",
+   "poll_s": 30,
+   "timeout_s": 3600
+  },
+  "future_gpu_example": {
+   "mode": "plain",
+   "host": "SOME_GPU_HOST",
+   "root": "/home/USER/Tony/owl_live",
+   "env": {"OWL_ROOT": "/home/USER/Tony/owl_live", "OWL_PY": "/home/USER/Tony/envs/m4tr/bin/python",
+           "OWL_LLM": "/home/USER/Tony/models/Lingshu-7B", "HF_HOME": "/home/USER/Tony/hf_home"},
+   "timeout_s": 1800
+  }
+ }
+}
