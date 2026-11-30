@@ -1,0 +1,35 @@
+{
+ "grade_cue_thr": {
+  "hepatic_steatosis": 0.30355,
+  "ascites": 0.34422,
+  "atherosclerosis": 0.38539
+ },
+ "unit_grade_thresholds": {
+  "kidney": 0.29,
+  "vertebra": 0.24,
+  "hs_grade": 0.32,
+  "asc_amount": 0.37,
+  "ath_grade": 0.45
+ },
+ "cue_thresholds_method1": {
+  "hepatic_steatosis": 0.30355,
+  "surgically_absent_gallbladder": 0.49947,
+  "splenomegaly": 0.32428,
+  "hydronephrosis": 0.33165,
+  "abdominal_aortic_aneurysm": 0.47476,
+  "atherosclerosis": 0.38539,
+  "osteopenia": 0.17244,
+  "bowel_obstruction": 0.33158,
+  "appendicitis": 0.18155,
+  "ascites": 0.34422,
+  "free_air": 0.24239,
+  "gallstones": 0.3406,
+  "biliary_ductal_dilation": 0.36867,
+  "fracture": 0.32507
+ },
+ "source": {
+  "unit_cue_pil.json": "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/OWL/report_gen/m4/improve/data_unit_pil/unit_cue_pil.json",
+  "cue_gt.json": "/media/daikso/Tony/A6000/Tony_backup_20261116/Tony/VLM/OWL/report_gen/m4/cue/cue_gt.json"
+ },
+ "note": "grade item shown iff the disease cue (2-decimal value as written in the prompt) >= grade_cue_thr; unit_grade_thresholds are the train F1 thresholds of the probes (not used to build the prompt, for UI only)"
+}

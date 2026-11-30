@@ -1,0 +1,21 @@
+# 病人資料與大型檔案不進 repo
+cases*/
+server/jobs/
+server/translate_cache.json
+**/.venv/
+demo_video/*.mp4
+demo_video/narration*/
+!demo_video/narration/make_voice.py
+demo_video/keyframes*/
+demo_video/_old/
+demo_video/interim/
+demo_video/qa_*/
+notes/qa/
+notes/redesign_shots/
+notes/abdoct_ref/*.png
+*.nii.gz
+*.png
+*.wav
+*.aiff
+__pycache__/
+.DS_Store

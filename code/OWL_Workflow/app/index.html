@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OWL 腹部 CT 判讀工作站</title>
+<link rel="stylesheet" href="css/app.css?v=20261129-cov">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand"><span class="logo" id="logoMark"></span><span class="bname">OWL 腹部 CT AI 判讀工作站</span></div>
+  <nav id="nav">
+    <button data-nav="worklist" class="on">工作清單</button>
+    <button data-nav="study" disabled title="請先從工作清單開啟病例">分析工作區</button>
+    <button data-nav="model">模型說明</button>
+  </nav>
+  <div class="spacer"></div>
+  <label class="toggle" title="顯示真實放射科報告（Ground truth）與標註，臨床情境不會出現"><input type="checkbox" id="chkResearch"><span class="tg"></span>研究模式</label>
+  <span id="sysState" class="sys" title="">
+    <i></i><span id="sysText">示範模式</span></span>
+  <button id="btnTheme" class="icon ghost" title="切換亮色／暗色主題"></button>
+</header>
+
+<!-- ① 工作清單 -->
+<section id="scrWorklist" class="screen">
+  <div class="page">
+    <div class="page-head">
+      <div>
+        <div class="kicker">WORKLIST</div>
+        <h1>工作清單</h1>
+        <p class="lead">上傳 CT 或從清單開啟病例；分析完成後自動開啟判讀工作區。</p>
+      </div>
+      <div class="wl-tools">
+        <label class="sel-wrap">資料集
+          <select id="selData">
+            <option value="cases">Merlin（驗證集）</option>
+            <option value="cases_cg">CG 10k</option>
+          </select>
+        </label>
+        <button id="btnReload" class="btn">重新整理</button>
+        <button id="btnResetDemo" class="btn" title="清除此資料集所有判讀、簽核紀錄（只存在這台電腦的瀏覽器）">重設示範狀態</button>
+      </div>
+    </div>
+    <div id="dropZone" tabindex="0">
+      <div class="dz-ic" id="dzIcon"></div>
+      <div class="dz-txt">
+        <div class="dz-title">上傳即分析 <span class="tag-sim" id="dzMode">模擬</span></div>
+        <div class="dz-sub">將 DICOM 資料夾、壓縮檔或 NIfTI 拖放到這裡，或 <button id="btnPick" class="link">選擇檔案</button></div>
+        <div class="dz-note" id="dzNote">示範模式：任何檔案都會對應到下一個「待判讀」的示範病例；檔案內容不會被讀取或上傳。</div>
+      </div>
+      <input type="file" id="fileInput" multiple hidden>
+    </div>
+    <div class="card tbl-card">
+      <table id="wlTable">
+        <thead><tr><th>病例</th><th>年齡／性別</th><th>檢查</th><th>AI 結果</th><th>狀態</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div id="wlMsg" class="muted small"></div>
+  </div>
+</section>
+
+<!-- ②–⑤ 分析工作區 -->
+<section id="scrStudy" class="screen" hidden>
+  <div id="caseBar">
+    <button id="btnBack" class="icon ghost" title="回工作清單"></button>
+    <div class="case-t">
+      <div class="ttl"><span id="caseTitle">—</span><span id="phaseChip" class="chip-phase" hidden></span><span id="caseMock" class="tag-sim big" hidden>模擬結果</span></div>
+      <div id="caseSub" class="csub"></div>
+    </div>
+    <div class="info-wrap">
+      <button id="btnInfo" class="icon ghost" title="檢查資訊"></button>
+      <div id="caseInfo" class="pop" hidden></div>
+    </div>
+    <div class="spacer"></div>
+    <div id="plMini" hidden><span class="dot-ok"></span><span id="plMiniText"></span><button id="btnReplay" class="btn sm" hidden title="重新播放 AI 分析流程">重播分析</button></div>
+    <button id="btnNew" class="btn primary"><span id="icNew"></span>新分析</button>
+  </div>
+
+  <div id="mockBanner" class="mock-banner" hidden><span class="mic">!</span><span class="mtxt"></span></div>
+  <div id="studyBody">
+    <main id="center">
+      <div id="vtools">
+        <div class="seg" id="layoutBtns">
+          <button data-layout="quad" class="on"><span class="ic" data-ic="grid"></span>四格</button>
+          <button data-layout="axial">軸狀</button>
+          <button data-layout="coronal">冠狀</button>
+          <button data-layout="sagittal">矢狀</button>
+          <button data-layout="render"><span class="ic" data-ic="cube"></span>3D</button>
+        </div>
+        <div class="spacer"></div>
+        <div class="dd" id="ddWin">
+          <button class="dd-btn" title="窗位（鍵盤 1–4）">窗位：<b id="winName">軟組織</b><span class="ic" data-ic="chev"></span></button>
+          <div class="dd-menu" id="winBtns">
+            <button data-w="400" data-l="40" data-name="軟組織" class="on"><kbd>1</kbd>軟組織<span class="muted">W400 L40</span></button>
+            <button data-w="150" data-l="70" data-name="肝臟"><kbd>2</kbd>肝臟<span class="muted">W150 L70</span></button>
+            <button data-w="1800" data-l="400" data-name="骨骼"><kbd>3</kbd>骨骼<span class="muted">W1800 L400</span></button>
+            <button data-w="1500" data-l="-600" data-name="肺"><kbd>4</kbd>肺<span class="muted">W1500 L−600</span></button>
+          </div>
+        </div>
+        <div class="dd" id="ddLab">
+          <button class="dd-btn" title="器官標示（鍵盤 O 開／關）">標示：<b id="labName">輪廓</b><span class="ic" data-ic="chev"></span></button>
+          <div class="dd-menu" id="labBtns">
+            <button data-mode="outline" class="on">輪廓</button>
+            <button data-mode="fill">填色</button>
+            <button data-mode="off">關</button>
+            <div class="dd-sl"><span>填色透明度</span><input type="range" id="rngLab" min="0.1" max="0.8" step="0.05" value="0.35"></div>
+          </div>
+        </div>
+        <div class="dd" id="ddHeat">
+          <button class="dd-btn icon-dd" title="注意力熱圖設定"><span class="ic" data-ic="heat"></span>熱圖<span class="ic" data-ic="chev"></span></button>
+          <div class="dd-menu wide">
+            <div class="dd-sl"><span>熱圖透明度</span><input type="range" id="rngHeat" min="0" max="1" step="0.05" value="0.65"></div>
+            <div class="dd-sl"><span>熱圖門檻</span><input type="range" id="rngThr" min="0" max="0.9" step="0.01" value="0.15"></div>
+            <div class="muted small">選取發現後顯示模型注意力熱圖（紅黃色），數值越高代表該區對判讀貢獻越大。熱圖來自輔助模型（E3_late），僅供定位參考，判讀分數由各疾病正式模型產生。</div>
+          </div>
+        </div>
+        <button id="btnLab" class="icon on" title="器官標示（O）"><span class="ic" data-ic="layers"></span></button>
+        <button id="btnRuler" class="icon" title="量尺（M）：在 2D 切面上拖曳量測距離"><span class="ic" data-ic="ruler"></span></button>
+        <button id="btnClear" class="icon" title="清除量測"><span class="ic" data-ic="trash"></span></button>
+        <button id="btnReset" class="icon" title="重設視野（R）"><span class="ic" data-ic="reset"></span></button>
+        <button id="btnHelp" class="icon" title="操作說明（?）"><span class="ic" data-ic="info"></span></button>
+      </div>
+      <div id="canvasWrap">
+        <canvas id="gl"></canvas>
+        <div id="tileOv"></div>
+        <div id="bar3d" hidden>
+          <div class="seg dark" id="m3dBtns">
+            <button data-v="front" class="on">前</button><button data-v="back">後</button><button data-v="right">右</button><button data-v="left">左</button><button data-v="top">上</button>
+            <span class="sep"></span><button data-m="volume" id="btnBoneVol" title="以 CT 體積渲染顯示骨骼與軟組織">骨骼影像</button>
+          </div>
+        </div>
+        <div id="vMsg" hidden></div>
+        <div id="attNote" hidden></div>
+        <div id="locHint" hidden></div>
+        <div id="pipeline" class="card">
+          <div class="pl-head">
+            <span class="spin-dot"></span><span id="plTitle">AI 分析中</span><span id="plTime" class="muted"></span>
+            <button id="btnSkip" class="btn sm">略過動畫</button>
+          </div>
+          <ol id="plSteps"></ol>
+          <div class="pl-foot"><button id="btnStopLive" class="btn sm stop" hidden title="停止這個分析（含遠端伺服器上的運算）">停止分析</button></div>
+        </div>
+      </div>
+    </main>
+
+    <aside id="right">
+      <div id="sideMain">
+        <div class="organ-row">
+          <label for="selOrgan">部位</label>
+          <div class="sel-box"><select id="selOrgan"><option value="">全部部位</option></select></div>
+        </div>
+        <div class="tabs" id="sideTabs">
+          <button data-tab="find" class="on">發現</button>
+          <button data-tab="draft">報告草稿<span id="rState" class="tab-badge"></span></button>
+          <button data-tab="meas">量測</button>
+        </div>
+        <div id="tabFind" class="tabp">
+          <div id="mockNote" class="mock-note" hidden><span class="mic">!</span><span class="mtxt"></span></div>
+          <div class="f-count"><span id="fCount"></span><span id="fOrgan" class="muted"></span></div>
+          <div id="fList"><div class="placeholder">等待 AI 判讀…</div></div>
+          <div id="attn" hidden><h3 id="aTitle"></h3><div id="aInfo"></div><div id="aUnits"></div></div>
+        </div>
+        <div id="tabDraft" class="tabp" hidden>
+          <div id="reportCol">
+            <div id="rDraftWrap">
+              <div class="r-actions">
+                <button id="btnCopy" class="btn"><span class="ic" data-ic="copy"></span>複製</button>
+                <button id="btnRestore" class="btn" title="依目前的確認／否決重新產生草稿（捨棄手動修改）"><span class="ic" data-ic="reset"></span>還原原始草稿</button>
+                <span id="draftMock" class="tag-sim" hidden title="報告草稿使用示範病例的預先計算結果，並非本次上傳影像的推論">模擬</span>
+                <span id="saveState" class="muted small"></span>
+              </div>
+              <div id="regenNote" hidden>判讀已變更。<button id="btnRegen" class="btn sm">依目前判讀重新產生草稿</button><span class="muted">（會覆蓋手動修改）</span></div>
+              <textarea id="draft" spellcheck="false" placeholder="等待 AI 報告草稿…" readonly></textarea>
+              <div class="r-sign">
+                <label>簽核醫師 <input type="text" id="signer" value="放射科醫師"></label>
+                <button id="btnSign" class="btn primary" disabled><span class="ic" data-ic="sign"></span>簽核報告</button>
+              </div>
+              <div class="muted small">AI 草稿僅供參考；「可能」等級的項目會註明（請確認），簽核前請逐項確認或否決。</div>
+            </div>
+            <div id="rFinal" hidden>
+              <div class="signed-head"><span class="ic" data-ic="check"></span><span id="signedBy"></span></div>
+              <pre id="finalText"></pre>
+              <div class="r-actions">
+                <button id="btnPrint" class="btn"><span class="ic" data-ic="print"></span>列印／存成 PDF</button>
+                <button id="btnTxt" class="btn"><span class="ic" data-ic="doc"></span>下載 .txt</button>
+                <button id="btnUnsign" class="btn" title="撤回簽核以修改">撤回簽核</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="tabMeas" class="tabp" hidden>
+          <div id="measBox">
+            <div class="muted small meas-note">由器官分割自動量測（推估值），僅供參考。</div>
+            <table id="measTable"><tbody></tbody></table>
+          </div>
+        </div>
+      </div>
+      <div id="gtCol" hidden>
+        <div class="gt-head"><span>真實報告</span><span class="chip research">研究用途</span></div>
+        <div class="muted small">Ground truth 放射科報告，僅供研究比對；臨床使用時不會顯示。</div>
+        <pre id="gtText"></pre>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ⑥ 模型說明 -->
+<section id="scrModel" class="screen" hidden>
+  <div class="page">
+    <div class="page-head">
+      <div>
+        <div class="kicker">PERFORMANCE</div>
+        <h1>可判讀項目與表現</h1>
+        <p class="lead" id="mdlLead"></p>
+      </div>
+      <div class="legend3">
+        <span><i class="hi"></i>≥ 0.90</span><span><i class="mid"></i>0.80 – 0.89</span><span><i class="lo"></i>&lt; 0.80</span>
+      </div>
+    </div>
+    <div id="mdlGrid"></div>
+    <div id="mdlFoot" class="muted small"></div>
+  </div>
+</section>
+
+<footer id="foot">
+  <span>研究用輔助工具 · 判讀結果須經醫師確認</span>
+  <span id="footMode" class="muted"></span>
+  <span class="spacer"></span>
+  <span id="status" class="muted">2D：左鍵移動十字線　3D：左鍵拖曳旋轉　右鍵拖曳：平移　滾輪：縮放　? 操作說明</span>
+</footer>
+
+<div id="helpModal" class="modal" hidden>
+  <div class="modal-card">
+    <div class="modal-head"><h3>操作說明</h3><button id="btnHelpClose" class="icon ghost" title="關閉（Esc）"></button></div>
+    <div class="keys">
+      <div><kbd>1–4</kbd><span>窗位：軟組織／肝臟／骨骼／肺</span></div>
+      <div><kbd>O</kbd><span>器官標示 開／關</span></div>
+      <div><kbd>M</kbd><span>量尺（在切面上拖曳）</span></div>
+      <div><kbd>R</kbd><span>重設視野</span></div>
+      <div><kbd>?</kbd><span>操作說明</span></div>
+      <div><kbd>↑</kbd><kbd>↓</kbd><span>上一項／下一項發現</span></div>
+      <div><kbd>+</kbd><kbd>−</kbd><span>放大／縮小 2D 切面</span></div>
+      <div><kbd>Esc</kbd><span>關閉視窗／選單</span></div>
+    </div>
+    <div class="muted small" style="margin-top:12px">2D 左鍵移動十字線（三切面同步），3D 左鍵拖曳旋轉。2D 與 3D 都可右鍵拖曳平移、滾輪縮放。量尺開啟時，按住 Ctrl 拖曳仍可移動十字線。</div>
+  </div>
+</div>
+
+<div id="toast" hidden></div>
+<div id="printArea"></div>
+<script type="module" src="js/app.js?v=20261129-cov2"></script>
+</body>
+</html>

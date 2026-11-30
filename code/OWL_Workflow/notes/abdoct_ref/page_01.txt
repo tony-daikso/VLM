@@ -1,0 +1,15 @@
+AbdoCT Assist
+A I - A S S I S T E D A B D O M I N A L C T
+AbdoCT Assist
+腹部 CT AI 輔助判讀平台
+上傳 DICOM，自動完成器官辨識、AI 判讀、3D 呈現與結構
+化報告草稿，讓醫師專注在判斷。
+上傳即分析
+3D 視覺化
+結構化草稿
+研究用輔助工具 · 判讀結果須經醫師確認
+肝硬化
+高信心
+脾腫大
+高信心
+3D 器官重建

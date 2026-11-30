@@ -1,0 +1,208 @@
+{
+ "_doc": [
+  "Stage runner config. Each stage: kind = mock | local | remote.",
+  "  mock   : owl_live.mock_stages.<stage>(job_dir, ctx, **opts)  -> copies a demo case, flagged mock:true",
+  "  local  : fn = 'module:function', called fn(job_dir, ctx, **opts)",
+  "  host_pool : remote stage that may run on any of these host refs; the least-busy usable host is chosen ONCE per job when segmentation starts (owl_live/hostpool.py: ssh load probe, skip unreachable / GPU free < min_gpu_free_gb, lowest score, ties -> 'prefer'), recorded in job.vision_host; all vision stages of the job stay there. One running job per host -> as many sync workers as pool hosts. Host vars (hosts.<ref>.vars, e.g. {code_dir}) can be used in the command.",
+  "  remote : RemoteStage (ssh/rsync); use host_ref to pull a profile from 'hosts' (keys there are merged into the stage).",
+  "fatal=false: a failure becomes a warning (job ends 'partial'); async=true: runs after results are ready, in a 2nd worker.",
+  "To go live: replace a stage block with one of the '_remote_examples' (set dry_run=false only when the remote command exists).",
+  "Override the whole file with env OWL_RUNNER_CONFIG=/path/to/other.json."
+ ],
+ "hosts": {
+  "vision_ctrate": {
+   "host": "CT-rate",
+   "remote_dir": "/media/daikso/Tony/owl_live/jobs",
+   "scheduler": "none",
+   "offline_message": "影像推論伺服器未連線",
+   "label_zh": "CT-rate",
+   "gpu_zh": "CT-rate 3080",
+   "vars": {
+    "code_dir": "/media/daikso/Tony/owl_live/code"
+   },
+   "score_bias": 1.5,
+   "_score_bias_doc": "11-29: +1.5 so Spark (≈4× faster) wins while its resident Qwen vLLM inflates its load score (~+1.5–2); CT-rate still taken when Spark is genuinely busy (e.g. an OWL job running there) or unreachable."
+  },
+  "vision_sparks": {
+   "host": "sparks",
+   "remote_dir": "/home/daikso_spark/Desktop/Tony/owl_live/jobs",
+   "scheduler": "none",
+   "offline_message": "影像推論伺服器（Spark）未連線",
+   "label_zh": "Spark",
+   "gpu_zh": "Spark GB10",
+   "vars": {
+    "code_dir": "/home/daikso_spark/Desktop/Tony/owl_live/code"
+   },
+   "score_bias": 0.0
+  },
+  "report_nano5b": {
+   "host": "nano5b",
+   "via": [
+    "sparks"
+   ],
+   "remote_dir": "/work/u3254574/Tony/owl_live/jobs",
+   "scheduler": "slurm",
+   "sbatch_args": "-A MST113181 -p dev --gres=gpu:1 -c 8 -t 00:15:00",
+   "poll_s": 30,
+   "timeout_s": 3600,
+   "offline_message": "報告伺服器未連線（nano5b 需重新登入：ssh -t sparks ssh nano5b）"
+  }
+ },
+ "host_pool_opts": {
+  "_doc": "vision host choice (hostpool.py). score = cpu*min(load1/nproc,2) + gpu_util*util/100 + gpu_mem*used_frac (GB10 unified: 1-MemAvailable/MemTotal) + ram*(1-MemAvailable/MemTotal) + gpu_apps*min(n_apps,4) + owl_jobs*(OWL stage_cli processes on the host) + hosts.<ref>.score_bias; lower = less busy. Measured cold case: Spark ~3.5 min, CT-rate ~12-15 min.",
+  "min_gpu_free_gb": 6,
+  "retry_s": 30,
+  "connect_timeout_s": 5,
+  "probe_timeout_s": 15,
+  "tie_margin": 0.15,
+  "prefer": [
+   "vision_sparks",
+   "vision_ctrate"
+  ],
+  "weights": {
+   "cpu": 1.0,
+   "gpu_util": 1.0,
+   "gpu_mem": 1.0,
+   "ram": 0.5,
+   "gpu_apps": 0.25,
+   "owl_jobs": 1.0
+  }
+ },
+ "stages": {
+  "preprocess": {
+   "kind": "local",
+   "fn": "owl_live.preprocess:preprocess"
+  },
+  "segmentation": {
+   "kind": "remote",
+   "host_pool": [
+    "vision_ctrate",
+    "vision_sparks"
+   ],
+   "inputs": [
+    "input",
+    "out/ct.nii.gz"
+   ],
+   "pull_to": "out",
+   "timeout_s": 1800,
+   "command": "bash {code_dir}/bin/vision.sh segmentation {remote_job_dir} {dataset}",
+   "_doc": "REAL: ingest (DICOM select_convert / NIfTI) + TS --fast Dataset297 + OWL units/emb on the chosen vision host (CT-rate 3080 / Spark GB10) -> out/units_label.nii.gz + labels.json (on this job's ct.nii.gz grid, nearest) + segmentation.json",
+   "merge": "owl_live.vision_io:merge_segmentation"
+  },
+  "features": {
+   "kind": "remote",
+   "host_pool": [
+    "vision_ctrate",
+    "vision_sparks"
+   ],
+   "inputs": [
+    "out/ct.nii.gz"
+   ],
+   "pull_to": "out",
+   "timeout_s": 1800,
+   "command": "bash {code_dir}/bin/vision.sh features {remote_job_dir} {dataset}",
+   "merge": "owl_live.vision_io:merge_features",
+   "_doc": "REAL: model inputs (OWL 29-unit matrix + handcrafted feature scripts) for every disease whose production model is in /media/daikso/Tony/owl_live/models; fracture driver when deployed"
+  },
+  "classification": {
+   "kind": "remote",
+   "host_pool": [
+    "vision_ctrate",
+    "vision_sparks"
+   ],
+   "inputs": [
+    "out/ct.nii.gz"
+   ],
+   "pull_to": "out",
+   "timeout_s": 1800,
+   "command": "bash {code_dir}/bin/vision.sh classification {remote_job_dir} {dataset}",
+   "merge": "owl_live.vision_io:merge_classification",
+   "_doc": "REAL: production models via models/live_loader.py + Platt (fracture per source) + thresholds -> out/case.json; diseases without a saved model -> prob null, status 'pending' (pending_reason model_pending)"
+  },
+  "attention": {
+   "kind": "remote",
+   "host_pool": [
+    "vision_ctrate",
+    "vision_sparks"
+   ],
+   "inputs": [
+    "out/ct.nii.gz"
+   ],
+   "pull_to": "out",
+   "timeout_s": 1800,
+   "command": "bash {code_dir}/bin/vision.sh attention {remote_job_dir} {dataset}",
+   "merge": "owl_live.vision_io:merge_attention",
+   "_doc": "REAL: E3_late (auxiliary model) voxel CAM -> att_<key>.nii.gz on this job's grid + attention fields in case.json"
+  },
+  "report": {
+   "kind": "remote",
+   "host_ref": "report_nano5b",
+   "async": true,
+   "fatal": false,
+   "prepare": "owl_live.report_io:write_prompt",
+   "inputs": [
+    "work/report_prompt.jsonl"
+   ],
+   "pull_to": "work/report_out",
+   "merge": "owl_live.report_io:merge_report",
+   "command": "bash /work/u3254574/Tony/owl_live/code/report/report.sh {in_dir}/report_prompt.jsonl {out_dir}",
+   "_doc": "REAL (11-28): A+ T_unit_gt_pil on nano5b dev via sparks (1 H100, bf16, greedy, ~16 s wall, ~0.1 NT). Prompt from work/report_inputs.json (probs, measurements, HU, kidney/vertebra unit cues, grade cues). Translation = cache + Spark Qwen :8003. Fallback to mock: copy _remote_examples.report_mock here (backup runner_config.json.bak_mock_report_20261128)."
+  }
+ },
+ "_remote_examples": {
+  "segmentation": {
+   "kind": "remote",
+   "host_ref": "vision_ctrate",
+   "inputs": [
+    "out/ct.nii.gz"
+   ],
+   "pull_to": "out",
+   "command": "bash /media/daikso/Tony/owl_live/bin/segment.sh {in_dir}/ct.nii.gz {out_dir}"
+  },
+  "report_plain_gpu_host": {
+   "kind": "remote",
+   "host": "some-gpu-host",
+   "remote_dir": "/home/USER/Tony/owl_live",
+   "scheduler": "none",
+   "async": true,
+   "fatal": false,
+   "offline_message": "報告伺服器未連線",
+   "prepare": "owl_live.report_io:write_prompt",
+   "inputs": [
+    "work/report_prompt.jsonl"
+   ],
+   "pull_to": "work/report_out",
+   "merge": "owl_live.report_io:merge_report",
+   "command": "CUDA_VISIBLE_DEVICES=0 python report.py {in_dir}/report_prompt.jsonl {out_dir}/report.jsonl"
+  },
+  "report_live_nano5b": {
+   "kind": "remote",
+   "host_ref": "report_nano5b",
+   "async": true,
+   "fatal": false,
+   "prepare": "owl_live.report_io:write_prompt",
+   "inputs": [
+    "work/report_prompt.jsonl"
+   ],
+   "pull_to": "work/report_out",
+   "merge": "owl_live.report_io:merge_report",
+   "command": "bash /work/u3254574/Tony/owl_live/code/report/report.sh {in_dir}/report_prompt.jsonl {out_dir}",
+   "_doc": "A+ T_unit_gt_pil on nano5b dev (1 H100, bf16, greedy). Needs work/report_inputs.json from the real vision stages; with mock vision stages the prompt has unknown cues/measurements (warnings in case.json report.prompt_warnings). Translation = Spark Qwen :8003 in merge."
+  },
+  "report_mock": {
+   "kind": "mock",
+   "async": true,
+   "fatal": false,
+   "offline_message": "報告伺服器未連線",
+   "opts": {
+    "pending_s": 6.0,
+    "running_s": 6.0,
+    "simulate_offline": false,
+    "source_by_dataset": {
+     "cases": "cases/AC421364e",
+     "cases_cg": "cases_cg/EX_REDACTED"
+    }
+   }
+  }
+ }
+}
