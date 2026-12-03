@@ -1,0 +1,48 @@
+{
+ "a": {
+  "oof": {
+   "shape_equal": true,
+   "volume_equal": true,
+   "cols_equal_order": true,
+   "all13_equal": true
+  },
+  "dev": {
+   "shape_equal": true,
+   "volume_equal": true,
+   "cols_equal_order": true,
+   "all13_equal": true
+  }
+ },
+ "e": {
+  "oof": [
+   0.8569732838600277,
+   0.8603762200124304
+  ],
+  "dev": [
+   0.8546416457185703,
+   0.8583116323572269
+  ]
+ }
+}
+lymphadenopathy|oof 21424 old {'auroc': 0.8789, 'm2': 0.8441, 'bin5': 0.8232} new {'auroc': 0.8844, 'm2': 0.8517, 'bin5': 0.8306} diff_vs_stackeval 0.00e+00
+lymphadenopathy|dev 2384 old {'auroc': 0.8896, 'm2': 0.8603, 'bin5': 0.8489} new {'auroc': 0.8964, 'm2': 0.8682, 'bin5': 0.8583} diff_vs_stackeval 0.00e+00
+pericardial_effusion|oof 21457 old {'auroc': 0.901, 'm2': 0.8849, 'bin5': 0.8794} new {'auroc': 0.928, 'm2': 0.9165, 'bin5': 0.9145} diff_vs_stackeval 0.00e+00
+pericardial_effusion|dev 2384 old {'auroc': 0.8913, 'm2': 0.8751, 'bin5': 0.868} new {'auroc': 0.9109, 'm2': 0.9029, 'bin5': 0.9037} diff_vs_stackeval 0.00e+00
+consolidation|oof 21291 old {'auroc': 0.8991, 'm2': 0.8934, 'bin5': 0.8797} new {'auroc': 0.9115, 'm2': 0.9066, 'bin5': 0.8955} diff_vs_stackeval 0.00e+00
+consolidation|dev 2384 old {'auroc': 0.8946, 'm2': 0.8815, 'bin5': 0.8665} new {'auroc': 0.9102, 'm2': 0.8999, 'bin5': 0.8881} diff_vs_stackeval 0.00e+00
+coronary_artery_wall_calcification|oof 20598 old {'auroc': 0.9358, 'm2': 0.8109, 'bin5': 0.7974} new {'auroc': 0.9499, 'm2': 0.8602, 'bin5': 0.8375} diff_vs_stackeval 0.00e+00
+coronary_artery_wall_calcification|dev 2384 old {'auroc': 0.9307, 'm2': 0.8039, 'bin5': 0.7909} new {'auroc': 0.9502, 'm2': 0.8601, 'bin5': 0.8325} diff_vs_stackeval 0.00e+00
+arterial_wall_calcification|oof 20598 old {'auroc': 0.9553, 'm2': 0.8357, 'bin5': 0.8206} new {'auroc': 0.9576, 'm2': 0.8462, 'bin5': 0.8305} diff_vs_stackeval 0.00e+00
+arterial_wall_calcification|dev 2384 old {'auroc': 0.9527, 'm2': 0.8225, 'bin5': 0.8093} new {'auroc': 0.9572, 'm2': 0.8426, 'bin5': 0.8296} diff_vs_stackeval 0.00e+00
+lymphadenopathy|oof {'brier_old': 0.054, 'brier_new': 0.0531, 'ece_old': 0.0046, 'ece_new': 0.0026}
+lymphadenopathy|dev {'brier_old': 0.0533, 'brier_new': 0.0517, 'ece_old': 0.0054, 'ece_new': 0.0089}
+pericardial_effusion|oof {'brier_old': 0.0437, 'brier_new': 0.0396, 'ece_old': 0.0055, 'ece_new': 0.0128}
+pericardial_effusion|dev {'brier_old': 0.0424, 'brier_new': 0.0421, 'ece_old': 0.0067, 'ece_new': 0.0113}
+consolidation|oof {'brier_old': 0.0925, 'brier_new': 0.0869, 'ece_old': 0.0099, 'ece_new': 0.0075}
+consolidation|dev {'brier_old': 0.0968, 'brier_new': 0.0899, 'ece_old': 0.0233, 'ece_new': 0.0221}
+coronary_artery_wall_calcification|oof {'brier_old': 0.0794, 'brier_new': 0.0704, 'ece_old': 0.0101, 'ece_new': 0.0058}
+coronary_artery_wall_calcification|dev {'brier_old': 0.0821, 'brier_new': 0.0711, 'ece_old': 0.0184, 'ece_new': 0.0218}
+arterial_wall_calcification|oof {'brier_old': 0.0691, 'brier_new': 0.0673, 'ece_old': 0.0072, 'ece_new': 0.0061}
+arterial_wall_calcification|dev {'brier_old': 0.0696, 'brier_new': 0.0662, 'ece_old': 0.0105, 'ece_new': 0.0123}
+fallback {} {('lymphadenopathy', 'oof'): 60, ('lymphadenopathy', 'dev'): 0, ('pericardial_effusion', 'oof'): 27, ('pericardial_effusion', 'dev'): 0, ('consolidation', 'oof'): 193, ('consolidation', 'dev'): 0, ('coronary_artery_wall_calcification', 'oof'): 886, ('coronary_artery_wall_calcification', 'dev'): 0, ('arterial_wall_calcification', 'oof'): 886, ('arterial_wall_calcification', 'dev'): 0}
+{'lymphadenopathy': 0.0, 'pericardial_effusion': 0.0, 'consolidation': 0.0, 'coronary_artery_wall_calcification': 0.0, 'arterial_wall_calcification': 0.0}
