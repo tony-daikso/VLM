@@ -25,9 +25,23 @@
 
 - **膽泥**（不在 14 類，只做分類 AUC）：C=1e-5 強 L2，val .881 [.838, .918]；排除膽囊已切除者 .868 [.820, .910]（現行 C=0.01：.782／.775）。train OOF .857。
 - **臨床顯著骨折**：
-  - per-unit 集成（B_unit，40 個 unit 的 LR 取 z-score 平均）val .821 [.784, .855]（現行 .782）。
-  - B_unit + S5 + RADAR 融合 val .883 [.855, .910]。
-  - 注意：RADAR 權重為官方 HF checkpoint `checkpoint_radar_plus_finetuned_on_merlin.pth`，作者在 Merlin-CT-Train 微調，id 與監督方式未公開。train OOF .910 可能偏樂觀，不可當證據；val 獨立性只是依模型卡推定（見 improve_1207/fracture/r4/leakage_audit/audit.md）。
+  - **主方案：RADAR 單獨**（凍結 RADAR+ 編碼器的骨骼 10 器官 + 整張影像 embedding，balanced L2 LR，C=3e-4）val AUC .881 [.853, .909]（現行 .782）。
+  - 融合 B_unit + S5 + RADAR val .883 [.855, .910]；與 RADAR 單獨的配對差 -.002 [-.017, +.012]，無顯著差異。train OOF 融合 .910 vs RADAR .889 的差距在 val 消失。
+  - per-unit 集成 B_unit（40 個 unit 的 LR 取 z-score 平均）val .821 [.784, .857]；S5 .782 [.738, .823]。RADAR 單獨相對 B_unit 配對差 +.060 [+.027, +.092]。
+  - 來源：improve_1207/fracture/r4/radar_alone_val.csv；洩漏審查見 improve_1207/fracture/r4/audit.md。
+
+### RADAR 權重說明與疑慮
+
+- 權重（作者明說）：官方 HF `radar-generalist/RADAR` 的 `checkpoint_radar_plus_finetuned_on_merlin.pth`；論文 Science 2026 "An expert-level generalist AI for abdominal CT diagnosis"（DAMO Academy）。https://huggingface.co/radar-generalist/RADAR 、https://github.com/alibaba-damo-academy/damo-radar
+- 預訓練（作者明說）：RAD-CT 424,911 例腹部 CT 與報告，無人工標註。
+- 架構（作者明說）：3D nnU-Net 風格 U-Net + 每器官可學習 query 的 masked cross-attention，輸出 36 器官 x 256 維。損失 = 器官級對比學習 + Dice 分割（TotalSegmentator V1 遮罩）；RADAR+ 多一條全影像對比分支。
+- Merlin 微調（作者明說）：使用 Merlin 報告文字；文件未提標籤，也未說明 val split、early stopping、選模（未說明不等於未做）。
+- 我們的用法：沒有重訓，只凍結抽特徵（5 mm 模擬輸入，TS 遮罩 nearest 重採樣）。
+- 疑慮（推論）：
+  - train 端 OOF 可能偏樂觀，不可當證據。
+  - val 獨立性只依模型卡推定，無法以 id 核對。
+  - 作者自己在 Merlin 的 zero-shot 骨折是最弱項（AUC .683），與我們 probe + 臨床顯著骨折標籤的 .881 設定不同，不可直接比。
+  - 論文全文未能讀取，消融與論文內骨折結果不明。
 
 ## 3. 報告端 val600（Qwen3.8-27B-FP8 評分，temperature 0，同一份 evaluate.py）
 
