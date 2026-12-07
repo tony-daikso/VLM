@@ -1,0 +1,35 @@
+# Merlin 5 mm redo: copy of mw_exp/config_final.yaml with the A6000 paths replaced (rendered by sbatch/00_setup.sh: @M5@ -> merlin_m4 root,
+# @TS_MODEL_DIR@ -> TotalSegmentator Dataset297 (3 mm, --fast) nnU-Net model folder).  Algorithmic parameters are UNCHANGED.
+# output_dir = owl5: owl5/{masks,prep,patches} are symlinks to ts5/{masks,prep,patches} (made by 00_setup.sh BEFORE the first load_cfg(),
+# because load_cfg mkdirs these sub dirs); embeddings go to owl5/{emb,emb_bones,emb_ribs}.
+ct_dir: @M5@/vol5                  # not used (ids always come from --ids-file / the whitelist), kept because load_cfg's case_ids() reads it
+labels_file: @M5@/lists/unused_labels.csv
+split_file: @M5@/lists/split_trval.csv    # train + val rows only; test rows never exist on taipei1
+mask_source: totalsegmentator
+mask_dir: null
+ts_task: total
+ts_fast: true                   # TotalSegmentator --fast = single 3 mm model (Dataset297), same as the thin run
+ts_model_dir: @TS_MODEL_DIR@
+output_dir: @M5@/owl5
+subset_size: null
+device: cuda
+amp: true
+seed: 42
+
+# TRAP: the current mw_exp/organ_map.yaml has 29 units (12 organs + 17 bones added 11-05); the old organ3 token group (12 x 5 windows) came from the
+# 12-unit file.  organ_map_preB.yaml = those 12 units (first 12 lines of organ_map.yaml, verified identical), so it MUST be used here, otherwise
+# extract.py writes emb [29,448] and pack_features5 fails.  Bone / rib units come from organ_map_bones.yaml / organ_map_ribs.yaml (extract_bones.py).
+organ_map_file: organ_map_preB.yaml     # resolved against mw_exp/ (= common.ROOT); code/mw_exp must hold the yaml files
+windows_file: windows.yaml
+finding_map_file: finding_organ_map_preB.yaml   # unused by S1; load_cfg only needs the file to exist
+
+stages_used: [1, 2, 3]
+min_organ_voxels: 100           # on the 3 mm grid (unchanged; small-organ present rates are reported by validate_stage s1a)
+min_stage_weight: 1.0
+tile_overlap: 0.25
+pad_hu: -1024
+extract_tiles_per_batch: 1      # throughput knob only (results unchanged); raise to 4 after the 1-GPU benchmark if memory allows
+cudnn_benchmark: false          # same as the thin run; may be switched on after the benchmark
+metadata_file: @M5@/m4_5mm/inputs/metadata.csv
+bone_emb_dir: @M5@/owl5/emb_bones
+bone_pool: mean

@@ -1,0 +1,9 @@
+scheme,split,exclude_absent_gb,auroc,ci_lo,ci_hi,pos,n
+C=0.01 (current),train_OOF,False,0.8021,0.7682,0.8330,221,15309
+C=0.01 (current),train_OOF,True,0.7809,0.7469,0.8134,221,11928
+C=0.01 (current),val,False,0.7822,0.7095,0.8462,73,5055
+C=0.01 (current),val,True,0.7748,0.7052,0.8389,72,3997
+C=1e-5 (selected),train_OOF,False,0.8570,0.8309,0.8814,221,15309
+C=1e-5 (selected),train_OOF,True,0.8308,0.8021,0.8584,221,11928
+C=1e-5 (selected),val,False,0.8814,0.8376,0.9180,73,5055
+C=1e-5 (selected),val,True,0.8676,0.8198,0.9103,72,3997

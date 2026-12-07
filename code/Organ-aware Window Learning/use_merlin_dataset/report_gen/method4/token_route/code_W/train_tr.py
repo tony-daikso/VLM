@@ -35,6 +35,7 @@ from torch.utils.data import DataLoader
 HERE = Path(__file__).resolve().parent
 for _p in (HERE.parent, HERE / "m4lib", HERE):
     sys.path.insert(0, str(_p))
+import mgpu  # noqa: E402
 from m4_common import BACKBONES  # noqa: E402
 from m4_data import CueGT  # noqa: E402
 from train import load_llm  # noqa: E402
@@ -52,12 +53,12 @@ def md5(p):
     return hashlib.md5(Path(p).read_bytes()).hexdigest() if p and Path(p).exists() else None
 
 
-def gpu_note(min_free_gb, force):
+def gpu_note(min_free_gb, force, idx=0):
     """refuse a GPU another job holds (unified-memory GB10 reports no memory: print and continue only with --force-gpu)."""
     try:
         out = subprocess.run(["nvidia-smi", "--query-gpu=memory.used,memory.total", "--format=csv,noheader,nounits"],
                              capture_output=True, text=True, timeout=20).stdout.strip().splitlines()
-        used, total = (float(x) for x in out[0].split(","))
+        used, total = (float(x) for x in out[min(idx, len(out) - 1)].split(","))
     except Exception:  # noqa: BLE001
         print("[gpu] nvidia-smi gives no memory numbers (GB10?)", flush=True)
         if not force:
@@ -106,6 +107,8 @@ def build(a, device):
 
 
 def save(model, a, out_dir, extra):
+    if int(os.environ.get("RANK", "0")) != 0:      # torchrun: only rank 0 writes checkpoints
+        return
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     torch.save(model.unit_tok.state_dict(), out_dir / "unit_tokenizer.pt")
@@ -139,7 +142,7 @@ def ans_sums(ce, sel, aid, J):
 
 
 @torch.no_grad()
-def evaluate(model, dl, device, amp, aux_weight):
+def evaluate(model, dl, device, amp, aux_weight, world=1):
     model.eval()
     tot = n = 0
     aux_tot = aux_n = 0
@@ -151,7 +154,21 @@ def evaluate(model, dl, device, amp, aux_weight):
         if o.aux_loss is not None:
             aux_tot, aux_n = aux_tot + o.aux_loss.item(), aux_n + 1
     model.train()
+    if world > 1:                                    # val batches are dealt round-robin over ranks; sum the partial sums
+        tot, n, aux_tot, aux_n = mgpu.all_sum([tot, n, aux_tot, aux_n], device, world)
     return tot / max(n, 1), (aux_tot / aux_n if aux_n else None)
+
+
+def make_val_loader(ds_va, a, col, rank, world):
+    """single process: the plain sequential loader. torchrun: the same micro-bs batches, dealt round-robin over ranks
+    (each batch is evaluated exactly once, so the pooled val numbers equal the single-process ones)."""
+    if world == 1:
+        return DataLoader(ds_va, batch_size=a.micro_bs, shuffle=False, collate_fn=col, num_workers=a.num_workers,
+                          pin_memory=False)
+    n = len(ds_va)
+    batches = [list(range(i, min(i + a.micro_bs, n))) for i in range(0, n, a.micro_bs)]
+    return DataLoader(ds_va, batch_sampler=mgpu.batches_for_rank(batches, rank, world), collate_fn=col,
+                      num_workers=a.num_workers, pin_memory=False)
 
 
 def main():
@@ -222,6 +239,10 @@ def main():
                     "in <out>/ckpt every n steps (1-epoch runs only)")
     ap.add_argument("--resume", action="store_true", help="continue from <out>/ckpt (weights, optimizer, step; the "
                     "fixed sample order skips the micro-batches already done)")
+    ap.add_argument("--dist-accum", default="split", choices=["split", "keep"],
+                    help="torchrun only. split (default): per-rank grad-accum = --grad-accum / world, so the effective batch "
+                         "(micro-bs x grad-accum summed over ranks), step count and LR schedule equal the single-GPU run; "
+                         "keep: every rank keeps --grad-accum (effective batch = world x larger, fewer steps; scale lr yourself)")
     a = ap.parse_args()
     if a.stage == 1 and (a.aux_weight or a.pos_line_weight != 1.0):
         sys.exit("stage 1 is the shared plain-LM stage (no aux / no line weights)")
@@ -241,9 +262,16 @@ def main():
         print(f"[resume] from {ck} at step {resume_state['step']}", flush=True)
     random.seed(a.seed + (resume_state["step"] if resume_state else 0))
     torch.manual_seed(a.seed)
-    device = torch.device(a.device)
+    rank, world, device = mgpu.init(a.device)
+    ga = a.grad_accum
+    if world > 1 and a.dist_accum == "split":
+        if a.grad_accum % world:
+            sys.exit(f"--grad-accum {a.grad_accum} is not divisible by world size {world}: use a divisor, or --dist-accum keep")
+        ga = a.grad_accum // world
+    a.world_size = world
+    print(f"[dist] world {world}; micro-bs {a.micro_bs} x grad-accum/rank {ga} x world {world} = effective batch {a.micro_bs * ga * world}", flush=True)
     if device.type == "cuda":
-        gpu_note(a.min_free_gb, a.force_gpu)
+        gpu_note(a.min_free_gb, a.force_gpu, mgpu.local_rank())
         if a.no_cudnn_sdp:
             torch.backends.cuda.enable_cudnn_sdp(False)
             print("[sdpa] cuDNN SDPA backend disabled", flush=True)
@@ -266,20 +294,33 @@ def main():
     ds_va = TRDataset(root / "data/val.jsonl", tk, layout, feat_root, a.max_len, a.val_n, a.backbone, False,
                       None, 1.0, use_aux, a.aux_fx_other, with_labels=True)
     col = functools.partial(collate, pad_id=tk.pad_token_id, train=True)
+    sampler_tr = None
     if a.ckpt_every or a.resume:                                     # fixed sample order (resumable, 1 epoch)
         order = torch.randperm(len(ds_tr), generator=torch.Generator().manual_seed(a.seed)).tolist()
-        n_full = len(order) // a.micro_bs * a.micro_bs
-        skip = resume_state["step"] * a.grad_accum * a.micro_bs if resume_state else 0
-        n_steps_epoch = n_full // a.micro_bs // a.grad_accum
-        dl_tr = DataLoader(ds_tr, batch_size=a.micro_bs, sampler=order[skip:n_full], collate_fn=col,
-                           num_workers=a.num_workers, pin_memory=False, drop_last=True,
-                           persistent_workers=a.num_workers > 0)
+        if world == 1:
+            n_full = len(order) // a.micro_bs * a.micro_bs
+            skip = resume_state["step"] * ga * a.micro_bs if resume_state else 0
+            n_steps_epoch = n_full // a.micro_bs // ga
+            dl_tr = DataLoader(ds_tr, batch_size=a.micro_bs, sampler=order[skip:n_full], collate_fn=col,
+                               num_workers=a.num_workers, pin_memory=False, drop_last=True,
+                               persistent_workers=a.num_workers > 0)
+        else:                                                        # micro-batch j of every optimizer step -> rank j % world
+            gm = ga * world                                          # global micro-batches per optimizer step
+            n_micro = len(order) // a.micro_bs // gm * gm
+            n_steps_epoch = n_micro // gm
+            skip_m = resume_state["step"] * gm if resume_state else 0
+            batches = [order[i * a.micro_bs:(i + 1) * a.micro_bs] for i in range(skip_m, n_micro)]
+            dl_tr = DataLoader(ds_tr, batch_sampler=mgpu.batches_for_rank(batches, rank, world), collate_fn=col,
+                               num_workers=a.num_workers, pin_memory=False, persistent_workers=a.num_workers > 0)
     else:
         n_steps_epoch = None
-        dl_tr = DataLoader(ds_tr, batch_size=a.micro_bs, shuffle=True, collate_fn=col, num_workers=a.num_workers,
-                           pin_memory=False, drop_last=True, persistent_workers=a.num_workers > 0)
-    dl_va = DataLoader(ds_va, batch_size=a.micro_bs, shuffle=False, collate_fn=col, num_workers=a.num_workers,
-                       pin_memory=False)
+        if world > 1:
+            from torch.utils.data.distributed import DistributedSampler
+            sampler_tr = DistributedSampler(ds_tr, num_replicas=world, rank=rank, shuffle=True, seed=a.seed, drop_last=True)
+        dl_tr = DataLoader(ds_tr, batch_size=a.micro_bs, shuffle=sampler_tr is None, sampler=sampler_tr, collate_fn=col,
+                           num_workers=a.num_workers, pin_memory=False, drop_last=True,
+                           persistent_workers=a.num_workers > 0)
+    dl_va = make_val_loader(ds_va, a, col, rank, world)
 
     groups = [{"name": "tokenizer", "params": list(model.unit_tok.parameters()),
                "lr": a.lr if a.stage == 1 else a.tok_lr}]
@@ -288,10 +329,15 @@ def main():
     if model.aux is not None:
         groups.append({"name": "aux", "params": list(model.aux.parameters()), "lr": a.aux_lr})
     n_train = {g["name"]: sum(p.numel() for p in g["params"]) for g in groups}
+    all_params = [p for g in groups for p in g["params"]]
+    if world > 1:                                                    # same start weights, rank-specific dropout / cue sampling
+        mgpu.sync_params(all_params, world)
+        torch.manual_seed(a.seed + 1000 * rank)
+        random.seed(a.seed + 1000 * rank)
     print(f"[model] arm {a.arm}; trainable {json.dumps({k: round(v / 1e6, 2) for k, v in n_train.items()})} M; "
           f"n_img {model.unit_tok.n_img} units {model.unit_tok.U}; train {len(ds_tr)} val {len(ds_va)}", flush=True)
     opt = torch.optim.AdamW(groups, weight_decay=0.0, betas=(0.9, 0.999))
-    steps_per_epoch = n_steps_epoch or len(dl_tr) // a.grad_accum
+    steps_per_epoch = n_steps_epoch or len(dl_tr) // ga
     total = max(1, int(steps_per_epoch * a.epochs))
     if a.max_steps:
         total = min(total, a.max_steps) if steps_per_epoch else a.max_steps
@@ -306,14 +352,14 @@ def main():
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     new_log = not (out / "log.csv").exists()
-    log = open(out / "log.csv", "a")
+    log = open(out / "log.csv", "a") if rank == 0 else open(os.devnull, "w")
     if new_log:
         log.write("step,epoch,loss,lm_plain,aux,aux_l1,aux_l2,val_lm,val_aux,lr,sec,peak_gb,sec_per_step,con,gap,viol\n")
     model.train()
     step, micro, best, t0 = 0, 0, float("inf"), time.time()
     if resume_state:
         opt.load_state_dict(resume_state["opt"])
-        step, micro = resume_state["step"], resume_state["step"] * a.grad_accum
+        step, micro = resume_state["step"], resume_state["step"] * ga
         print(f"[resume] optimizer restored, step {step}/{total}", flush=True)
     run = {"loss": [], "lm": [], "aux": [], "a1": [], "a2": [], "con": [], "gap": [], "viol": []}
     epoch, t_last = 0, time.time()
@@ -322,6 +368,8 @@ def main():
         torch.cuda.reset_peak_memory_stats()
     while step < total:
         epoch += 1
+        if sampler_tr is not None:
+            sampler_tr.set_epoch(epoch)
         for b in dl_tr:
             ids_, att_, lab_ = b["input_ids"].to(device), b["attention_mask"].to(device), b["labels"].to(device)
             tok_, msk_ = b["tok"].to(device), b["mask"].to(device)
@@ -364,7 +412,7 @@ def main():
                         run["con"].append(con.item())
                         run["gap"].append(gap.mean().item())
                         run["viol"].append((gap < a.con_margin).float().mean().item())
-            (loss / a.grad_accum).backward()
+            (loss / ga).backward()
             prev = (b["case_id"][0], tok_[:1].detach(), msk_[:1].detach())
             run["loss"].append(loss.item())
             run["lm"].append(o.lm_loss_plain.item())
@@ -374,15 +422,17 @@ def main():
                 run["a1"].append(pl[0].item())
                 run["a2"].append(pl[-1].item())
             micro += 1
-            if micro % a.grad_accum:
+            if micro % ga:
                 continue
             set_lr(step)
-            torch.nn.utils.clip_grad_norm_([p for g in groups for p in g["params"]], 1.0)
+            mgpu.allreduce_grads(all_params, world)                      # no-op without torchrun
+            torch.nn.utils.clip_grad_norm_(all_params, 1.0)
             opt.step()
             opt.zero_grad(set_to_none=True)
             step += 1
             if step % a.log_every == 0 or step == total:
-                mean = {k: (sum(v) / len(v) if v else float("nan")) for k, v in run.items()}
+                mean = mgpu.mean_over_ranks(run, device, world) if world > 1 else \
+                    {k: (sum(v) / len(v) if v else float("nan")) for k, v in run.items()}
                 peak = torch.cuda.max_memory_allocated() / 2 ** 30 if device.type == "cuda" else 0
                 sps = (time.time() - t_last) / (a.log_every if step % a.log_every == 0 else (step % a.log_every))
                 t_last = time.time()
@@ -397,19 +447,21 @@ def main():
                 log.flush()
                 run = {k: [] for k in run}
             if a.ckpt_every and step % a.ckpt_every == 0 and step < total:
-                tmp = out / "ckpt_tmp"
-                save(model, a, tmp, {"step": step, "epoch": epoch, "resumable": True})
-                torch.save({"step": step, "opt": opt.state_dict()}, tmp / "state.pt")
-                import shutil
-                if (out / "ckpt").exists():
-                    shutil.rmtree(out / "ckpt")
-                tmp.rename(out / "ckpt")
-                print(f"[ckpt] step {step}", flush=True)
+                if rank == 0:
+                    tmp = out / "ckpt_tmp"
+                    save(model, a, tmp, {"step": step, "epoch": epoch, "resumable": True})
+                    torch.save({"step": step, "opt": opt.state_dict()}, tmp / "state.pt")
+                    import shutil
+                    if (out / "ckpt").exists():
+                        shutil.rmtree(out / "ckpt")
+                    tmp.rename(out / "ckpt")
+                    print(f"[ckpt] step {step}", flush=True)
+                mgpu.barrier(world)
             if a.save_every_steps and step % a.save_every_steps == 0:
                 save(model, a, out / f"step_{step}", {"step": step, "epoch": epoch})
             if step >= total:
                 break
-        vl, va = evaluate(model, dl_va, device, amp, a.aux_weight)
+        vl, va = evaluate(model, dl_va, device, amp, a.aux_weight, world)
         print(f"[epoch {epoch}] val lm {vl:.4f} val aux {va}", flush=True)
         log.write(f"{step},{epoch},,,,,,{vl:.5f},{'' if va is None else f'{va:.5f}'},,{time.time() - t0:.0f},,\n")
         log.flush()
@@ -422,6 +474,7 @@ def main():
                                    "peak_gb": peak,
                                    "sec": round(time.time() - t0)})
     print(f"done {out} peak {peak:.1f} GB", flush=True)
+    mgpu.cleanup(world)
 
 
 if __name__ == "__main__":

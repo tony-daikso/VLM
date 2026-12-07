@@ -1,0 +1,2 @@
+scheme,oof_auc,oof_lo,oof_hi,oof_pos,oof_n,val_auc,val_lo,val_hi,val_pos,val_n
+base_C0.00001,0.8570,0.8311,0.8811,221,15309,0.8814,0.8383,0.9181,73,5055
