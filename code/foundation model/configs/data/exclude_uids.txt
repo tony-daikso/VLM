@@ -1,0 +1,8 @@
+# 已確認「來源檔本身損毀」而必須排除的影像 uid（每行一個，# 開頭為註解）
+# 2026-12-08：全量快取建構失敗，並以 HF lfs.oid 比對確認本機位元組與 HF 完全一致，即來源損毀（非傳輸損毀）。
+cancerverse/CV_00000989
+cancerverse/CV_00001641
+cancerverse/CV_00004290
+cancerverse/CV_00005128
+# TotalSegmentator v1 s0864：zip 成員 bad CRC（v1 已因與 v2 重複而不進 SSL 池，仍列入以防萬一）
+totalsegmentator_v1/s0864

@@ -219,3 +219,69 @@ def test_dedup_never_within_same_dataset_and_unlisted_ignored():
     c = cand([["msd/1", "msd/2"], ["luna16/1", "flare_pancancer/1"]])
     p, st = select_pool(df, "ssl", dup_candidates=c)
     assert len(p) == 4
+
+
+# ---- val 洩漏防護：dup_of_heldout ----
+def test_dup_of_heldout_excludes_train_with_val_or_test_member():
+    df = mk([rec("pants", "1"), rec("abdomenatlas", "1", split="val"),          # 組 0：train pants + val abdomenatlas
+             rec("kits", "1"), rec("msd", "1", split="test_locked"),            # 組 1：train kits + test_locked msd
+             rec("amos22", "1"), rec("luna16", "1", split="test"),              # 組 2：train amos22 + test luna16（luna16 不在去重清單）
+             rec("cads", "1"), rec("cads", "2"),                                # 組 3：純 train
+             rec("lumos", "1")])                                                # 無群組
+    c = cand([["pants/1", "abdomenatlas/1"], ["kits/1", "msd/1"], ["amos22/1", "luna16/1"], ["cads/1", "cads/2"]])
+    p, st = select_pool(df, "ssl", include_val=False, dup_candidates=c)
+    assert uids(p) == {"cads/1", "cads/2", "lumos/1"}
+    assert st["excluded_by_reason"]["dup_of_heldout"] == 3
+    assert st["excluded_by_reason_dataset"]["dup_of_heldout"] == {"pants": 1, "kits": 1, "amos22": 1}
+
+
+def test_dup_of_heldout_not_applied_when_include_val_and_never_test():
+    df = mk([rec("pants", "1"), rec("abdomenatlas", "1", split="val"), rec("kits", "1"), rec("msd", "1", split="test")])
+    c = cand([["pants/1", "abdomenatlas/1"], ["kits/1", "msd/1"]])
+    p, st = select_pool(df, "ssl", include_val=True, dup_candidates=c)
+    assert "dup_of_heldout" not in st["excluded_by_reason"]
+    assert "msd/1" not in uids(p)                      # test 永遠不進池
+    assert {"abdomenatlas/1", "kits/1"} <= uids(p)     # 高優先序者保留；pants/1 由一般去重處理
+
+
+def test_dup_of_heldout_independent_of_priority_and_orient_of_heldout_member():
+    # heldout 成員不在優先序清單（luna16）、且本身 orient 不 ok：train 成員仍須排除
+    df = mk([rec("amos22", "1"), rec("luna16", "1", split="val", orient="flip")])
+    c = cand([["amos22/1", "luna16/1"]])
+    p, st = select_pool(df, "ssl", include_val=False, dup_candidates=c)
+    assert len(p) == 0 and st["excluded_by_reason"]["dup_of_heldout"] == 1
+    # 無 dup_candidates 時不報錯，記錄略過
+    p2, st2 = select_pool(df, "ssl", include_val=False, exclude_dup=False, dup_candidates=pd.DataFrame(
+        columns=["group_id", "basis", "uid", "dataset", "case_id"]))
+    assert uids(p2) == {"amos22/1"}
+
+
+def test_dup_of_heldout_same_dataset_group_and_alias_sync():
+    # 同資料集內 train／val 同群也排除；別名 radgenome 的 val 透過同步後的 split 一併生效
+    df = mk([rec("ctrate", "a"), rec("radgenome", "a", split="val"), rec("cads", "1"), rec("cads", "2", split="val")])
+    c = cand([["ctrate/a", "radgenome/a"], ["cads/1", "cads/2"]])
+    p, st = select_pool(df, "ssl", include_val=False, dup_candidates=c)
+    assert len(p) == 0 or uids(p) == set()
+    assert st["excluded_by_reason_dataset"].get("dup_of_heldout", {}).get("cads") == 1
+
+
+def test_source_corrupt_exclusion_file(tmp_path):
+    f = tmp_path / "ex.txt"
+    f.write_text("# 註解\ncads/1  # 行尾註解\n\nlumos/9\n")
+    df = mk([rec("cads", "1"), rec("cads", "2"), rec("lumos", "1"), rec("cads", "3", split="val")])
+    p, st = select_pool(df, "ssl", exclude_dup=False, exclude_uids_file=str(f))
+    assert uids(p) == {"cads/2", "lumos/1"}
+    assert st["excluded_by_reason"]["source_corrupt"] == 1 and st["source_corrupt_listed"] == 2
+    # 檔案不存在 -> 略過
+    p2, st2 = select_pool(df, "ssl", exclude_dup=False, exclude_uids_file=str(tmp_path / "none.txt"))
+    assert "cads/1" in uids(p2) and "source_corrupt" not in st2["excluded_by_reason"]
+    # val 池也適用
+    p3, _ = select_pool(df, "ssl", include_val=True, exclude_dup=False, exclude_uids_file=str(f))
+    assert "cads/1" not in uids(p3) and "cads/3" in uids(p3)
+
+
+def test_default_exclude_file_has_real_uid_format():
+    from fm.data.pool import DEFAULT_EXCLUDE_UIDS, load_exclude_uids
+    u = load_exclude_uids()
+    if u:
+        assert all("/" in x for x in u) and "totalsegmentator_v1/s0864" in u

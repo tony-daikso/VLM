@@ -4,6 +4,23 @@
 - 體素估計：shape×spacing 換算到 1.5 mm 等向（`estimate_voxels`）；CT-RATE 家族（ctrate/radgenome/ctrate_rexg）manifest 的 shape 只是 npz 外層位元組長度，改用 300 個 npz 的真實 shape×affine 抽樣平均物理體積 48.06 L（平均 Z 層數 68.5）代入，為估計值。
 - 1.5 mm 等向下 1 G voxel = int16 約 2 GB（未壓縮）；快取為壓縮格式，實際較小。
 
+## 2026-12-08 更新：dup_of_heldout 與 source_corrupt（以下為最新；下方原表為更早版本，未含別名切分同步與這兩項，僅供參考）
+
+`select_pool` 新增兩條明確規則（見 fm/data/pool.py 檔頭）：(1) `source_corrupt`：讀 configs/data/exclude_uids.txt（5 筆：CancerVerse 4、totalsegmentator_v1/s0864）；
+(2) `dup_of_heldout`（include_val=False）：train 記錄的指紋群組內任何成員屬於 val／test／test_locked（別名同步後的 split）即排除。
+實測（ALL.parquet 148,961 筆＋dup_candidates，程式 `_runs/cmp_heldout_1208.py`；「前」= commit f2b5238 的 pool.py）：
+
+| task=ssl | 前 | 後 |
+|---|---|---|
+| include_val=False 池大小 | **96,555** | **93,534**（-3,021：-3,017 為 dup_of_heldout 淨增＋4 為 source_corrupt；其餘 dup_lower_priority 因保留者被排除而減少 1,220） |
+| 排除原因 | dup_lower_priority 27,863；split_not_allowed 16,091；split_test 5,476；orient_not_ok 2,976 | dup_lower_priority 26,643；split_not_allowed 16,091；split_test 5,476；**dup_of_heldout 4,236**；orient_not_ok 2,976；**source_corrupt 5** |
+| include_val=True 池大小 | 107,341 | 107,337（-4：CancerVerse 損毀來源） |
+| 檢查：train 池與 heldout 同指紋群組的交集 | （偶然靠 build_done_maps 避開）| **0** |
+
+dup_of_heldout 4,236 筆的資料集分布：totalsegmentator_v2 1,082、totalsegmentator_v1 1,081、flare_task4 755、abdomenatlas 538、pants 341、flare_pancancer 281、msd 144、ctspine1k 9、ctrate 2、radgenome 2、luna16 1。
+相對舊池淨移除 3,021：totalsegmentator_v2 1,082（整個資料集：其 TS v1 對應影像在 val）、flare_task4 699、abdomenatlas 538、pants 341、flare_pancancer 208、msd 144、cancerverse 4（損毀）、ctspine1k 2、ctrate 2、luna16 1；無新增。
+（舊文件的「train_missing 207 中 203 筆」現在由 dup_of_heldout 明確排除；train_mae.load_pools 的 info 另分 `train_missing`（真缺快取）、`train_excluded_dup_of_heldout`、`train_not_in_both`。）
+
 ## task=ssl, include_val=False
 
 - 池大小：**99,388** / 148,961；估計總體素 **1798.6 G**（無法估計的列 0）

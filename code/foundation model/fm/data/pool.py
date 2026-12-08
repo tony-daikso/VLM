@@ -1,6 +1,8 @@
 """預訓練／下游資料池選擇：從 manifest (ALL.parquet) 依任務、切分、授權與去重規則挑出可用記錄。
 
 規則摘要（順序即「排除原因」的記錄順序，每筆只記第一個命中的原因）：
+ -1. 來源檔損毀清單（exclude_uids_file，預設 <專案根>/configs/data/exclude_uids.txt，每行一個 uid，# 註解；檔案不存在就略過）
+     -> source_corrupt（最先判斷，所有任務／切分皆適用，stats['source_corrupt_listed'] 記錄清單筆數）
   0. 別名切分同步（sync_alias_splits，在所有排除規則之前）：ctrate／radgenome／ctrate_rexg 共用同一批 CT-RATE
      影像（case_id 相同即同一影像）。同一影像的所有記錄 split 取最嚴格者（test_locked > test > val > unassigned > train）；
      別名（radgenome／ctrate_rexg）在 ctrate 找不到對應影像者標 unassigned。stats['alias_sync'] 記錄筆數與原因。
@@ -15,6 +17,10 @@
        rpt: 沒有 report／vqa 標註且 report_ref 為空 -> task_no_label
   6. exclude_windowed=True 時排除 intensity_kind=='windowed_uint8'
   7. extra_filters（callable(df)->bool mask、{欄位: 值或值清單} dict，或兩者的 list）-> extra_filter
+  7b. include_val=False 且有 dup_candidates 時（val 洩漏防護，明確規則，不依賴去重優先序）：
+     某記錄的指紋群組（dup_candidates 同 group_id）中，只要有**任何成員**（不論資料集、不論該成員是否通過其他排除規則）
+     的 split 屬於 val／test／test_locked（以別名同步後的 split 為準），該記錄一律排除 -> dup_of_heldout。
+     （同一資料集內也適用；去重 8. 之前先做，所以被保留的高優先序記錄也不會因同群有 heldout 而殘留。）
   8. exclude_dup=True：依 dup_candidates 的群組，於同群內只保留優先序較高的資料集（見 DEFAULT_DUP_PRIORITY）
        -> dup_lower_priority
      去重只動「優先序清單內」的資料集；同一資料集內的記錄絕不因去重被刪；不在清單內的資料集（例如 luna16、merlin）
@@ -33,6 +39,8 @@ from typing import Any, Callable, Iterable, Mapping, Sequence
 import numpy as np
 import pandas as pd
 
+DEFAULT_EXCLUDE_UIDS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                                    "configs", "data", "exclude_uids.txt")
 DEFAULT_DUP_INDEX = "/mnt/shared/p01/Tony/fm_index/dup_candidates.parquet"
 
 # 優先序：list 內越前面越優先保留。每個 family 獨立處理（family 內同指紋群組只留一份）。
@@ -58,6 +66,20 @@ _SPLIT_STRICTNESS = {"train": 0, "unassigned": 1, "val": 2, "test": 3, "test_loc
 
 _TASKS = ("ssl", "seg", "rpt")
 _TEST_SPLITS = ("test", "test_locked")
+
+
+def load_exclude_uids(path: str | os.PathLike | None = None) -> set:
+    """讀來源損毀 uid 清單（每行一個；# 之後為註解；空行略過）。檔案不存在回傳空集合。"""
+    path = DEFAULT_EXCLUDE_UIDS if path is None else path
+    if not os.path.exists(path):
+        return set()
+    out = set()
+    with open(path) as f:
+        for line in f:
+            line = line.split("#", 1)[0].strip()
+            if line:
+                out.add(line)
+    return out
 
 
 def _flags(v) -> set:
@@ -156,6 +178,16 @@ def _dedup_drop_uids(
     return drop, info
 
 
+def _heldout_dup_uids(cand: pd.DataFrame, df: pd.DataFrame) -> set:
+    """回傳「所屬指紋群組內有成員在 val／test／test_locked」的所有 uid（含 heldout 成員自己；呼叫端只用在 train 候選上）。
+    成員的 split 取自 df（別名同步後）；不在 df 內的成員無法判斷，略過。"""
+    held = set(df.loc[df["split"].isin(("val",) + _TEST_SPLITS), "uid"])
+    if not held or cand is None or len(cand) == 0:
+        return set()
+    gids = set(cand.loc[cand["uid"].isin(held), "group_id"])
+    return set(cand.loc[cand["group_id"].isin(gids), "uid"]) - held
+
+
 def sync_alias_splits(df: pd.DataFrame, alias_owner: Mapping[str, str] | None = None) -> tuple[pd.DataFrame, dict]:
     """別名切分同步（防洩漏）：共用同一影像（owner 與其別名資料集，以 case_id 對應）的記錄，split 取最嚴格者。
 
@@ -214,6 +246,7 @@ def select_pool(
     windowed_datasets: Iterable[str] = (),
     sync_alias: bool = True,
     alias_owner: Mapping[str, str] | None = None,
+    exclude_uids_file: str | os.PathLike | None = None,
 ) -> tuple[pd.DataFrame, dict]:
     """挑出資料池。回傳 (pool_df, stats)。pool_df 保留原欄位並新增 intensity_kind；index 重設。
 
@@ -237,6 +270,8 @@ def select_pool(
         m = mask & (reason == "")
         reason[m] = name
 
+    bad_uids = load_exclude_uids(exclude_uids_file)
+    mark(df["uid"].isin(bad_uids), "source_corrupt")
     lic = df["license_flags"].map(_flags)
     mark(df["orient_flag"] != "ok", "orient_not_ok")
     mark(df["split"].isin(_TEST_SPLITS), "split_test")
@@ -257,8 +292,13 @@ def select_pool(
 
     stats: dict[str, Any] = {"task": task, "include_val": include_val, "n_input": n0}
     dup_info: dict = {}
+    cand = _load_dup(dup_candidates) if (exclude_dup or not include_val) else None
+    if not include_val:
+        if cand is None:
+            stats["dup_of_heldout"] = "skipped: no dup_candidates available"
+        else:
+            mark(df["uid"].isin(_heldout_dup_uids(cand, df)), "dup_of_heldout")
     if exclude_dup:
-        cand = _load_dup(dup_candidates)
         if cand is None:
             stats["dedup"] = "skipped: no dup_candidates available"
         else:
@@ -266,6 +306,7 @@ def select_pool(
             prio = dup_priority if dup_priority is not None else DEFAULT_DUP_PRIORITY[task]
             drop, dup_info = _dedup_drop_uids(cand, surv, prio, max_dup_per_dataset)
             mark(df["uid"].isin(drop), "dup_lower_priority")
+    stats["source_corrupt_listed"] = len(bad_uids)
     stats.update(dup_info)
     stats["alias_sync"] = alias_info
 

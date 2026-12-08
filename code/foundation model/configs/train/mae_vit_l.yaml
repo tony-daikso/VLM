@@ -1,0 +1,39 @@
+# M2 MAE 預訓練：ViT-L，128^3 @1.5 mm，patch 16^3 -> 512 token，遮罩 75%。
+# 使用原則（成本 = GPU 數 x 小時）：先 1 GPU 小規模（--max-steps 300）看 gpu_util_1min >= 70% 且 data_wait_frac 低，
+# 才擴大到單節點 8 GPU；8 GPU 也穩定才考慮多節點。任何作業都要有 --time 上限。
+# 未列出的欄位用 scripts/train_mae.py 的 DEFAULT_CFG。
+run_name: mae_vit_l
+model:
+  name: vit_l
+  patch_size: [16, 16, 16]
+  pos_embed: sincos
+  mask_ratio: 0.75
+  decoder_dim: 512
+  decoder_depth: 4
+  decoder_heads: 16
+  norm_pix_loss: false
+data:
+  crop: [128, 128, 128]
+  dataset_temperature: 0.5      # 資料集取樣機率 ∝ 體積數^0.5
+  hu_window: [-1000, 1000]
+  num_workers: 16               # 每 GPU rank 的 worker；ViT-L 單卡上限約 504 samples/s，70% 約 350 crop/s
+  prefetch_factor: 4
+  transfer_dtype: float16
+  val_volumes: 500              # 固定驗證集（val split 減去 train 池），不參與訓練
+optim:
+  base_lr: 1.5e-4               # 實際 lr = base_lr x 全域 batch / 256
+  weight_decay: 0.05
+  betas: [0.9, 0.95]
+  warmup_steps: 3000
+  min_lr_ratio: 0.01
+  grad_clip: 1.0
+train:
+  batch_size_per_gpu: 32        # ViT-L：32 已達 64 的 89% 吞吐（benchmark）；8 GPU -> 全域 256 -> peak lr 1.5e-4
+  steps_per_epoch: 1000         # 一個「epoch」只是 set_epoch／重新播種的單位
+  total_steps: 100000           # 全域 batch 256 約 26M crop；正式步數待 1 GPU／8 GPU 吞吐確認後再定
+  amp: bf16
+  log_every: 20
+  val_every: 1000
+  save_every: 1000
+  keep_last: 3
+  milestone_every: 20000
