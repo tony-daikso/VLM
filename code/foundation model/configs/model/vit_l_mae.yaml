@@ -1,0 +1,15 @@
+# ViT-L 3D MAE（128^3 @1.5mm，patch 16^3 -> 512 token，遮罩 75%）
+encoder:
+  name: vit_l
+  img_size: [128, 128, 128]
+  patch_size: [16, 16, 16]
+  in_chans: 1
+  pos_embed: sincos
+  drop_path: 0.0
+  use_checkpoint: false
+mae:
+  mask_ratio: 0.75
+  decoder_dim: 512
+  decoder_depth: 4
+  decoder_heads: 16
+  norm_pix_loss: false
