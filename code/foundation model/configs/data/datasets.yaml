@@ -1,0 +1,33 @@
+# 資料集登錄表：名稱 -> adapter 模組 (fm.data.adapters.<module>)；`--datasets all` 依此順序，並補上其餘 adapter 模組。
+# Merlin Plus 的標註併在 merlin adapter 內（無獨立 merlin_plus 模組）。
+datasets:
+  ctrate: {module: ctrate}
+  ctrate_rexg: {module: ctrate_rexg}
+  radgenome: {module: radgenome}
+  merlin: {module: merlin}
+  inspect: {module: inspect}
+  bimcv_r: {module: bimcv_r}
+  abdomenatlas: {module: abdomenatlas}
+  pants: {module: pants}
+  deeptumorvqa: {module: deeptumorvqa}
+  cads: {module: cads}
+  cancerverse: {module: cancerverse}
+  flare_task4: {module: flare_task4}
+  flare_pancancer: {module: flare_pancancer}
+  flare_task2: {module: flare_task2}
+  amos22: {module: amos22}
+  chaos: {module: chaos}
+  ctspine1k: {module: ctspine1k}
+  han_seg: {module: han_seg}
+  kits: {module: kits}
+  lndb: {module: lndb}
+  lumos: {module: lumos}
+  luna16: {module: luna16}
+  luna25: {module: luna25}
+  msd: {module: msd}
+  panorama: {module: panorama}
+  ribfrac: {module: ribfrac}
+  seg_cq500: {module: seg_cq500}
+  totalsegmentator: {module: totalsegmentator}
+  uls23: {module: uls23}
+  verse: {module: verse}
