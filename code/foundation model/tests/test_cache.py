@@ -98,3 +98,20 @@ def test_safe_case_id():
     s = cache.safe_case_id("a/b c")
     assert "/" not in s and " " not in s
     assert cache.safe_case_id("a/b") != cache.safe_case_id("a_b")
+
+
+@pytest.mark.parametrize("n_threads", ["0", "1", "4"])
+def test_io_threads_same_result(tmp_path, monkeypatch, n_threads):
+    """FM_IO_THREADS 只改 pread 排程，read_crop 結果必須逐位元相同。"""
+    a = vol(shape=(90, 77, 65))
+    p = str(tmp_path / "a.fmc")
+    cache.write_volume(p, a, META, chunk=(16, 16, 16), codec="raw")
+    monkeypatch.setenv("FM_IO_THREADS", n_threads)
+    v = cache.CacheVolume(p)
+    for start in [(0, 0, 0), (5, 9, 11), (-8, 60, 30), (70, 50, 40)]:
+        out = v.read_crop(start, (48, 48, 48))
+        ref = np.full((48, 48, 48), -1024, dtype=np.int16)
+        lo = [max(0, s) for s in start]
+        hi = [min(a.shape[i], start[i] + 48) for i in range(3)]
+        ref[tuple(slice(l - s, h - s) for l, h, s in zip(lo, hi, start))] = a[tuple(slice(l, h) for l, h in zip(lo, hi))]
+        assert np.array_equal(out, ref)

@@ -592,6 +592,21 @@ def train(cfg: dict, args) -> dict:
                 rec = {"step": step, "epoch": epoch, "loss": round(float(m[0]), 5), "grad_norm": round(float(m[1]), 3),
                        "lr": opt.param_groups[0]["lr"], "samples_per_s": round(w_n * bs * world / dt, 1),
                        "step_ms": round(dt / w_n * 1000, 1), "data_wait_frac": round(w_wait / dt, 3)}
+                # 每個 rank 的 data_wait（秒／步，只計 next(loader)）：彙整 min／mean／max 並各寫 log_rank{r}.jsonl
+                wait_ms = w_wait / w_n * 1000
+                allw = [wait_ms]
+                if D.is_dist():
+                    g = [torch.zeros(1, device=device) for _ in range(world)]
+                    torch.distributed.all_gather(g, torch.tensor([wait_ms], device=device))
+                    allw = [float(x) for x in torch.cat(g).tolist()]
+                rec.update({"wait_ms_min": round(min(allw), 1), "wait_ms_mean": round(sum(allw) / len(allw), 1),
+                            "wait_ms_max": round(max(allw), 1), "wait_ms_argmax": int(np.argmax(allw))})
+                try:
+                    with open(run_dir / f"log_rank{rank}.jsonl", "a") as f:
+                        f.write(json.dumps({"t": round(time.time(), 1), "rank": rank, "step": step,
+                                            "step_ms": round(dt / w_n * 1000, 1), "wait_ms": round(wait_ms, 1)}) + "\n")
+                except OSError:
+                    pass
                 if D.is_main():
                     if device.type == "cuda":
                         rec["gpu_mem_alloc_gb"] = round(torch.cuda.max_memory_allocated() / 2**30, 2)

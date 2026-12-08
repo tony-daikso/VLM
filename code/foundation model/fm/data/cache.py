@@ -20,6 +20,7 @@ import os
 import struct
 import time
 import zlib
+from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
 
@@ -36,6 +37,24 @@ try:  # python-blosc（ctft 環境已有）；沒有時退回 zlib
     _blosc.set_nthreads(int(os.environ.get("FM_BLOSC_THREADS", "1")))
 except Exception:  # noqa: BLE001
     _blosc = None
+
+
+_POOL = None
+_POOL_PID = None
+# 行程內累計計時（診斷用；開銷僅數十次 perf_counter／crop）：open_s 開檔＋讀表頭、pread_s 讀檔牆鐘、decomp_s 解壓、nbytes 讀取量
+PROF = {"open_s": 0.0, "pread_s": 0.0, "decomp_s": 0.0, "nbytes": 0, "n_read_crop": 0, "n_pread": 0}
+
+
+def _io_pool():
+    """FM_IO_THREADS>=2 時，同一個行程內並行發出多個 pread（os.pread 釋放 GIL），隱藏 Lustre 的 RPC 延遲；預設 0=關閉。
+    執行緒池依 pid 延後建立（fork 後的 dataloader worker 各自一個）。"""
+    global _POOL, _POOL_PID
+    n = int(os.environ.get("FM_IO_THREADS", "0"))
+    if n < 2:
+        return None
+    if _POOL is None or _POOL_PID != os.getpid():
+        _POOL, _POOL_PID = ThreadPoolExecutor(max_workers=n), os.getpid()
+    return _POOL
 
 
 def _compress(buf: bytes, codec: str, cname: str, clevel: int) -> bytes:
@@ -188,28 +207,41 @@ class CacheVolume:
         return (min(c[0], s[0] - ci * c[0]), min(c[1], s[1] - cj * c[1]), min(c[2], s[2] - ck * c[2]))
 
     def _read_chunks(self, ci0, ci1, cj0, cj1, ck0, ck1):
-        """讀 chunk 索引範圍（含 ci0..ci1-1），回傳 {(i,j,k): ndarray}。沿 z 連續的 chunk 合併成一次 pread。"""
+        """讀 chunk 索引範圍（含 ci0..ci1-1），回傳 {(i,j,k): ndarray}。沿 z 連續的 chunk 合併成一次 pread；
+        多個 (i,j) 的 pread 可由 FM_IO_THREADS 個執行緒並行發出（只改 I/O 排程，結果相同）。"""
         fd = self._get_fd()
         gy, gz = self._grid[1], self._grid[2]
-        out = {}
+        runs = []  # (i, j, start, end, contiguous)
         for i in range(ci0, ci1):
             for j in range(cj0, cj1):
                 lin0 = (i * gy + j) * gz + ck0
                 lin1 = (i * gy + j) * gz + ck1
                 start = int(self._off[lin0])
                 end = int(self._off[lin1 - 1] + self._size[lin1 - 1])
-                if int(self._off[lin1 - 1]) - start == int(self._size[lin0:lin1 - 1].sum()):
-                    buf = os.pread(fd, end - start, start)
-                    for k in range(ck0, ck1):
-                        lin = (i * gy + j) * gz + k
-                        a = int(self._off[lin]) - start
-                        raw = _decompress(buf[a:a + int(self._size[lin])], self._codec)
-                        out[(i, j, k)] = np.frombuffer(raw, dtype=DTYPE).reshape(self._cshape(i, j, k))
+                contig = int(self._off[lin1 - 1]) - start == int(self._size[lin0:lin1 - 1].sum())
+                runs.append((i, j, start, end, contig))
+        pool = _io_pool()
+        t0 = time.perf_counter()
+        if pool is not None and len(runs) > 1:
+            bufs = list(pool.map(lambda r: os.pread(fd, r[3] - r[2], r[2]) if r[4] else None, runs))
+        else:
+            bufs = [os.pread(fd, r[3] - r[2], r[2]) if r[4] else None for r in runs]
+        t1 = time.perf_counter()
+        PROF["pread_s"] += t1 - t0
+        PROF["n_pread"] += len(runs)
+        PROF["nbytes"] += sum(r[3] - r[2] for r in runs)
+        PROF["n_read_crop"] += 1
+        out = {}
+        for (i, j, start, end, contig), buf in zip(runs, bufs):
+            for k in range(ck0, ck1):
+                lin = (i * gy + j) * gz + k
+                if contig:
+                    a = int(self._off[lin]) - start
+                    raw = _decompress(buf[a:a + int(self._size[lin])], self._codec)
                 else:  # 理論上不會發生（寫入時連續）
-                    for k in range(ck0, ck1):
-                        lin = (i * gy + j) * gz + k
-                        raw = _decompress(os.pread(fd, int(self._size[lin]), int(self._off[lin])), self._codec)
-                        out[(i, j, k)] = np.frombuffer(raw, dtype=DTYPE).reshape(self._cshape(i, j, k))
+                    raw = _decompress(os.pread(fd, int(self._size[lin]), int(self._off[lin])), self._codec)
+                out[(i, j, k)] = np.frombuffer(raw, dtype=DTYPE).reshape(self._cshape(i, j, k))
+        PROF["decomp_s"] += time.perf_counter() - t1
         return out
 
     def read_crop(self, start, size, pad_value: int = -1024) -> np.ndarray:

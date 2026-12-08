@@ -259,7 +259,9 @@ class CTCropDataset(IterableDataset):
         di = int(rng.choice(len(self.datasets), p=self.probs))
         uid, path, ds = self.items[di][int(rng.integers(len(self.items[di])))]
         try:
+            t_open = time.perf_counter()
             vol = self.factory(path)
+            _prof_add("open_s", time.perf_counter() - t_open)
             kind = (getattr(vol, "meta", None) or {}).get("intensity_kind", "hu")
             windowed = kind == "windowed_uint8"
             if windowed and not self.include_windowed:
@@ -296,8 +298,16 @@ class CTCropDataset(IterableDataset):
         else:
             quota = self.length // nstream + (1 if sid < self.length % nstream else 0)
         n, fails = 0, 0
+        prof_path = os.environ.get("FM_PROF_LOG")
+        t_start = t_last = time.perf_counter()
+        t_make = 0.0
         while quota is None or n < quota:
+            t0 = time.perf_counter()
             ss = self._make_samples(rng)
+            t_make += time.perf_counter() - t0
+            if prof_path and time.perf_counter() - t_last > 20:
+                t_last = time.perf_counter()
+                _prof_dump(prof_path, self._rank_world()[0], sid, n, time.perf_counter() - t_start, t_make)
             if not ss:
                 fails += 1
                 if fails > 1000 + 10 * (quota or 0):  # 全部壞掉時避免無窮迴圈
@@ -308,6 +318,65 @@ class CTCropDataset(IterableDataset):
                     break
                 n += 1
                 yield s
+
+
+def _prof_add(k: str, v: float) -> None:
+    try:
+        from fm.data import cache
+
+        cache.PROF[k] = cache.PROF.get(k, 0.0) + v
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def _prof_dump(path: str, rank: int, sid: int, n: int, wall: float, make: float) -> None:
+    """worker 累計計時（FM_PROF_LOG 有設時約每 20 秒一行；分析取每個 worker 的最後一行）。
+    wall = 自 worker 開始的牆鐘；make = 其中花在產生樣本的時間；wall - make = 阻塞在 yield／佇列背壓（消費端慢）。"""
+    try:
+        from fm.data import cache
+
+        rec = {"rank": rank, "sid": sid, "pid": os.getpid(), "n": n, "wall_s": round(wall, 2), "make_s": round(make, 2),
+               **{k: (round(v, 3) if isinstance(v, float) else v) for k, v in cache.PROF.items()}}
+        import json
+
+        with open(path, "a") as f:
+            f.write(json.dumps(rec) + "\n")
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def worker_init_single_thread(worker_id: int) -> None:
+    """DataLoader worker 初始化：把行程內所有可能多執行緒的函式庫壓成 1 條（8 rank x 16+ worker 時避免 CPU 超訂）。
+    torch intra-op、OpenMP／MKL／OpenBLAS（環境變數對已載入的函式庫無效，故再呼叫 API）、blosc。
+    環境變數 FM_WORKER_LOG 有設時，每個 rank 的 worker 0 記一行實際執行緒設定（供驗證）。"""
+    for k in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
+        os.environ[k] = "1"
+    torch.set_num_threads(1)
+    try:
+        torch.set_num_interop_threads(1)
+    except RuntimeError:
+        pass
+    nb = None
+    try:
+        import blosc
+
+        blosc.set_nthreads(int(os.environ.get("FM_BLOSC_THREADS", "1")))
+        nb = blosc.set_nthreads(int(os.environ.get("FM_BLOSC_THREADS", "1")))  # 回傳舊值 = 目前設定
+    except Exception:  # noqa: BLE001
+        pass
+    path = os.environ.get("FM_WORKER_LOG")
+    if path and worker_id == 0:
+        try:
+            nthr = None
+            with open("/proc/self/status") as f:
+                for ln in f:
+                    if ln.startswith("Threads:"):
+                        nthr = int(ln.split()[1])
+            with open(path, "a") as f:
+                f.write(f"rank={os.environ.get('RANK', '0')} pid={os.getpid()} torch_threads={torch.get_num_threads()} "
+                        f"blosc_nthreads={nb} OMP={os.environ.get('OMP_NUM_THREADS')} proc_threads={nthr}\n")
+        except Exception:  # noqa: BLE001
+            pass
 
 
 def make_loader(
@@ -324,7 +393,8 @@ def make_loader(
     （head-of-line blocking）；串流資料集不需要批次順序。舊版 torch 不支援該參數時自動忽略。"""
     kw = dict(batch_size=batch_size, num_workers=num_workers, pin_memory=pin_memory, drop_last=drop_last)
     if num_workers > 0:
-        kw.update(prefetch_factor=prefetch_factor, persistent_workers=persistent_workers)
+        kw.update(prefetch_factor=prefetch_factor, persistent_workers=persistent_workers,
+                  worker_init_fn=worker_init_single_thread)
         if not in_order and "in_order" in inspect.signature(DataLoader.__init__).parameters:
             kw["in_order"] = False
     return DataLoader(dataset, **kw)

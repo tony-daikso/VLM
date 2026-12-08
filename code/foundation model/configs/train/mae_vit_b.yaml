@@ -16,7 +16,16 @@ data:
   crop: [128, 128, 128]
   dataset_temperature: 0.5      # 資料集取樣機率 ∝ 體積數^0.5
   hu_window: [-1000, 1000]
-  num_workers: 16               # 每 GPU rank 的 worker；需要 ~540 crop/s/GPU（benchmark 見 docs/gpu_benchmark.md）
+  # 8 卡調校（docs/steady_state_benchmark.md「8 卡調校」，job 2367/2369/2371/2381）：
+  #   最佳穩態 2,525–2,602 samples/s（全域，約 1 卡 678×8 的 47–48%）、GPU 使用率 63%；未達 4,500 目標。
+  #   K=1/align=0（不改取樣分佈）只有 1,753；K=4/align=32 +44%；worker 24→32 與 worker 內 pread 執行緒皆無額外效益。
+  #   單執行緒環境變數（OMP/MKL/OPENBLAS/BLOSC=1）已在 sbatch 與 worker_init_fn 設定，沒有超訂（每 worker 1 條計算執行緒）。
+  #   slurm/train_mae.sbatch 會以 --set 覆寫 num_workers／K／align（預設 FM_K=1 FM_ALIGN=0；FM_K=4 FM_ALIGN=32 為提速選項）。
+  num_workers: 24               # 每 GPU rank 的 worker（8 卡，--exclusive、--mem=900G）
+  # 決策 2026-12-08：採保守 K=1／align=0（不改變取樣分佈，約 1,753 samples/s；時程上資料吞吐不是限制）。
+  # 選項 K=4／align=32：約 +44% 吞吐（2,525–2,602），但 crop 起點離散化為 32 體素格點、同批 64 crop 只來自 16 個體積。
+  K: 1                          # 每體積連續取 K 個 crop
+  align: 0                      # >0：crop 起點對齊 chunk 格點（改變分佈）
   prefetch_factor: 4
   transfer_dtype: float16
   val_volumes: 500              # 固定驗證集（val split 減去 train 池），不參與訓練

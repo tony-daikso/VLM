@@ -116,3 +116,43 @@ PyTorch 預設 `in_order=True`：多 worker 的批嚴格依 worker 編號輪流�
 | 合計 | | **約 0.39 GPU 小時**（皆 1 GPU，`--time` 40 分鐘上限；結束後我的作業已清空） |
 
 另有 CPU 作業：2326（驗證，≈4 s）、2333（profile，4 CPU 數分鐘）。
+
+## 8. 8 卡調校（2026-12-08，4 個 8×H100 作業，1.62 GPU 小時）
+
+起點：`verify_8gpu`（job 2351，每卡 16 worker、K=1、align=0）全域 **1,693 samples/s**（1 卡 678×8 的 31%）、GPU 平均 31%。
+目標：≥4,500 samples/s 且 GPU ≥80%。**結果：未達標**；最佳 2,525–2,602 samples/s、GPU 63%。
+程式（新增／修改）：`slurm/tune_8gpu.sbatch`（作業包裝與監控）、`scripts/node_monitor.py`（/proc 取樣：CPU user/sys/iowait、行程樹分組核數、執行緒數、讀取量、頁面快取、direct reclaim）、`scripts/analyze_tune.py`（彙整）、`train_mae.py`（所有 rank 的 data_wait：`log.jsonl` 加 `wait_ms_min/mean/max/argmax`，每 rank 一個 `log_rank{r}.jsonl`）、`ssl_dataset.py`（`worker_init_single_thread`、worker 計時 `FM_PROF_LOG`）、`cache.py`（`FM_IO_THREADS` 並行 pread、`PROF` 計時）。測試 168 通過（含新增 3 個 `FM_IO_THREADS` 一致性測試）。
+原始檔：taipei1 `_runs/tune_A|B|C|D/`（`log.jsonl`、`log_rank*.jsonl`、`node_monitor.jsonl`、`nvidia_smi_all.csv`、`dmon.txt`、`env_info.txt`、D 另有 `worker_prof.jsonl`）。
+穩態＝step >150 之後的時間加權全域 samples/s（每步 512）。節點 224 邏輯核＝2 插槽 × 56 核 × 2 HT（112 實體核），GPU 0–3 在 NUMA0、4–7 在 NUMA1。
+
+### 8.1 各作業（每次只改一個因素；A 依指示同時含 H1＋H2）
+
+| 作業 | 設定（每 rank worker / K / align / 其他） | 全域 samples/s（時間加權；視窗均值） | GPU 使用率（全卡取樣；平均 / p5 / p25 / p50 / p75 / p95） | 各卡平均 GPU% | 節點 CPU user / sys / iowait / idle（%） | 每 rank data_wait ms/步（min / mean / max） | worker 核數（含 main）→ ms CPU/crop |
+|---|---|---|---|---|---|---|---|
+| verify（基線 2351） | 16 / 1 / 0 / OMP=2 | 1,693（log 末段） | 約 31（rank0 gpu_util_1min 34–50） | － | CPU 平均 117/192 核 | 只有 rank0（占步長比例≈0.001） | 69 ms |
+| A（2367，cnode2-003） | 24 / 1 / 0 / 單線程環境＋worker_init_fn | **1,753**；1,843 | 41.4 / 0 / 15 / 35 / 70.5 / 86 | 16–64 | 50.2 / **31.1** / 0.0 / 17.3 | 0.4 / 23.6 / 163.8 | 153＋15 → 96 ms；讀取 16.6 GB/s |
+| B（2369，cnode2-003） | 24 / **4 / 32** | **2,525**；2,778 | 63.8 / 10.9 / 47.5 / 67 / 85 / 100 | 54–78 | 34.4 / 13.1 / 0.0 / 52.2 | 0.3 / 12.2 / 85.4 | 87＋15 → 40 ms；讀取 7.8 GB/s |
+| C（2371，cnode2-003） | **32** / 4 / 32 | **2,602**；2,719 | 63.1 / 26 / 43 / 59 / 88 / 100 | 56–68 | 35.7 / 12.3 / 0.0 / 51.9 | 0.3 / 14.1 / 107.0 | 89＋15 → 40 ms；讀取 8.2 GB/s |
+| D（2381，cnode2-002） | 24 / 4 / 32 / **FM_IO_THREADS=8** | 2,443；2,564 | 59.0 / 9 / 40 / 55 / 82 / 100 | 55–63 | 40.6 / 18.4 / **2.4** / 37.7 | 0.3 / 14.0 / 108.7 | 108＋15 → 50 ms；讀取 7.7 GB/s |
+
+註：(1) 步 150 之後視窗均值含最後一個視窗的預取緩衝排空（B、D 末段衝到約 4,500），時間加權較誠實。(2) B、C 在 A 之後跑在同一個節點，頁面快取已被 A 暖過（快取 985–1,098 GB，D 在另一節點、595 GB），B／C 可能略偏樂觀；D 以較冷的快取仍與 B 相近。(3) 同時間 taipei1 上還有同帳號的 10 個 1-GPU 作業在別的節點讀同一個 Lustre，無法排除共享儲存的干擾。
+
+### 8.2 各假設的結論
+
+- **H1 執行緒超訂：未發現。** A 的 worker 內 torch／blosc／OMP 皆 1（`worker_threads.txt`），每個 worker 行程共 3 條執行緒（1 條計算＋2 條佇列／監看），沒有多執行緒壓縮或 BLAS。原本 `OMP_NUM_THREADS=2` 也沒造成可見超訂。A（含 H1＋H2）只比基線 +3.5%（1,693 → 1,753），表示它不是主因（A 未單獨隔離 H1，但 H2 在 C 對 B 的對照中也無效，所以合併效果≈0）。
+- **H2 worker 數：無效。** 24→32 worker（B→C）：2,525 → 2,602（+3%），worker 總核數不變（87 → 89 核），CPU 仍有 52% idle。
+- **H3 K=4＋align=32：有效，是唯一有效的因素。** A→B：1,753 → 2,525（+44%）；CPU/crop 96 → 40 ms（降 58%）、sys 31% → 13%、讀取量 16.6 → 7.8 GB/s（每 crop 約 9.5 → 3.1 MB；對齊後 D 的 worker 計時為 2.0 MB／crop）。取捨：crop 起點離散化為 32 體素格點；同批 64 個 crop 只來自 16 個體積（x4）。
+- **H4a I/O 等待：不是瓶頸。** 所有 B/C/D iowait ≈0–2.4%；D 的 worker 計時直接量到：pread 每 crop 5.8 ms（0.35 ms／次，佔 worker 牆鐘 8%）、開檔 5%、解壓 13%。`FM_IO_THREADS=8` 並行 pread 無效益（2,443 對 2,525），反而 CPU 多 20% 並出現 iowait 2.4%，**不採用**（預設 0）。
+- **H4b 記憶體壓力：不是。** `allocstall`、`pgscan_direct` 全為 0（cgroup 無上限，頁面快取 600–1,100 GB，`--mem=900G` 不影響）。
+- **H4c 慢 rank 拖慢全體（DDP 同步）：是現象，但不是獨立原因。** 每個視窗只有 **一個** rank 的 data_wait 高（100–200 ms/步，佔步長約 55%），其餘 7 個 rank 的 data_wait 都 ≈0.4 ms：它們的 GPU 等在 all-reduce 上。慢的 rank 會固定一段時間（A：rank 4／2；B：6；C：0／6；D：整段都是 rank 7）。D 的 worker 計時顯示 8 個 rank 的每樣本牆鐘（75.8–76.3 ms）、make 佔比（0.62–0.64）幾乎相同，即**每個 rank 的資料產能一樣（約 316 samples/s／rank），只是其中一個先耗盡預取緩衝，全體跟著它走**——整個節點的產能就是約 2,500 samples/s，而不是某個 rank 壞掉。
+- **真正的限制：節點整體資料產能約 2,500–2,600 samples/s，且不隨 worker 數或 I/O 並行度擴大。** 證據：(1) 每 worker 速度 8 卡時只有 13 samples/s（1 卡 21 samples/s，慢 1.6×）；每 crop 牆鐘 76 ms 而 CPU 僅 34–44 ms；(2) worker 牆鐘中 37% 不在 `_make_samples`（D：make＝63%、open＋pread＋解壓只占 23%、其餘 40% 是裁切／LUT 正規化／翻轉的 CPU，那 37% 是 collate 成 134 MB 共享記憶體批次＋佇列傳遞）。同一個 collate 在登入節點單行程實測 0.18 s／批（2.9 ms／樣本），而 8 卡下的非 make 時間約 28 ms／樣本（約 10×），指向 134 MB 共享記憶體批次的頁面配置／核心（sys 13–31%）與記憶體頻寬的競爭；(3) 邏輯 CPU 用到 ~105 核（≈112 實體核）時吞吐就封頂，CPU 仍有一半 idle（超執行緒＋記憶體頻寬飽和的特徵）。**此項為推論，未以隔離實驗證實**（預算用完）。
+
+### 8.3 結論與設定
+
+- 最保守且最好的設定：**NUM_WORKERS=24、K=4、align=32、單線程環境變數（OMP/MKL/OPENBLAS/NUMEXPR/BLOSC=1）、`--mem=900G`、整節點**（B：2,525／GPU 63.8%；C 的 32 worker 只多 3%，不值得）。**沒有任何設定達到 4,500／80%。**
+- 以 2,525–2,600 samples/s 估：全域 batch 512 → 每步約 **0.20 s**、**約 5.0 步/s、約 43 萬步/天**；`total_steps=100000` 約 **5.7 小時**（約 51M crop）。（1 卡 678/s 為單卡資料；8 卡資料端受限，GPU 約 63% 使用。）
+- 仍有效的下一步（皆未測，需另行授權作業）：(a) 縮小 worker 批次（例如 worker 每批 16、主程序拼 4 批）或讓 worker 直接寫入預先配置的共享記憶體，減少 134 MB 共享記憶體批次的頁面配置；(b) 依 GPU 的 NUMA 節點把每個 rank 的 worker 綁定到同一插槽（`taskset`／`numactl`；GPU 0–3 在 NUMA0、4–7 在 NUMA1）；(c) lz4 重寫快取（解壓 −5 ms／crop，容量 +23%）；(d) 把正規化／翻轉移到 GPU（傳 int16，worker 不做 LUT）；(e) K=8。
+
+### 8.4 決策（2026-12-08）：採用 K=1／align=0
+
+資料吞吐不是時程限制：K=1／align=0 約 1,753 samples/s、全域 batch 512 每步約 0.29 s（約 30 萬步/天），所以**採用保守的 K=1、align=0（不改變取樣分佈）**。`slurm/train_mae.sbatch` 與 `configs/train/mae_vit_b.yaml` 預設已改為 K=1／align=0（`FM_K`／`FM_ALIGN`）；NUM_WORKERS=24、單線程環境變數、`--mem=900G`、`--cpus-per-task=224` 沿用。K=4／align=32（約 +44% 吞吐，但起點離散化、同批只來自 16 個體積）保留為選項（`FM_K=4 FM_ALIGN=32`）。上面 8.3 的「最保守且最好的設定」與步數估計是以 K=4／align=32 計算，現行預設以本節為準。
