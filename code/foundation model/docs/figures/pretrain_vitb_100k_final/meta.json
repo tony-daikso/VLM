@@ -1,0 +1,112 @@
+{
+ "samples": [
+  {
+   "idx": 134,
+   "uid": "ctrate/train_7379_b_1",
+   "dataset": "ctrate"
+  },
+  {
+   "idx": 213,
+   "uid": "inspect/PE4524297",
+   "dataset": "inspect"
+  },
+  {
+   "idx": 266,
+   "uid": "luna16/1.3.6.1.4.1.14519.5.2.1.6279.6001.107109359065300889765026303943",
+   "dataset": "luna16"
+  },
+  {
+   "idx": 303,
+   "uid": "merlin/AC424167c",
+   "dataset": "merlin"
+  },
+  {
+   "idx": 192,
+   "uid": "flare_task4/p1__WAWTACE_Portal_0088",
+   "dataset": "flare_task4"
+  },
+  {
+   "idx": 10,
+   "uid": "abdomenatlas/BDMAP_00003419",
+   "dataset": "abdomenatlas"
+  },
+  {
+   "idx": 336,
+   "uid": "pants/PanTS_00000607",
+   "dataset": "pants"
+  },
+  {
+   "idx": 100,
+   "uid": "cancerverse/CV_00003757",
+   "dataset": "cancerverse"
+  },
+  {
+   "idx": 152,
+   "uid": "ctspine1k/COLONOG__1.3.6.1.4.1.9328.50.4.0392",
+   "dataset": "ctspine1k"
+  },
+  {
+   "idx": 417,
+   "uid": "verse/sub-verse549",
+   "dataset": "verse"
+  },
+  {
+   "idx": 379,
+   "uid": "ribfrac/RibFrac494",
+   "dataset": "ribfrac"
+  },
+  {
+   "idx": 404,
+   "uid": "totalsegmentator_v2/s1134",
+   "dataset": "totalsegmentator_v2"
+  },
+  {
+   "idx": 385,
+   "uid": "seg_cq500/CQ500-CT-489",
+   "dataset": "seg_cq500"
+  },
+  {
+   "idx": 208,
+   "uid": "han_seg/case_12",
+   "dataset": "han_seg"
+  }
+ ],
+ "ckpts": {
+  "pilot 20k": {
+   "step": 20000,
+   "ckpt": "/mnt/shared/p01/Tony/foundation_model/_runs/pilot_vitb_20k/ckpt_ms00020000.pt"
+  },
+  "100k-run 20k": {
+   "step": 20000,
+   "ckpt": "/mnt/shared/p01/Tony/foundation_model/_runs/vitb_100k/ckpt_ms00020000.pt"
+  },
+  "100k-run 40k": {
+   "step": 40000,
+   "ckpt": "/mnt/shared/p01/Tony/foundation_model/_runs/vitb_100k/ckpt_ms00040000.pt"
+  },
+  "100k-run 60k": {
+   "step": 60000,
+   "ckpt": "/mnt/shared/p01/Tony/foundation_model/_runs/vitb_100k/ckpt_ms00060000.pt"
+  },
+  "latest": {
+   "step": 100000,
+   "ckpt": "/mnt/shared/p01/Tony/foundation_model/_runs/vitb_100k/ckpt_step00100000.pt"
+  }
+ },
+ "patch": [
+  16,
+  16,
+  16
+ ],
+ "mask_ratio_cfg": 0.75,
+ "crop": [
+  128,
+  128,
+  128
+ ],
+ "hu_window": [
+  -1000,
+  1000
+ ],
+ "val_volumes": 432
+}

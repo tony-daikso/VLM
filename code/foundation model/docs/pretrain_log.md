@@ -43,3 +43,18 @@
 
 - 備份：`fm_index/_bak_20261209/`（ALL.parquet、dup_candidates.parquet、summary.md、舊 cancerverse／flare_pancancer 表）。
 - 舊 cancerverse（12,550 筆，索引於 12-08 11:26，影像 20:33 才下載完）與 flare_pancancer（9,813 筆，下載 12-09 06:26 才完成）表已移到備份，重新掃描；另對新增 adapter 資料集（flare_task2、luna25、panorama、uls23 等）做首次掃描：Slurm job 2466（`build_manifest --datasets all --resume`，CPU）。
+
+## 2026-12-09 正式預訓練 `vitb_100k` 完成（job 2464）
+
+- job **2464 COMPLETED**，總耗時 **7h30m**，100,000 步，**final val loss 0.010324**；`encoder_final.pt` 與 `ckpt_step00100000.pt` 在 taipei1 `/mnt/shared/p01/Tony/foundation_model/_runs/vitb_100k/`，里程碑 20k/40k/60k/80k/100k 皆在。
+- val loss 關鍵點：20k **0.01343**、48k **0.01129**、70k **0.01065**、90k **0.01033**、100k **0.010324**（先導 20k 步為 0.01457，但兩者 lr 排程長度不同，20k 點不可直接比較）。cosine 尾段下降幾乎持平（90k→100k 僅約 -0.00001），無過擬合跡象。
+- job **2465**（`afterany:2464` 備援）為 **no-op**：2464 已完成，2465 從 100k 步 ckpt 啟動後立即結束，未重複訓練。
+- 成果圖（重建對照、進度對照、loss 曲線、masked-patch MSE 表）見 `docs/figures/pretrain_vitb_100k_final/README.md`；14 個樣本平均 masked-patch MSE：先導 20k 0.0205 → 本次 20k 0.0187 → 40k 0.0160 → 60k 0.0150 → 100k 0.0141，60k→100k 14 個樣本全部下降。
+  - 註：固定驗證集體積數，本檔先導節寫 424，成果圖重現實得 432（樣本 UID 與 70k 版相同）；數字以 `docs/figures/pretrain_vitb_100k_final/README.md` 原文為準。
+- 下游驗證（AMOS22 分割、CT-RATE 18 疾病、INSPECT PE）見 `docs/downstream_eval.md`。
+
+### profiling 結論（`docs/profiling_mae.md`，詳見該檔）
+
+- **dataloader 產能是瓶頸**：合成資料 8 卡 88 ms/步、5,798 samples/s、GPU kernel 忙碌 97%；真實資料 270–290 ms/步、約 1,750 samples/s，GPU 約 2/3 時間在等資料。每 rank 資料產能約 230–250 crop/s，需 700+ 才餵得滿。被卡的是「當下最慢的 rank」（輪流，不是 rank 3 專屬；NUMA 綁定無效）。
+- **NUM_WORKERS 24→12 實測 +19～30%**（step 約 290→224 ms，2,286 samples/s；16 worker +19%、8 worker +9%；不改取樣分佈）；每設定僅跑 1 次、Lustre 雜訊約 ±5–7%。vitb_100k 本身仍以 24 worker 跑完，建議下一輪採用 12（12–16）。K／align 改動更快（K=4／align=32 +51%）但改變取樣分佈，已決策不採用。
+- **16 卡訓練無法起步**（`docs/bench_16gpu.md`）：2 節點 x 8 H100 下 `train_mae.py` 的 DDP 在起步後卡住（約完成 76 次集體通訊後，第 77 次 all-reduce 停滯；合成資料、IB／TCP／GDR／NVLS／Ring 等 8 種變體皆 hang）；獨立 all_reduce 測試正常，根因未定。**維持 8 卡**，100k 步約 7.1 小時（實際 7h30m）。
