@@ -1,11 +1,14 @@
-"""PANORAMA（Zenodo 13715870）adapter —— 目前未完成，不產生記錄。
+"""PANORAMA（Zenodo 13715870，CC BY-NC 4.0）adapter。
 
-2026-12-08 實測：PANORAMA/batch_1.zip 僅 33.99 GB（應為 49.34 GB；仍在續傳，尚無 central directory，zipfile 無法開啟），
-batch_2.zip 僅 75 MB（剛開始）；沒有 DL_DONE。依「只處理已完成」規則：zip 若無法開啟就略過。
-完成後（zipfile 可開啟）將以 zip_nifti 產生記錄；結構待下載完成後確認（影像/標註的 zip 內路徑尚不可知），
-故目前即使 zip 可開啟也只回報、不猜測路徑。
+2026-12-09：batch_1..4.zip 皆完整（約 49 GB／片，zipfile 可開啟；共 2,238 位 PDAC 研究病患 + MSD 194 + NIH 80 的 CT）。
+zip 內成員是 <patient>_<exam>_0000.nii.gz（batch_3／4 另帶 batch_N/ 前綴）；每個成員 = 一個 CT。
+標註（胰臟病灶 mask）不在這四個 zip，不列入 label_sources。
+MSD（Task07 pancreas）與 NIH Pancreas-CT 的子集與 msd 資料集重疊 → 由 pool 的 fingerprint 去重處理。
+切分：以 case_id 雜湊（無官方切分）。
 """
 from __future__ import annotations
+
+import os
 
 from . import _abd_common as C
 
@@ -13,8 +16,20 @@ NAME = 'panorama'
 
 
 def _gen(root):
-    return
-    yield  # noqa
+    base = os.path.join(root, 'public_ct', 'PANORAMA')
+    for b in (1, 2, 3, 4):
+        zp = os.path.join(base, 'batch_%d.zip' % b)
+        names = C.zip_names(zp)
+        if not names:
+            continue
+        for n in sorted(names):
+            if not n.endswith('_0000.nii.gz'):
+                continue
+            stem = os.path.basename(n)[:-len('_0000.nii.gz')]
+            yield C.record('panorama', stem, 'zip://%s!%s' % (zp, n), 'zip_nifti', 'abdomen',
+                           C.hash_split(stem), patient_id=stem.split('_')[0], label_sources=[],
+                           license_flags=['NC'],
+                           notes='portal-venous/contrast CT; batch_%d; 與 msd/NIH 可能重疊（去重由 pool 處理）' % b)
 
 
 def iter_records(root=None, limit=None):
