@@ -1,0 +1,4488 @@
+{
+ "lesion_any_node": "lesion_any",
+ "datasets": {
+  "totalsegmentator_v2": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "spleen",
+     "nodes": [
+      "spleen"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "kidney_right",
+     "nodes": [
+      "kidney_right"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "kidney_left",
+     "nodes": [
+      "kidney_left"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "gallbladder",
+     "nodes": [
+      "gallbladder"
+     ]
+    },
+    {
+     "id": 5,
+     "name": "liver",
+     "nodes": [
+      "liver"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "stomach",
+     "nodes": [
+      "stomach"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "pancreas",
+     "nodes": [
+      "pancreas"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "adrenal_gland_right",
+     "nodes": [
+      "adrenal_gland_right"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "adrenal_gland_left",
+     "nodes": [
+      "adrenal_gland_left"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "lung_upper_lobe_left",
+     "nodes": [
+      "lung_upper_lobe_left"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "lung_lower_lobe_left",
+     "nodes": [
+      "lung_lower_lobe_left"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "lung_upper_lobe_right",
+     "nodes": [
+      "lung_upper_lobe_right"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "lung_middle_lobe_right",
+     "nodes": [
+      "lung_middle_lobe_right"
+     ]
+    },
+    {
+     "id": 14,
+     "name": "lung_lower_lobe_right",
+     "nodes": [
+      "lung_lower_lobe_right"
+     ]
+    },
+    {
+     "id": 15,
+     "name": "esophagus",
+     "nodes": [
+      "esophagus"
+     ]
+    },
+    {
+     "id": 16,
+     "name": "trachea",
+     "nodes": [
+      "trachea"
+     ]
+    },
+    {
+     "id": 17,
+     "name": "thyroid_gland",
+     "nodes": [
+      "thyroid_gland"
+     ]
+    },
+    {
+     "id": 18,
+     "name": "small_bowel",
+     "nodes": [
+      "small_bowel"
+     ]
+    },
+    {
+     "id": 19,
+     "name": "duodenum",
+     "nodes": [
+      "duodenum"
+     ]
+    },
+    {
+     "id": 20,
+     "name": "colon",
+     "nodes": [
+      "colorectum"
+     ]
+    },
+    {
+     "id": 21,
+     "name": "urinary_bladder",
+     "nodes": [
+      "urinary_bladder"
+     ]
+    },
+    {
+     "id": 22,
+     "name": "prostate",
+     "nodes": [
+      "prostate_uterus"
+     ]
+    },
+    {
+     "id": 23,
+     "name": "kidney_cyst_left",
+     "nodes": [
+      "kidney_cyst_left"
+     ]
+    },
+    {
+     "id": 24,
+     "name": "kidney_cyst_right",
+     "nodes": [
+      "kidney_cyst_right"
+     ]
+    },
+    {
+     "id": 25,
+     "name": "sacrum",
+     "nodes": [
+      "sacrum"
+     ]
+    },
+    {
+     "id": 26,
+     "name": "vertebrae_S1",
+     "nodes": [
+      "vertebra_S1"
+     ]
+    },
+    {
+     "id": 27,
+     "name": "vertebrae_L5",
+     "nodes": [
+      "vertebra_L5"
+     ]
+    },
+    {
+     "id": 28,
+     "name": "vertebrae_L4",
+     "nodes": [
+      "vertebra_L4"
+     ]
+    },
+    {
+     "id": 29,
+     "name": "vertebrae_L3",
+     "nodes": [
+      "vertebra_L3"
+     ]
+    },
+    {
+     "id": 30,
+     "name": "vertebrae_L2",
+     "nodes": [
+      "vertebra_L2"
+     ]
+    },
+    {
+     "id": 31,
+     "name": "vertebrae_L1",
+     "nodes": [
+      "vertebra_L1"
+     ]
+    },
+    {
+     "id": 32,
+     "name": "vertebrae_T12",
+     "nodes": [
+      "vertebra_T12"
+     ]
+    },
+    {
+     "id": 33,
+     "name": "vertebrae_T11",
+     "nodes": [
+      "vertebra_T11"
+     ]
+    },
+    {
+     "id": 34,
+     "name": "vertebrae_T10",
+     "nodes": [
+      "vertebra_T10"
+     ]
+    },
+    {
+     "id": 35,
+     "name": "vertebrae_T9",
+     "nodes": [
+      "vertebra_T9"
+     ]
+    },
+    {
+     "id": 36,
+     "name": "vertebrae_T8",
+     "nodes": [
+      "vertebra_T8"
+     ]
+    },
+    {
+     "id": 37,
+     "name": "vertebrae_T7",
+     "nodes": [
+      "vertebra_T7"
+     ]
+    },
+    {
+     "id": 38,
+     "name": "vertebrae_T6",
+     "nodes": [
+      "vertebra_T6"
+     ]
+    },
+    {
+     "id": 39,
+     "name": "vertebrae_T5",
+     "nodes": [
+      "vertebra_T5"
+     ]
+    },
+    {
+     "id": 40,
+     "name": "vertebrae_T4",
+     "nodes": [
+      "vertebra_T4"
+     ]
+    },
+    {
+     "id": 41,
+     "name": "vertebrae_T3",
+     "nodes": [
+      "vertebra_T3"
+     ]
+    },
+    {
+     "id": 42,
+     "name": "vertebrae_T2",
+     "nodes": [
+      "vertebra_T2"
+     ]
+    },
+    {
+     "id": 43,
+     "name": "vertebrae_T1",
+     "nodes": [
+      "vertebra_T1"
+     ]
+    },
+    {
+     "id": 44,
+     "name": "vertebrae_C7",
+     "nodes": [
+      "vertebra_C7"
+     ]
+    },
+    {
+     "id": 45,
+     "name": "vertebrae_C6",
+     "nodes": [
+      "vertebra_C6"
+     ]
+    },
+    {
+     "id": 46,
+     "name": "vertebrae_C5",
+     "nodes": [
+      "vertebra_C5"
+     ]
+    },
+    {
+     "id": 47,
+     "name": "vertebrae_C4",
+     "nodes": [
+      "vertebra_C4"
+     ]
+    },
+    {
+     "id": 48,
+     "name": "vertebrae_C3",
+     "nodes": [
+      "vertebra_C3"
+     ]
+    },
+    {
+     "id": 49,
+     "name": "vertebrae_C2",
+     "nodes": [
+      "vertebra_C2"
+     ]
+    },
+    {
+     "id": 50,
+     "name": "vertebrae_C1",
+     "nodes": [
+      "vertebra_C1"
+     ]
+    },
+    {
+     "id": 51,
+     "name": "heart",
+     "nodes": [
+      "heart"
+     ]
+    },
+    {
+     "id": 52,
+     "name": "aorta",
+     "nodes": [
+      "aorta"
+     ]
+    },
+    {
+     "id": 53,
+     "name": "pulmonary_vein",
+     "nodes": [
+      "pulmonary_vein"
+     ]
+    },
+    {
+     "id": 54,
+     "name": "brachiocephalic_trunk",
+     "nodes": [
+      "brachiocephalic_trunk"
+     ]
+    },
+    {
+     "id": 55,
+     "name": "subclavian_artery_right",
+     "nodes": [
+      "subclavian_artery_right"
+     ]
+    },
+    {
+     "id": 56,
+     "name": "subclavian_artery_left",
+     "nodes": [
+      "subclavian_artery_left"
+     ]
+    },
+    {
+     "id": 57,
+     "name": "common_carotid_artery_right",
+     "nodes": [
+      "common_carotid_artery_right"
+     ]
+    },
+    {
+     "id": 58,
+     "name": "common_carotid_artery_left",
+     "nodes": [
+      "common_carotid_artery_left"
+     ]
+    },
+    {
+     "id": 59,
+     "name": "brachiocephalic_vein_left",
+     "nodes": [
+      "brachiocephalic_vein_left"
+     ]
+    },
+    {
+     "id": 60,
+     "name": "brachiocephalic_vein_right",
+     "nodes": [
+      "brachiocephalic_vein_right"
+     ]
+    },
+    {
+     "id": 61,
+     "name": "atrial_appendage_left",
+     "nodes": [
+      "atrial_appendage_left"
+     ]
+    },
+    {
+     "id": 62,
+     "name": "superior_vena_cava",
+     "nodes": [
+      "superior_vena_cava"
+     ]
+    },
+    {
+     "id": 63,
+     "name": "inferior_vena_cava",
+     "nodes": [
+      "inferior_vena_cava"
+     ]
+    },
+    {
+     "id": 64,
+     "name": "portal_vein_and_splenic_vein",
+     "nodes": [
+      "portal_vein_and_splenic_vein"
+     ]
+    },
+    {
+     "id": 65,
+     "name": "iliac_artery_left",
+     "nodes": [
+      "iliac_artery_left"
+     ]
+    },
+    {
+     "id": 66,
+     "name": "iliac_artery_right",
+     "nodes": [
+      "iliac_artery_right"
+     ]
+    },
+    {
+     "id": 67,
+     "name": "iliac_vena_left",
+     "nodes": [
+      "iliac_vena_left"
+     ]
+    },
+    {
+     "id": 68,
+     "name": "iliac_vena_right",
+     "nodes": [
+      "iliac_vena_right"
+     ]
+    },
+    {
+     "id": 69,
+     "name": "humerus_left",
+     "nodes": [
+      "humerus_left"
+     ]
+    },
+    {
+     "id": 70,
+     "name": "humerus_right",
+     "nodes": [
+      "humerus_right"
+     ]
+    },
+    {
+     "id": 71,
+     "name": "scapula_left",
+     "nodes": [
+      "scapula_left"
+     ]
+    },
+    {
+     "id": 72,
+     "name": "scapula_right",
+     "nodes": [
+      "scapula_right"
+     ]
+    },
+    {
+     "id": 73,
+     "name": "clavicula_left",
+     "nodes": [
+      "clavicula_left"
+     ]
+    },
+    {
+     "id": 74,
+     "name": "clavicula_right",
+     "nodes": [
+      "clavicula_right"
+     ]
+    },
+    {
+     "id": 75,
+     "name": "femur_left",
+     "nodes": [
+      "femur_left"
+     ]
+    },
+    {
+     "id": 76,
+     "name": "femur_right",
+     "nodes": [
+      "femur_right"
+     ]
+    },
+    {
+     "id": 77,
+     "name": "hip_left",
+     "nodes": [
+      "hip_left"
+     ]
+    },
+    {
+     "id": 78,
+     "name": "hip_right",
+     "nodes": [
+      "hip_right"
+     ]
+    },
+    {
+     "id": 79,
+     "name": "spinal_cord",
+     "nodes": [
+      "spinal_cord"
+     ]
+    },
+    {
+     "id": 80,
+     "name": "gluteus_maximus_left",
+     "nodes": [
+      "gluteus_maximus_left"
+     ]
+    },
+    {
+     "id": 81,
+     "name": "gluteus_maximus_right",
+     "nodes": [
+      "gluteus_maximus_right"
+     ]
+    },
+    {
+     "id": 82,
+     "name": "gluteus_medius_left",
+     "nodes": [
+      "gluteus_medius_left"
+     ]
+    },
+    {
+     "id": 83,
+     "name": "gluteus_medius_right",
+     "nodes": [
+      "gluteus_medius_right"
+     ]
+    },
+    {
+     "id": 84,
+     "name": "gluteus_minimus_left",
+     "nodes": [
+      "gluteus_minimus_left"
+     ]
+    },
+    {
+     "id": 85,
+     "name": "gluteus_minimus_right",
+     "nodes": [
+      "gluteus_minimus_right"
+     ]
+    },
+    {
+     "id": 86,
+     "name": "autochthon_left",
+     "nodes": [
+      "autochthon_left"
+     ]
+    },
+    {
+     "id": 87,
+     "name": "autochthon_right",
+     "nodes": [
+      "autochthon_right"
+     ]
+    },
+    {
+     "id": 88,
+     "name": "iliopsoas_left",
+     "nodes": [
+      "iliopsoas_left"
+     ]
+    },
+    {
+     "id": 89,
+     "name": "iliopsoas_right",
+     "nodes": [
+      "iliopsoas_right"
+     ]
+    },
+    {
+     "id": 90,
+     "name": "brain",
+     "nodes": [
+      "brain"
+     ]
+    },
+    {
+     "id": 91,
+     "name": "skull",
+     "nodes": [
+      "skull"
+     ]
+    },
+    {
+     "id": 92,
+     "name": "rib_left_1",
+     "nodes": [
+      "rib_left_1"
+     ]
+    },
+    {
+     "id": 93,
+     "name": "rib_left_2",
+     "nodes": [
+      "rib_left_2"
+     ]
+    },
+    {
+     "id": 94,
+     "name": "rib_left_3",
+     "nodes": [
+      "rib_left_3"
+     ]
+    },
+    {
+     "id": 95,
+     "name": "rib_left_4",
+     "nodes": [
+      "rib_left_4"
+     ]
+    },
+    {
+     "id": 96,
+     "name": "rib_left_5",
+     "nodes": [
+      "rib_left_5"
+     ]
+    },
+    {
+     "id": 97,
+     "name": "rib_left_6",
+     "nodes": [
+      "rib_left_6"
+     ]
+    },
+    {
+     "id": 98,
+     "name": "rib_left_7",
+     "nodes": [
+      "rib_left_7"
+     ]
+    },
+    {
+     "id": 99,
+     "name": "rib_left_8",
+     "nodes": [
+      "rib_left_8"
+     ]
+    },
+    {
+     "id": 100,
+     "name": "rib_left_9",
+     "nodes": [
+      "rib_left_9"
+     ]
+    },
+    {
+     "id": 101,
+     "name": "rib_left_10",
+     "nodes": [
+      "rib_left_10"
+     ]
+    },
+    {
+     "id": 102,
+     "name": "rib_left_11",
+     "nodes": [
+      "rib_left_11"
+     ]
+    },
+    {
+     "id": 103,
+     "name": "rib_left_12",
+     "nodes": [
+      "rib_left_12"
+     ]
+    },
+    {
+     "id": 104,
+     "name": "rib_right_1",
+     "nodes": [
+      "rib_right_1"
+     ]
+    },
+    {
+     "id": 105,
+     "name": "rib_right_2",
+     "nodes": [
+      "rib_right_2"
+     ]
+    },
+    {
+     "id": 106,
+     "name": "rib_right_3",
+     "nodes": [
+      "rib_right_3"
+     ]
+    },
+    {
+     "id": 107,
+     "name": "rib_right_4",
+     "nodes": [
+      "rib_right_4"
+     ]
+    },
+    {
+     "id": 108,
+     "name": "rib_right_5",
+     "nodes": [
+      "rib_right_5"
+     ]
+    },
+    {
+     "id": 109,
+     "name": "rib_right_6",
+     "nodes": [
+      "rib_right_6"
+     ]
+    },
+    {
+     "id": 110,
+     "name": "rib_right_7",
+     "nodes": [
+      "rib_right_7"
+     ]
+    },
+    {
+     "id": 111,
+     "name": "rib_right_8",
+     "nodes": [
+      "rib_right_8"
+     ]
+    },
+    {
+     "id": 112,
+     "name": "rib_right_9",
+     "nodes": [
+      "rib_right_9"
+     ]
+    },
+    {
+     "id": 113,
+     "name": "rib_right_10",
+     "nodes": [
+      "rib_right_10"
+     ]
+    },
+    {
+     "id": 114,
+     "name": "rib_right_11",
+     "nodes": [
+      "rib_right_11"
+     ]
+    },
+    {
+     "id": 115,
+     "name": "rib_right_12",
+     "nodes": [
+      "rib_right_12"
+     ]
+    },
+    {
+     "id": 116,
+     "name": "sternum",
+     "nodes": [
+      "sternum"
+     ]
+    },
+    {
+     "id": 117,
+     "name": "costal_cartilages",
+     "nodes": [
+      "costal_cartilages"
+     ]
+    }
+   ],
+   "id_scheme": "class_index_in_listed_order(per-class nii.gz composed)",
+   "verified": true,
+   "notes": "Zenodo 10047292；117 類；1.5 mm 重採樣；mixed（nnU-Net 迭代+人工審修）",
+   "lesion_organs": [],
+   "provenance": "mixed",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0,
+    "note": "官方 split；與 v1 大幅重疊，去重由 dedup 處理"
+   }
+  },
+  "totalsegmentator_v1": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "spleen",
+     "nodes": [
+      "spleen"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "kidney_right",
+     "nodes": [
+      "kidney_right"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "kidney_left",
+     "nodes": [
+      "kidney_left"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "gallbladder",
+     "nodes": [
+      "gallbladder"
+     ]
+    },
+    {
+     "id": 5,
+     "name": "liver",
+     "nodes": [
+      "liver"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "stomach",
+     "nodes": [
+      "stomach"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "pancreas",
+     "nodes": [
+      "pancreas"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "adrenal_gland_right",
+     "nodes": [
+      "adrenal_gland_right"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "adrenal_gland_left",
+     "nodes": [
+      "adrenal_gland_left"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "lung_upper_lobe_left",
+     "nodes": [
+      "lung_upper_lobe_left"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "lung_lower_lobe_left",
+     "nodes": [
+      "lung_lower_lobe_left"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "lung_upper_lobe_right",
+     "nodes": [
+      "lung_upper_lobe_right"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "lung_middle_lobe_right",
+     "nodes": [
+      "lung_middle_lobe_right"
+     ]
+    },
+    {
+     "id": 14,
+     "name": "lung_lower_lobe_right",
+     "nodes": [
+      "lung_lower_lobe_right"
+     ]
+    },
+    {
+     "id": 15,
+     "name": "esophagus",
+     "nodes": [
+      "esophagus"
+     ]
+    },
+    {
+     "id": 16,
+     "name": "trachea",
+     "nodes": [
+      "trachea"
+     ]
+    },
+    {
+     "id": 17,
+     "name": "small_bowel",
+     "nodes": [
+      "small_bowel"
+     ]
+    },
+    {
+     "id": 18,
+     "name": "duodenum",
+     "nodes": [
+      "duodenum"
+     ]
+    },
+    {
+     "id": 19,
+     "name": "colon",
+     "nodes": [
+      "colorectum"
+     ]
+    },
+    {
+     "id": 20,
+     "name": "urinary_bladder",
+     "nodes": [
+      "urinary_bladder"
+     ]
+    },
+    {
+     "id": 21,
+     "name": "vertebrae_L5",
+     "nodes": [
+      "vertebra_L5"
+     ]
+    },
+    {
+     "id": 22,
+     "name": "vertebrae_L4",
+     "nodes": [
+      "vertebra_L4"
+     ]
+    },
+    {
+     "id": 23,
+     "name": "vertebrae_L3",
+     "nodes": [
+      "vertebra_L3"
+     ]
+    },
+    {
+     "id": 24,
+     "name": "vertebrae_L2",
+     "nodes": [
+      "vertebra_L2"
+     ]
+    },
+    {
+     "id": 25,
+     "name": "vertebrae_L1",
+     "nodes": [
+      "vertebra_L1"
+     ]
+    },
+    {
+     "id": 26,
+     "name": "vertebrae_T12",
+     "nodes": [
+      "vertebra_T12"
+     ]
+    },
+    {
+     "id": 27,
+     "name": "vertebrae_T11",
+     "nodes": [
+      "vertebra_T11"
+     ]
+    },
+    {
+     "id": 28,
+     "name": "vertebrae_T10",
+     "nodes": [
+      "vertebra_T10"
+     ]
+    },
+    {
+     "id": 29,
+     "name": "vertebrae_T9",
+     "nodes": [
+      "vertebra_T9"
+     ]
+    },
+    {
+     "id": 30,
+     "name": "vertebrae_T8",
+     "nodes": [
+      "vertebra_T8"
+     ]
+    },
+    {
+     "id": 31,
+     "name": "vertebrae_T7",
+     "nodes": [
+      "vertebra_T7"
+     ]
+    },
+    {
+     "id": 32,
+     "name": "vertebrae_T6",
+     "nodes": [
+      "vertebra_T6"
+     ]
+    },
+    {
+     "id": 33,
+     "name": "vertebrae_T5",
+     "nodes": [
+      "vertebra_T5"
+     ]
+    },
+    {
+     "id": 34,
+     "name": "vertebrae_T4",
+     "nodes": [
+      "vertebra_T4"
+     ]
+    },
+    {
+     "id": 35,
+     "name": "vertebrae_T3",
+     "nodes": [
+      "vertebra_T3"
+     ]
+    },
+    {
+     "id": 36,
+     "name": "vertebrae_T2",
+     "nodes": [
+      "vertebra_T2"
+     ]
+    },
+    {
+     "id": 37,
+     "name": "vertebrae_T1",
+     "nodes": [
+      "vertebra_T1"
+     ]
+    },
+    {
+     "id": 38,
+     "name": "vertebrae_C7",
+     "nodes": [
+      "vertebra_C7"
+     ]
+    },
+    {
+     "id": 39,
+     "name": "vertebrae_C6",
+     "nodes": [
+      "vertebra_C6"
+     ]
+    },
+    {
+     "id": 40,
+     "name": "vertebrae_C5",
+     "nodes": [
+      "vertebra_C5"
+     ]
+    },
+    {
+     "id": 41,
+     "name": "vertebrae_C4",
+     "nodes": [
+      "vertebra_C4"
+     ]
+    },
+    {
+     "id": 42,
+     "name": "vertebrae_C3",
+     "nodes": [
+      "vertebra_C3"
+     ]
+    },
+    {
+     "id": 43,
+     "name": "vertebrae_C2",
+     "nodes": [
+      "vertebra_C2"
+     ]
+    },
+    {
+     "id": 44,
+     "name": "vertebrae_C1",
+     "nodes": [
+      "vertebra_C1"
+     ]
+    },
+    {
+     "id": 45,
+     "name": "aorta",
+     "nodes": [
+      "aorta"
+     ]
+    },
+    {
+     "id": 46,
+     "name": "inferior_vena_cava",
+     "nodes": [
+      "inferior_vena_cava"
+     ]
+    },
+    {
+     "id": 47,
+     "name": "portal_vein_and_splenic_vein",
+     "nodes": [
+      "portal_vein_and_splenic_vein"
+     ]
+    },
+    {
+     "id": 48,
+     "name": "heart_myocardium",
+     "nodes": [
+      "heart_myocardium"
+     ]
+    },
+    {
+     "id": 49,
+     "name": "heart_atrium_left",
+     "nodes": [
+      "heart_atrium_left"
+     ]
+    },
+    {
+     "id": 50,
+     "name": "heart_ventricle_left",
+     "nodes": [
+      "heart_ventricle_left"
+     ]
+    },
+    {
+     "id": 51,
+     "name": "heart_atrium_right",
+     "nodes": [
+      "heart_atrium_right"
+     ]
+    },
+    {
+     "id": 52,
+     "name": "heart_ventricle_right",
+     "nodes": [
+      "heart_ventricle_right"
+     ]
+    },
+    {
+     "id": 53,
+     "name": "pulmonary_artery",
+     "nodes": [
+      "pulmonary_artery"
+     ]
+    },
+    {
+     "id": 54,
+     "name": "brain",
+     "nodes": [
+      "brain"
+     ]
+    },
+    {
+     "id": 55,
+     "name": "iliac_artery_left",
+     "nodes": [
+      "iliac_artery_left"
+     ]
+    },
+    {
+     "id": 56,
+     "name": "iliac_artery_right",
+     "nodes": [
+      "iliac_artery_right"
+     ]
+    },
+    {
+     "id": 57,
+     "name": "iliac_vena_left",
+     "nodes": [
+      "iliac_vena_left"
+     ]
+    },
+    {
+     "id": 58,
+     "name": "iliac_vena_right",
+     "nodes": [
+      "iliac_vena_right"
+     ]
+    },
+    {
+     "id": 59,
+     "name": "humerus_left",
+     "nodes": [
+      "humerus_left"
+     ]
+    },
+    {
+     "id": 60,
+     "name": "humerus_right",
+     "nodes": [
+      "humerus_right"
+     ]
+    },
+    {
+     "id": 61,
+     "name": "scapula_left",
+     "nodes": [
+      "scapula_left"
+     ]
+    },
+    {
+     "id": 62,
+     "name": "scapula_right",
+     "nodes": [
+      "scapula_right"
+     ]
+    },
+    {
+     "id": 63,
+     "name": "clavicula_left",
+     "nodes": [
+      "clavicula_left"
+     ]
+    },
+    {
+     "id": 64,
+     "name": "clavicula_right",
+     "nodes": [
+      "clavicula_right"
+     ]
+    },
+    {
+     "id": 65,
+     "name": "femur_left",
+     "nodes": [
+      "femur_left"
+     ]
+    },
+    {
+     "id": 66,
+     "name": "femur_right",
+     "nodes": [
+      "femur_right"
+     ]
+    },
+    {
+     "id": 67,
+     "name": "hip_left",
+     "nodes": [
+      "hip_left"
+     ]
+    },
+    {
+     "id": 68,
+     "name": "hip_right",
+     "nodes": [
+      "hip_right"
+     ]
+    },
+    {
+     "id": 69,
+     "name": "sacrum",
+     "nodes": [
+      "sacrum"
+     ]
+    },
+    {
+     "id": 70,
+     "name": "face",
+     "nodes": [
+      "face"
+     ]
+    },
+    {
+     "id": 71,
+     "name": "gluteus_maximus_left",
+     "nodes": [
+      "gluteus_maximus_left"
+     ]
+    },
+    {
+     "id": 72,
+     "name": "gluteus_maximus_right",
+     "nodes": [
+      "gluteus_maximus_right"
+     ]
+    },
+    {
+     "id": 73,
+     "name": "gluteus_medius_left",
+     "nodes": [
+      "gluteus_medius_left"
+     ]
+    },
+    {
+     "id": 74,
+     "name": "gluteus_medius_right",
+     "nodes": [
+      "gluteus_medius_right"
+     ]
+    },
+    {
+     "id": 75,
+     "name": "gluteus_minimus_left",
+     "nodes": [
+      "gluteus_minimus_left"
+     ]
+    },
+    {
+     "id": 76,
+     "name": "gluteus_minimus_right",
+     "nodes": [
+      "gluteus_minimus_right"
+     ]
+    },
+    {
+     "id": 77,
+     "name": "autochthon_left",
+     "nodes": [
+      "autochthon_left"
+     ]
+    },
+    {
+     "id": 78,
+     "name": "autochthon_right",
+     "nodes": [
+      "autochthon_right"
+     ]
+    },
+    {
+     "id": 79,
+     "name": "iliopsoas_left",
+     "nodes": [
+      "iliopsoas_left"
+     ]
+    },
+    {
+     "id": 80,
+     "name": "iliopsoas_right",
+     "nodes": [
+      "iliopsoas_right"
+     ]
+    },
+    {
+     "id": 81,
+     "name": "rib_left_1",
+     "nodes": [
+      "rib_left_1"
+     ]
+    },
+    {
+     "id": 82,
+     "name": "rib_left_2",
+     "nodes": [
+      "rib_left_2"
+     ]
+    },
+    {
+     "id": 83,
+     "name": "rib_left_3",
+     "nodes": [
+      "rib_left_3"
+     ]
+    },
+    {
+     "id": 84,
+     "name": "rib_left_4",
+     "nodes": [
+      "rib_left_4"
+     ]
+    },
+    {
+     "id": 85,
+     "name": "rib_left_5",
+     "nodes": [
+      "rib_left_5"
+     ]
+    },
+    {
+     "id": 86,
+     "name": "rib_left_6",
+     "nodes": [
+      "rib_left_6"
+     ]
+    },
+    {
+     "id": 87,
+     "name": "rib_left_7",
+     "nodes": [
+      "rib_left_7"
+     ]
+    },
+    {
+     "id": 88,
+     "name": "rib_left_8",
+     "nodes": [
+      "rib_left_8"
+     ]
+    },
+    {
+     "id": 89,
+     "name": "rib_left_9",
+     "nodes": [
+      "rib_left_9"
+     ]
+    },
+    {
+     "id": 90,
+     "name": "rib_left_10",
+     "nodes": [
+      "rib_left_10"
+     ]
+    },
+    {
+     "id": 91,
+     "name": "rib_left_11",
+     "nodes": [
+      "rib_left_11"
+     ]
+    },
+    {
+     "id": 92,
+     "name": "rib_left_12",
+     "nodes": [
+      "rib_left_12"
+     ]
+    },
+    {
+     "id": 93,
+     "name": "rib_right_1",
+     "nodes": [
+      "rib_right_1"
+     ]
+    },
+    {
+     "id": 94,
+     "name": "rib_right_2",
+     "nodes": [
+      "rib_right_2"
+     ]
+    },
+    {
+     "id": 95,
+     "name": "rib_right_3",
+     "nodes": [
+      "rib_right_3"
+     ]
+    },
+    {
+     "id": 96,
+     "name": "rib_right_4",
+     "nodes": [
+      "rib_right_4"
+     ]
+    },
+    {
+     "id": 97,
+     "name": "rib_right_5",
+     "nodes": [
+      "rib_right_5"
+     ]
+    },
+    {
+     "id": 98,
+     "name": "rib_right_6",
+     "nodes": [
+      "rib_right_6"
+     ]
+    },
+    {
+     "id": 99,
+     "name": "rib_right_7",
+     "nodes": [
+      "rib_right_7"
+     ]
+    },
+    {
+     "id": 100,
+     "name": "rib_right_8",
+     "nodes": [
+      "rib_right_8"
+     ]
+    },
+    {
+     "id": 101,
+     "name": "rib_right_9",
+     "nodes": [
+      "rib_right_9"
+     ]
+    },
+    {
+     "id": 102,
+     "name": "rib_right_10",
+     "nodes": [
+      "rib_right_10"
+     ]
+    },
+    {
+     "id": 103,
+     "name": "rib_right_11",
+     "nodes": [
+      "rib_right_11"
+     ]
+    },
+    {
+     "id": 104,
+     "name": "rib_right_12",
+     "nodes": [
+      "rib_right_12"
+     ]
+    }
+   ],
+   "id_scheme": "class_index_in_listed_order(per-class nii.gz composed)",
+   "verified": true,
+   "notes": "Zenodo 6802614；104 類；與 v2 影像重疊，名稱以 v1 版本為準",
+   "lesion_organs": [],
+   "provenance": "mixed",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 0.5,
+    "note": "與 v2 重疊；權重減半避免重複"
+   }
+  },
+  "amos22": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "spleen",
+     "nodes": [
+      "spleen"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "right kidney",
+     "nodes": [
+      "kidney_right"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "left kidney",
+     "nodes": [
+      "kidney_left"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "gallbladder",
+     "nodes": [
+      "gallbladder"
+     ]
+    },
+    {
+     "id": 5,
+     "name": "esophagus",
+     "nodes": [
+      "esophagus"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "liver",
+     "nodes": [
+      "liver"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "stomach",
+     "nodes": [
+      "stomach"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "aorta",
+     "nodes": [
+      "aorta"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "postcava",
+     "nodes": [
+      "inferior_vena_cava"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "pancreas",
+     "nodes": [
+      "pancreas"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "right adrenal gland",
+     "nodes": [
+      "adrenal_gland_right"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "left adrenal gland",
+     "nodes": [
+      "adrenal_gland_left"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "duodenum",
+     "nodes": [
+      "duodenum"
+     ]
+    },
+    {
+     "id": 14,
+     "name": "bladder",
+     "nodes": [
+      "urinary_bladder"
+     ]
+    },
+    {
+     "id": 15,
+     "name": "prostate/uterus",
+     "nodes": [
+      "prostate_uterus"
+     ]
+    }
+   ],
+   "id_scheme": "native_int(1..15)",
+   "verified": true,
+   "lesion_organs": [],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0,
+    "heldout_splits": [
+     "val"
+    ],
+    "note": "下游驗證集（AMOS22 val 100 例）必須排除於所有訓練；也要排除在 AbdomenAtlas／CADS／FLARE 中同名的 val 影像（以 dup_of_heldout 與 uid 對照）"
+   },
+   "notes": "AMOS 的肝/胰/腎標註含病灶（無獨立病灶類）；Ts 標註不公開"
+  },
+  "msd_task03_liver": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "liver",
+     "nodes": [
+      "liver_parenchyma"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "tumor",
+     "nodes": [
+      "liver_tumor"
+     ]
+    }
+   ],
+   "id_scheme": "native_int",
+   "verified": true,
+   "lesion_organs": [
+    "liver"
+   ],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0
+   },
+   "notes": "liver 不含腫瘤；Task03 即 LiTS 訓練集"
+  },
+  "msd_task06_lung": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "lung_tumor",
+     "nodes": [
+      "lung_tumor"
+     ]
+    }
+   ],
+   "id_scheme": "native_int",
+   "verified": true,
+   "lesion_organs": [
+    "lung"
+   ],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0
+   }
+  },
+  "msd_task07_pancreas": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "pancreas",
+     "nodes": [
+      "pancreas_parenchyma"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "tumor",
+     "nodes": [
+      "pancreas_tumor"
+     ]
+    }
+   ],
+   "id_scheme": "native_int",
+   "verified": true,
+   "lesion_organs": [
+    "pancreas"
+   ],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0
+   },
+   "notes": "tumor 含囊性病灶（PDAC 與 cyst 不分）"
+  },
+  "msd_task08_hepatic_vessel": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "hepatic_vessel",
+     "nodes": [
+      "hepatic_vessel"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "tumor",
+     "nodes": [
+      "liver_tumor"
+     ]
+    }
+   ],
+   "id_scheme": "native_int",
+   "verified": true,
+   "lesion_organs": [
+    "liver"
+   ],
+   "provenance": "mixed",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0
+   },
+   "notes": "tumor 為肝內腫塊（含轉移），與 Task03 的 liver_tumor 語意近似但不同；肝實質未標"
+  },
+  "msd_task09_spleen": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "spleen",
+     "nodes": [
+      "spleen"
+     ]
+    }
+   ],
+   "id_scheme": "native_int",
+   "verified": true,
+   "lesion_organs": [],
+   "provenance": "mixed",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0
+   }
+  },
+  "msd_task10_colon": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "colon_cancer_primaries",
+     "nodes": [
+      "colon_tumor"
+     ]
+    }
+   ],
+   "id_scheme": "native_int",
+   "verified": true,
+   "lesion_organs": [
+    "colon"
+   ],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0
+   }
+  },
+  "kits": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "kidney",
+     "nodes": [
+      "kidney_left",
+      "kidney_right"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "tumor",
+     "nodes": [
+      "kidney_tumor"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "cyst",
+     "nodes": [
+      "kidney_cyst"
+     ]
+    }
+   ],
+   "id_scheme": "native_int(1..3)",
+   "verified": true,
+   "lesion_organs": [
+    "kidney"
+   ],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0,
+    "note": "KiTS19/21/23 共用 case id；axcodes IPL（z 在 axis 0）"
+   },
+   "notes": "kidney 不含腫瘤/囊腫且不分左右；KiTS19 無 cyst 值"
+  },
+  "ctspine1k": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "vertebra_C1",
+     "nodes": [
+      "vertebra_C1"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "vertebra_C2",
+     "nodes": [
+      "vertebra_C2"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "vertebra_C3",
+     "nodes": [
+      "vertebra_C3"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "vertebra_C4",
+     "nodes": [
+      "vertebra_C4"
+     ]
+    },
+    {
+     "id": 5,
+     "name": "vertebra_C5",
+     "nodes": [
+      "vertebra_C5"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "vertebra_C6",
+     "nodes": [
+      "vertebra_C6"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "vertebra_C7",
+     "nodes": [
+      "vertebra_C7"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "vertebra_T1",
+     "nodes": [
+      "vertebra_T1"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "vertebra_T2",
+     "nodes": [
+      "vertebra_T2"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "vertebra_T3",
+     "nodes": [
+      "vertebra_T3"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "vertebra_T4",
+     "nodes": [
+      "vertebra_T4"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "vertebra_T5",
+     "nodes": [
+      "vertebra_T5"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "vertebra_T6",
+     "nodes": [
+      "vertebra_T6"
+     ]
+    },
+    {
+     "id": 14,
+     "name": "vertebra_T7",
+     "nodes": [
+      "vertebra_T7"
+     ]
+    },
+    {
+     "id": 15,
+     "name": "vertebra_T8",
+     "nodes": [
+      "vertebra_T8"
+     ]
+    },
+    {
+     "id": 16,
+     "name": "vertebra_T9",
+     "nodes": [
+      "vertebra_T9"
+     ]
+    },
+    {
+     "id": 17,
+     "name": "vertebra_T10",
+     "nodes": [
+      "vertebra_T10"
+     ]
+    },
+    {
+     "id": 18,
+     "name": "vertebra_T11",
+     "nodes": [
+      "vertebra_T11"
+     ]
+    },
+    {
+     "id": 19,
+     "name": "vertebra_T12",
+     "nodes": [
+      "vertebra_T12"
+     ]
+    },
+    {
+     "id": 20,
+     "name": "vertebra_L1",
+     "nodes": [
+      "vertebra_L1"
+     ]
+    },
+    {
+     "id": 21,
+     "name": "vertebra_L2",
+     "nodes": [
+      "vertebra_L2"
+     ]
+    },
+    {
+     "id": 22,
+     "name": "vertebra_L3",
+     "nodes": [
+      "vertebra_L3"
+     ]
+    },
+    {
+     "id": 23,
+     "name": "vertebra_L4",
+     "nodes": [
+      "vertebra_L4"
+     ]
+    },
+    {
+     "id": 24,
+     "name": "vertebra_L5",
+     "nodes": [
+      "vertebra_L5"
+     ]
+    },
+    {
+     "id": 25,
+     "name": "vertebra_25(L6?)",
+     "nodes": [
+      "vertebra_L6"
+     ]
+    }
+   ],
+   "id_scheme": "native_int(1..25)",
+   "verified": true,
+   "lesion_organs": [],
+   "provenance": "mixed",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0
+   },
+   "notes": "實檔抽樣 41 例：各子集出現 id 1–25（COLONOG/MSD-T10 有 25）；1=C1…24=L5，25 推測為 L6（tier 2），未核實"
+  },
+  "verse": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "vertebra_C1",
+     "nodes": [
+      "vertebra_C1"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "vertebra_C2",
+     "nodes": [
+      "vertebra_C2"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "vertebra_C3",
+     "nodes": [
+      "vertebra_C3"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "vertebra_C4",
+     "nodes": [
+      "vertebra_C4"
+     ]
+    },
+    {
+     "id": 5,
+     "name": "vertebra_C5",
+     "nodes": [
+      "vertebra_C5"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "vertebra_C6",
+     "nodes": [
+      "vertebra_C6"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "vertebra_C7",
+     "nodes": [
+      "vertebra_C7"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "vertebra_T1",
+     "nodes": [
+      "vertebra_T1"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "vertebra_T2",
+     "nodes": [
+      "vertebra_T2"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "vertebra_T3",
+     "nodes": [
+      "vertebra_T3"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "vertebra_T4",
+     "nodes": [
+      "vertebra_T4"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "vertebra_T5",
+     "nodes": [
+      "vertebra_T5"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "vertebra_T6",
+     "nodes": [
+      "vertebra_T6"
+     ]
+    },
+    {
+     "id": 14,
+     "name": "vertebra_T7",
+     "nodes": [
+      "vertebra_T7"
+     ]
+    },
+    {
+     "id": 15,
+     "name": "vertebra_T8",
+     "nodes": [
+      "vertebra_T8"
+     ]
+    },
+    {
+     "id": 16,
+     "name": "vertebra_T9",
+     "nodes": [
+      "vertebra_T9"
+     ]
+    },
+    {
+     "id": 17,
+     "name": "vertebra_T10",
+     "nodes": [
+      "vertebra_T10"
+     ]
+    },
+    {
+     "id": 18,
+     "name": "vertebra_T11",
+     "nodes": [
+      "vertebra_T11"
+     ]
+    },
+    {
+     "id": 19,
+     "name": "vertebra_T12",
+     "nodes": [
+      "vertebra_T12"
+     ]
+    },
+    {
+     "id": 20,
+     "name": "vertebra_L1",
+     "nodes": [
+      "vertebra_L1"
+     ]
+    },
+    {
+     "id": 21,
+     "name": "vertebra_L2",
+     "nodes": [
+      "vertebra_L2"
+     ]
+    },
+    {
+     "id": 22,
+     "name": "vertebra_L3",
+     "nodes": [
+      "vertebra_L3"
+     ]
+    },
+    {
+     "id": 23,
+     "name": "vertebra_L4",
+     "nodes": [
+      "vertebra_L4"
+     ]
+    },
+    {
+     "id": 24,
+     "name": "vertebra_L5",
+     "nodes": [
+      "vertebra_L5"
+     ]
+    },
+    {
+     "id": 25,
+     "name": "vertebra_L6",
+     "nodes": [
+      "vertebra_L6"
+     ]
+    },
+    {
+     "id": 26,
+     "name": "sacrum_complex(S1+sacrum)",
+     "nodes": [
+      "sacrum_complex"
+     ]
+    },
+    {
+     "id": 27,
+     "name": "coccyx",
+     "nodes": [
+      "coccyx"
+     ]
+    },
+    {
+     "id": 28,
+     "name": "vertebra_T13",
+     "nodes": [
+      "vertebra_T13"
+     ]
+    }
+   ],
+   "id_scheme": "native_int(1..28)",
+   "verified": true,
+   "lesion_organs": [],
+   "provenance": "mixed",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0
+   },
+   "notes": "26=sacrum 是否含 S1 與 TS 定義不同 -> 映射到 sacrum_complex（兩者聯集）；有矢狀向體積，z 以 axcodes"
+  },
+  "ribfrac": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "rib_fracture(instance>0)",
+     "nodes": [
+      "rib_fracture"
+     ]
+    }
+   ],
+   "id_scheme": "instance_ids->binary(>0)",
+   "verified": true,
+   "lesion_organs": [
+    "rib"
+   ],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0
+   },
+   "notes": "mask 值為實例 id（type 在 csv）；-1 ignore 在 csv 不在 mask"
+  },
+  "chaos_ct": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "liver",
+     "nodes": [
+      "liver"
+     ]
+    }
+   ],
+   "id_scheme": "png_sequence(255->1)",
+   "verified": false,
+   "lesion_organs": [],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0
+   },
+   "notes": "2D png 序列，需自行堆疊；40 例"
+  },
+  "flare22_task2": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "liver",
+     "nodes": [
+      "liver"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "right kidney",
+     "nodes": [
+      "kidney_right"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "spleen",
+     "nodes": [
+      "spleen"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "pancreas",
+     "nodes": [
+      "pancreas"
+     ]
+    },
+    {
+     "id": 5,
+     "name": "aorta",
+     "nodes": [
+      "aorta"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "IVC",
+     "nodes": [
+      "inferior_vena_cava"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "right adrenal",
+     "nodes": [
+      "adrenal_gland_right"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "left adrenal",
+     "nodes": [
+      "adrenal_gland_left"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "gallbladder",
+     "nodes": [
+      "gallbladder"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "esophagus",
+     "nodes": [
+      "esophagus"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "stomach",
+     "nodes": [
+      "stomach"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "duodenum",
+     "nodes": [
+      "duodenum"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "left kidney",
+     "nodes": [
+      "kidney_left"
+     ]
+    }
+   ],
+   "id_scheme": "native_int(1..13)",
+   "verified": true,
+   "lesion_organs": [],
+   "provenance": "pseudo",
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 0.5,
+    "note": "Task2 2,000 偽標註；人工標註僅 50 例"
+   }
+  },
+  "pancancer_lesion": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "lesion(foreground)",
+     "nodes": [
+      "lesion_any"
+     ]
+    }
+   ],
+   "id_scheme": "binary",
+   "verified": true,
+   "lesion_organs": [
+    "kidney",
+    "liver",
+    "pancreas",
+    "lung",
+    "colon"
+   ],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 1.0,
+    "bg_weight": 0.3,
+    "heldout_splits": [
+     "val",
+     "test"
+    ],
+    "note": "公開 Validation-Public-* 不得訓練；各子集授權不同（NC/ND），逐子集 license_flags 過濾；僅標主要病灶，bg_weight 降低避免把未標病灶當背景"
+   },
+   "notes": "二元病灶 -> lesion_any（所有病灶葉聯集）"
+  },
+  "flare_task4_pubann": {
+   "labels": [],
+   "id_scheme": "n/a",
+   "verified": true,
+   "lesion_organs": [],
+   "provenance": "unknown",
+   "policy": {
+    "train": false,
+    "eval": false,
+    "weight": 0.0,
+    "note": "Task4-CT-FM 禁止以公開標註訓練（只能用 raw images 做 SSL）"
+   },
+   "notes": "僅登記；loader 會拒絕"
+  },
+  "luna16_lungmask": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "left_lung",
+     "nodes": [
+      "lung_left"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "right_lung",
+     "nodes": [
+      "lung_right"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "trachea",
+     "nodes": [
+      "trachea"
+     ]
+    }
+   ],
+   "id_scheme": "native_int(3,4,5)->idx",
+   "verified": true,
+   "lesion_organs": [],
+   "provenance": "pseudo",
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 0.5
+   },
+   "notes": "seg-lungs-LUNA16 實檔值域 0/3/4/5（mhd，zraw 壓縮）；3=左肺 4=右肺 5=氣管 的對應未核實，需以 lr_check 驗證；結節只有點座標，不可作 mask"
+  },
+  "abdomenatlas3": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "adrenal_gland_left",
+     "nodes": [
+      "adrenal_gland_left"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "adrenal_gland_right",
+     "nodes": [
+      "adrenal_gland_right"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "aorta",
+     "nodes": [
+      "aorta"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "bladder",
+     "nodes": [
+      "urinary_bladder"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "celiac_trunk",
+     "nodes": [
+      "celiac_trunk"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "colon",
+     "nodes": [
+      "colon"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "common_bile_duct",
+     "nodes": [
+      "common_bile_duct"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "duodenum",
+     "nodes": [
+      "duodenum"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "esophagus",
+     "nodes": [
+      "esophagus"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "femur_left",
+     "nodes": [
+      "femur_left"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "femur_right",
+     "nodes": [
+      "femur_right"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "gall_bladder",
+     "nodes": [
+      "gallbladder"
+     ]
+    },
+    {
+     "id": 14,
+     "name": "hepatic_vessel",
+     "nodes": [
+      "hepatic_vessel"
+     ]
+    },
+    {
+     "id": 16,
+     "name": "kidney_left",
+     "nodes": [
+      "kidney_left"
+     ]
+    },
+    {
+     "id": 17,
+     "name": "kidney_lesion",
+     "nodes": [
+      "kidney_tumor",
+      "kidney_cyst"
+     ]
+    },
+    {
+     "id": 18,
+     "name": "kidney_right",
+     "nodes": [
+      "kidney_right"
+     ]
+    },
+    {
+     "id": 19,
+     "name": "liver",
+     "nodes": [
+      "liver_parenchyma"
+     ]
+    },
+    {
+     "id": 20,
+     "name": "liver_lesion",
+     "nodes": [
+      "liver_tumor"
+     ]
+    },
+    {
+     "id": 21,
+     "name": "liver_segment_1",
+     "nodes": [
+      "liver_segment_1"
+     ]
+    },
+    {
+     "id": 22,
+     "name": "liver_segment_2",
+     "nodes": [
+      "liver_segment_2"
+     ]
+    },
+    {
+     "id": 23,
+     "name": "liver_segment_3",
+     "nodes": [
+      "liver_segment_3"
+     ]
+    },
+    {
+     "id": 24,
+     "name": "liver_segment_4",
+     "nodes": [
+      "liver_segment_4"
+     ]
+    },
+    {
+     "id": 25,
+     "name": "liver_segment_5",
+     "nodes": [
+      "liver_segment_5"
+     ]
+    },
+    {
+     "id": 26,
+     "name": "liver_segment_6",
+     "nodes": [
+      "liver_segment_6"
+     ]
+    },
+    {
+     "id": 27,
+     "name": "liver_segment_7",
+     "nodes": [
+      "liver_segment_7"
+     ]
+    },
+    {
+     "id": 28,
+     "name": "liver_segment_8",
+     "nodes": [
+      "liver_segment_8"
+     ]
+    },
+    {
+     "id": 29,
+     "name": "lung_left",
+     "nodes": [
+      "lung_left"
+     ]
+    },
+    {
+     "id": 30,
+     "name": "lung_right",
+     "nodes": [
+      "lung_right"
+     ]
+    },
+    {
+     "id": 31,
+     "name": "pancreas",
+     "nodes": [
+      "pancreas_parenchyma"
+     ]
+    },
+    {
+     "id": 32,
+     "name": "pancreas_body",
+     "nodes": [
+      "pancreas_body"
+     ]
+    },
+    {
+     "id": 33,
+     "name": "pancreas_head",
+     "nodes": [
+      "pancreas_head"
+     ]
+    },
+    {
+     "id": 34,
+     "name": "pancreas_tail",
+     "nodes": [
+      "pancreas_tail"
+     ]
+    },
+    {
+     "id": 35,
+     "name": "pancreatic_lesion",
+     "nodes": [
+      "pancreas_tumor"
+     ]
+    },
+    {
+     "id": 36,
+     "name": "portal_vein_and_splenic_vein",
+     "nodes": [
+      "portal_vein_and_splenic_vein"
+     ]
+    },
+    {
+     "id": 37,
+     "name": "postcava",
+     "nodes": [
+      "inferior_vena_cava"
+     ]
+    },
+    {
+     "id": 38,
+     "name": "prostate",
+     "nodes": [
+      "prostate_uterus"
+     ]
+    },
+    {
+     "id": 39,
+     "name": "rectum",
+     "nodes": [
+      "rectum"
+     ]
+    },
+    {
+     "id": 40,
+     "name": "spleen",
+     "nodes": [
+      "spleen"
+     ]
+    },
+    {
+     "id": 41,
+     "name": "stomach",
+     "nodes": [
+      "stomach"
+     ]
+    },
+    {
+     "id": 42,
+     "name": "superior_mesenteric_artery",
+     "nodes": [
+      "superior_mesenteric_artery"
+     ]
+    }
+   ],
+   "id_scheme": "per_class_nii.gz(binary,overlapping)->compose_binary_masks（名稱順序給 id）",
+   "verified": true,
+   "lesion_organs": [
+    "liver",
+    "kidney",
+    "pancreas"
+   ],
+   "provenance": "mixed",
+   "compose_priority": [
+    "liver",
+    "pancreas",
+    "kidney_left",
+    "kidney_right",
+    "lung_left",
+    "lung_right",
+    "liver_lesion",
+    "kidney_lesion",
+    "pancreatic_lesion"
+   ],
+   "compose_skip_tier1": [
+    "liver_segment_1",
+    "liver_segment_2",
+    "liver_segment_3",
+    "liver_segment_4",
+    "liver_segment_5",
+    "liver_segment_6",
+    "liver_segment_7",
+    "liver_segment_8",
+    "pancreas_head",
+    "pancreas_body",
+    "pancreas_tail"
+   ],
+   "unmapped_native": [
+    "celiac_aa（語意不明）",
+    "intestine（小腸？範圍不明）",
+    "veins（泛稱）"
+   ],
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 0.7,
+    "note": "AI 預測+人工修正；內含 AMOS 等來源影像，需排除 AMOS val 重複；肝段/胰部位為 tier 2，tier-1 合成時不可覆蓋 liver/pancreas"
+   },
+   "notes": "名稱由實檔列出（2 例 × 44 檔）；tumor/lesion 為病灶合併類（kidney_lesion 含腫瘤與囊腫）"
+  },
+  "cads": {
+   "labels": [
+    {
+     "id": 101,
+     "name": "551:Spleen",
+     "nodes": [
+      "spleen"
+     ]
+    },
+    {
+     "id": 102,
+     "name": "551:Kidney R",
+     "nodes": [
+      "kidney_right"
+     ]
+    },
+    {
+     "id": 103,
+     "name": "551:Kidney L",
+     "nodes": [
+      "kidney_left"
+     ]
+    },
+    {
+     "id": 104,
+     "name": "551:Gallbladder",
+     "nodes": [
+      "gallbladder"
+     ]
+    },
+    {
+     "id": 105,
+     "name": "551:Liver",
+     "nodes": [
+      "liver"
+     ]
+    },
+    {
+     "id": 106,
+     "name": "551:Stomach",
+     "nodes": [
+      "stomach"
+     ]
+    },
+    {
+     "id": 107,
+     "name": "551:Aorta",
+     "nodes": [
+      "aorta"
+     ]
+    },
+    {
+     "id": 108,
+     "name": "551:Inferior vena cava",
+     "nodes": [
+      "inferior_vena_cava"
+     ]
+    },
+    {
+     "id": 109,
+     "name": "551:Portal vein and splenic vein",
+     "nodes": [
+      "portal_vein_and_splenic_vein"
+     ]
+    },
+    {
+     "id": 110,
+     "name": "551:Pancreas",
+     "nodes": [
+      "pancreas"
+     ]
+    },
+    {
+     "id": 111,
+     "name": "551:Adrenal gland R",
+     "nodes": [
+      "adrenal_gland_right"
+     ]
+    },
+    {
+     "id": 112,
+     "name": "551:Adrenal gland L",
+     "nodes": [
+      "adrenal_gland_left"
+     ]
+    },
+    {
+     "id": 113,
+     "name": "551:Upper lobe of lung L",
+     "nodes": [
+      "lung_upper_lobe_left"
+     ]
+    },
+    {
+     "id": 114,
+     "name": "551:Lower lobe of lung L",
+     "nodes": [
+      "lung_lower_lobe_left"
+     ]
+    },
+    {
+     "id": 115,
+     "name": "551:Upper lobe of lung R",
+     "nodes": [
+      "lung_upper_lobe_right"
+     ]
+    },
+    {
+     "id": 116,
+     "name": "551:Middle lobe of lung R",
+     "nodes": [
+      "lung_middle_lobe_right"
+     ]
+    },
+    {
+     "id": 117,
+     "name": "551:Lower lobe of lung R",
+     "nodes": [
+      "lung_lower_lobe_right"
+     ]
+    },
+    {
+     "id": 201,
+     "name": "552:Vertebra L5",
+     "nodes": [
+      "vertebra_L5"
+     ]
+    },
+    {
+     "id": 202,
+     "name": "552:Vertebra L4",
+     "nodes": [
+      "vertebra_L4"
+     ]
+    },
+    {
+     "id": 203,
+     "name": "552:Vertebra L3",
+     "nodes": [
+      "vertebra_L3"
+     ]
+    },
+    {
+     "id": 204,
+     "name": "552:Vertebra L2",
+     "nodes": [
+      "vertebra_L2"
+     ]
+    },
+    {
+     "id": 205,
+     "name": "552:Vertebra L1",
+     "nodes": [
+      "vertebra_L1"
+     ]
+    },
+    {
+     "id": 206,
+     "name": "552:Vertebra T12",
+     "nodes": [
+      "vertebra_T12"
+     ]
+    },
+    {
+     "id": 207,
+     "name": "552:Vertebra T11",
+     "nodes": [
+      "vertebra_T11"
+     ]
+    },
+    {
+     "id": 208,
+     "name": "552:Vertebra T10",
+     "nodes": [
+      "vertebra_T10"
+     ]
+    },
+    {
+     "id": 209,
+     "name": "552:Vertebra T9",
+     "nodes": [
+      "vertebra_T9"
+     ]
+    },
+    {
+     "id": 210,
+     "name": "552:Vertebra T8",
+     "nodes": [
+      "vertebra_T8"
+     ]
+    },
+    {
+     "id": 211,
+     "name": "552:Vertebra T7",
+     "nodes": [
+      "vertebra_T7"
+     ]
+    },
+    {
+     "id": 212,
+     "name": "552:Vertebra T6",
+     "nodes": [
+      "vertebra_T6"
+     ]
+    },
+    {
+     "id": 213,
+     "name": "552:Vertebra T5",
+     "nodes": [
+      "vertebra_T5"
+     ]
+    },
+    {
+     "id": 214,
+     "name": "552:Vertebra T4",
+     "nodes": [
+      "vertebra_T4"
+     ]
+    },
+    {
+     "id": 215,
+     "name": "552:Vertebra T3",
+     "nodes": [
+      "vertebra_T3"
+     ]
+    },
+    {
+     "id": 216,
+     "name": "552:Vertebra T2",
+     "nodes": [
+      "vertebra_T2"
+     ]
+    },
+    {
+     "id": 217,
+     "name": "552:Vertebra T1",
+     "nodes": [
+      "vertebra_T1"
+     ]
+    },
+    {
+     "id": 218,
+     "name": "552:Vertebra C7",
+     "nodes": [
+      "vertebra_C7"
+     ]
+    },
+    {
+     "id": 219,
+     "name": "552:Vertebra C6",
+     "nodes": [
+      "vertebra_C6"
+     ]
+    },
+    {
+     "id": 220,
+     "name": "552:Vertebra C5",
+     "nodes": [
+      "vertebra_C5"
+     ]
+    },
+    {
+     "id": 221,
+     "name": "552:Vertebra C4",
+     "nodes": [
+      "vertebra_C4"
+     ]
+    },
+    {
+     "id": 222,
+     "name": "552:Vertebra C3",
+     "nodes": [
+      "vertebra_C3"
+     ]
+    },
+    {
+     "id": 223,
+     "name": "552:Vertebra C2",
+     "nodes": [
+      "vertebra_C2"
+     ]
+    },
+    {
+     "id": 224,
+     "name": "552:Vertebra C1",
+     "nodes": [
+      "vertebra_C1"
+     ]
+    },
+    {
+     "id": 301,
+     "name": "553:Esophagus",
+     "nodes": [
+      "esophagus"
+     ]
+    },
+    {
+     "id": 302,
+     "name": "553:Trachea",
+     "nodes": [
+      "trachea"
+     ]
+    },
+    {
+     "id": 303,
+     "name": "553:Myocardium",
+     "nodes": [
+      "heart_myocardium"
+     ]
+    },
+    {
+     "id": 304,
+     "name": "553:Heart atrium L",
+     "nodes": [
+      "heart_atrium_left"
+     ]
+    },
+    {
+     "id": 305,
+     "name": "553:Heart ventricle L",
+     "nodes": [
+      "heart_ventricle_left"
+     ]
+    },
+    {
+     "id": 306,
+     "name": "553:Heart atrium R",
+     "nodes": [
+      "heart_atrium_right"
+     ]
+    },
+    {
+     "id": 307,
+     "name": "553:Heart ventricle R",
+     "nodes": [
+      "heart_ventricle_right"
+     ]
+    },
+    {
+     "id": 308,
+     "name": "553:Pulmonary artery",
+     "nodes": [
+      "pulmonary_artery"
+     ]
+    },
+    {
+     "id": 309,
+     "name": "553:Brain",
+     "nodes": [
+      "brain"
+     ]
+    },
+    {
+     "id": 310,
+     "name": "553:Common iliac artery L",
+     "nodes": [
+      "iliac_artery_left"
+     ]
+    },
+    {
+     "id": 311,
+     "name": "553:Common iliac artery R",
+     "nodes": [
+      "iliac_artery_right"
+     ]
+    },
+    {
+     "id": 312,
+     "name": "553:Common iliac vein L",
+     "nodes": [
+      "iliac_vena_left"
+     ]
+    },
+    {
+     "id": 313,
+     "name": "553:Common iliac vein R",
+     "nodes": [
+      "iliac_vena_right"
+     ]
+    },
+    {
+     "id": 314,
+     "name": "553:Small intestine",
+     "nodes": [
+      "small_bowel"
+     ]
+    },
+    {
+     "id": 315,
+     "name": "553:Duodenum",
+     "nodes": [
+      "duodenum"
+     ]
+    },
+    {
+     "id": 316,
+     "name": "553:Colon",
+     "nodes": [
+      "colon"
+     ]
+    },
+    {
+     "id": 317,
+     "name": "553:Urinary bladder",
+     "nodes": [
+      "urinary_bladder"
+     ]
+    },
+    {
+     "id": 318,
+     "name": "553:Face",
+     "nodes": [
+      "face"
+     ]
+    },
+    {
+     "id": 401,
+     "name": "554:Humerus L",
+     "nodes": [
+      "humerus_left"
+     ]
+    },
+    {
+     "id": 402,
+     "name": "554:Humerus R",
+     "nodes": [
+      "humerus_right"
+     ]
+    },
+    {
+     "id": 403,
+     "name": "554:Scapula L",
+     "nodes": [
+      "scapula_left"
+     ]
+    },
+    {
+     "id": 404,
+     "name": "554:Scapula R",
+     "nodes": [
+      "scapula_right"
+     ]
+    },
+    {
+     "id": 405,
+     "name": "554:Clavicle L",
+     "nodes": [
+      "clavicula_left"
+     ]
+    },
+    {
+     "id": 406,
+     "name": "554:Clavicle R",
+     "nodes": [
+      "clavicula_right"
+     ]
+    },
+    {
+     "id": 407,
+     "name": "554:Femur L",
+     "nodes": [
+      "femur_left"
+     ]
+    },
+    {
+     "id": 408,
+     "name": "554:Femur R",
+     "nodes": [
+      "femur_right"
+     ]
+    },
+    {
+     "id": 409,
+     "name": "554:Hip L",
+     "nodes": [
+      "hip_left"
+     ]
+    },
+    {
+     "id": 410,
+     "name": "554:Hip R",
+     "nodes": [
+      "hip_right"
+     ]
+    },
+    {
+     "id": 411,
+     "name": "554:Sacrum",
+     "nodes": [
+      "sacrum_complex"
+     ]
+    },
+    {
+     "id": 412,
+     "name": "554:Gluteus maximus muscle L",
+     "nodes": [
+      "gluteus_maximus_left"
+     ]
+    },
+    {
+     "id": 413,
+     "name": "554:Gluteus maximus muscle R",
+     "nodes": [
+      "gluteus_maximus_right"
+     ]
+    },
+    {
+     "id": 414,
+     "name": "554:Gluteus medius muscle L",
+     "nodes": [
+      "gluteus_medius_left"
+     ]
+    },
+    {
+     "id": 415,
+     "name": "554:Gluteus medius muscle R",
+     "nodes": [
+      "gluteus_medius_right"
+     ]
+    },
+    {
+     "id": 416,
+     "name": "554:Gluteus minimus muscle L",
+     "nodes": [
+      "gluteus_minimus_left"
+     ]
+    },
+    {
+     "id": 417,
+     "name": "554:Gluteus minimus muscle R",
+     "nodes": [
+      "gluteus_minimus_right"
+     ]
+    },
+    {
+     "id": 418,
+     "name": "554:Deep muscle of back L",
+     "nodes": [
+      "autochthon_left"
+     ]
+    },
+    {
+     "id": 419,
+     "name": "554:Deep muscle of back R",
+     "nodes": [
+      "autochthon_right"
+     ]
+    },
+    {
+     "id": 420,
+     "name": "554:Iliopsoas muscle L",
+     "nodes": [
+      "iliopsoas_left"
+     ]
+    },
+    {
+     "id": 421,
+     "name": "554:Iliopsoas muscle R",
+     "nodes": [
+      "iliopsoas_right"
+     ]
+    },
+    {
+     "id": 501,
+     "name": "555:Rib-1 L",
+     "nodes": [
+      "rib_left_1"
+     ]
+    },
+    {
+     "id": 502,
+     "name": "555:Rib-2 L",
+     "nodes": [
+      "rib_left_2"
+     ]
+    },
+    {
+     "id": 503,
+     "name": "555:Rib-3 L",
+     "nodes": [
+      "rib_left_3"
+     ]
+    },
+    {
+     "id": 504,
+     "name": "555:Rib-4 L",
+     "nodes": [
+      "rib_left_4"
+     ]
+    },
+    {
+     "id": 505,
+     "name": "555:Rib-5 L",
+     "nodes": [
+      "rib_left_5"
+     ]
+    },
+    {
+     "id": 506,
+     "name": "555:Rib-6 L",
+     "nodes": [
+      "rib_left_6"
+     ]
+    },
+    {
+     "id": 507,
+     "name": "555:Rib-7 L",
+     "nodes": [
+      "rib_left_7"
+     ]
+    },
+    {
+     "id": 508,
+     "name": "555:Rib-8 L",
+     "nodes": [
+      "rib_left_8"
+     ]
+    },
+    {
+     "id": 509,
+     "name": "555:Rib-9 L",
+     "nodes": [
+      "rib_left_9"
+     ]
+    },
+    {
+     "id": 510,
+     "name": "555:Rib-10 L",
+     "nodes": [
+      "rib_left_10"
+     ]
+    },
+    {
+     "id": 511,
+     "name": "555:Rib-11 L",
+     "nodes": [
+      "rib_left_11"
+     ]
+    },
+    {
+     "id": 512,
+     "name": "555:Rib-12 L",
+     "nodes": [
+      "rib_left_12"
+     ]
+    },
+    {
+     "id": 513,
+     "name": "555:Rib-1 R",
+     "nodes": [
+      "rib_right_1"
+     ]
+    },
+    {
+     "id": 514,
+     "name": "555:Rib-2 R",
+     "nodes": [
+      "rib_right_2"
+     ]
+    },
+    {
+     "id": 515,
+     "name": "555:Rib-3 R",
+     "nodes": [
+      "rib_right_3"
+     ]
+    },
+    {
+     "id": 516,
+     "name": "555:Rib-4 R",
+     "nodes": [
+      "rib_right_4"
+     ]
+    },
+    {
+     "id": 517,
+     "name": "555:Rib-5 R",
+     "nodes": [
+      "rib_right_5"
+     ]
+    },
+    {
+     "id": 518,
+     "name": "555:Rib-6 R",
+     "nodes": [
+      "rib_right_6"
+     ]
+    },
+    {
+     "id": 519,
+     "name": "555:Rib-7 R",
+     "nodes": [
+      "rib_right_7"
+     ]
+    },
+    {
+     "id": 520,
+     "name": "555:Rib-8 R",
+     "nodes": [
+      "rib_right_8"
+     ]
+    },
+    {
+     "id": 521,
+     "name": "555:Rib-9 R",
+     "nodes": [
+      "rib_right_9"
+     ]
+    },
+    {
+     "id": 522,
+     "name": "555:Rib-10 R",
+     "nodes": [
+      "rib_right_10"
+     ]
+    },
+    {
+     "id": 523,
+     "name": "555:Rib-11 R",
+     "nodes": [
+      "rib_right_11"
+     ]
+    },
+    {
+     "id": 524,
+     "name": "555:Rib-12 R",
+     "nodes": [
+      "rib_right_12"
+     ]
+    },
+    {
+     "id": 603,
+     "name": "556:Heart",
+     "nodes": [
+      "heart"
+     ]
+    },
+    {
+     "id": 606,
+     "name": "556:Rectum",
+     "nodes": [
+      "rectum"
+     ]
+    },
+    {
+     "id": 607,
+     "name": "556:Prostate",
+     "nodes": [
+      "prostate_uterus"
+     ]
+    },
+    {
+     "id": 611,
+     "name": "556:Sternum",
+     "nodes": [
+      "sternum"
+     ]
+    },
+    {
+     "id": 820,
+     "name": "558:Thyroid",
+     "nodes": [
+      "thyroid_gland"
+     ]
+    },
+    {
+     "id": 910,
+     "name": "559:Spinal cord",
+     "nodes": [
+      "spinal_cord"
+     ]
+    }
+   ],
+   "id_scheme": "(part-550)*100+index（9 個 part 檔合成單一體積）",
+   "verified": true,
+   "lesion_organs": [],
+   "provenance": "pseudo",
+   "unmapped_native_count": 57,
+   "unmapped_native": [
+    "556:1:Spinal canal",
+    "556:2:Larynx",
+    "556:4:Bowel space",
+    "556:5:Sigmoid colon",
+    "556:8:Seminal vesicle",
+    "556:9:Mammary gland L",
+    "556:10:Mammary gland R",
+    "556:12:Psoas major muscle R",
+    "556:13:Psoas major muscle L",
+    "556:14:Rectus abdominis muscle R",
+    "556:15:Rectus abdominis muscle L",
+    "557:1:White matter",
+    "557:2:Gray matter",
+    "557:3:Cerebrospinal fluid",
+    "557:4:Scalp",
+    "557:5:Eyeballs",
+    "557:6:Compact bone",
+    "557:7:Spongy bone",
+    "557:8:Vascular structure of head",
+    "557:9:Rectus eye muscle structure",
+    "558:1:Carotid artery L",
+    "558:2:Carotid artery R",
+    "558:3:Arytenoid cartilage",
+    "558:4:Mandible",
+    "558:5:Brain stem",
+    "558:6:Buccal mucosa",
+    "558:7:Oral cavity",
+    "558:8:Cochlea L",
+    "558:9:Cochlea R",
+    "558:10:Cricopharyngeus",
+    "558:11:Cervical esophagus",
+    "558:12:Anterior eyeball segment L",
+    "558:13:Anterior eyeball segment R",
+    "558:14:Posterior eyeball segment L",
+    "558:15:Posterior eyeball segment R",
+    "558:16:Lacrimal gland L",
+    "558:17:Lacrimal gland R",
+    "558:18:Submandibular gland L",
+    "558:19:Submandibular gland R",
+    "558:21:Glottis",
+    "558:22:Supraglottis",
+    "558:23:Lip",
+    "558:24:Optic chiasm",
+    "558:25:Optic nerve L",
+    "558:26:Optic nerve R",
+    "558:27:Parotid gland L",
+    "558:28:Parotid gland R",
+    "558:29:Pituitary gland",
+    "559:1:Subcutaneous tissue",
+    "559:2:Muscle",
+    "559:3:Abdominopelvic cavity",
+    "559:4:Thoracic cavity",
+    "559:5:Bone structure",
+    "559:6:Gland structure",
+    "559:7:Pericardium",
+    "559:8:Breast implant",
+    "559:9:Mediastinum"
+   ],
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 0.3,
+    "note": "偽標註（模型+self-training）；頭頸/組織結構類（557/558/559 大部分、Sigmoid colon、Psoas、Carotid）不映射"
+   },
+   "notes": "labelmap 取自 CADS_meta/labelmap_cads.md；Sacrum 映射到 sacrum_complex（是否含 S1 不明）"
+  },
+  "merlinplus_organs44": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "adrenal_gland_left",
+     "nodes": [
+      "adrenal_gland_left"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "adrenal_gland_right",
+     "nodes": [
+      "adrenal_gland_right"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "aorta",
+     "nodes": [
+      "aorta"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "bladder",
+     "nodes": [
+      "urinary_bladder"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "celiac_trunk",
+     "nodes": [
+      "celiac_trunk"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "colon",
+     "nodes": [
+      "colon"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "common_bile_duct",
+     "nodes": [
+      "common_bile_duct"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "duodenum",
+     "nodes": [
+      "duodenum"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "esophagus",
+     "nodes": [
+      "esophagus"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "femur_left",
+     "nodes": [
+      "femur_left"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "femur_right",
+     "nodes": [
+      "femur_right"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "gall_bladder",
+     "nodes": [
+      "gallbladder"
+     ]
+    },
+    {
+     "id": 14,
+     "name": "hepatic_vessel",
+     "nodes": [
+      "hepatic_vessel"
+     ]
+    },
+    {
+     "id": 16,
+     "name": "kidney_left",
+     "nodes": [
+      "kidney_left"
+     ]
+    },
+    {
+     "id": 17,
+     "name": "kidney_lesion",
+     "nodes": [
+      "kidney_tumor",
+      "kidney_cyst"
+     ]
+    },
+    {
+     "id": 18,
+     "name": "kidney_right",
+     "nodes": [
+      "kidney_right"
+     ]
+    },
+    {
+     "id": 19,
+     "name": "liver",
+     "nodes": [
+      "liver_parenchyma"
+     ]
+    },
+    {
+     "id": 20,
+     "name": "liver_lesion",
+     "nodes": [
+      "liver_tumor"
+     ]
+    },
+    {
+     "id": 21,
+     "name": "liver_segment_1",
+     "nodes": [
+      "liver_segment_1"
+     ]
+    },
+    {
+     "id": 22,
+     "name": "liver_segment_2",
+     "nodes": [
+      "liver_segment_2"
+     ]
+    },
+    {
+     "id": 23,
+     "name": "liver_segment_3",
+     "nodes": [
+      "liver_segment_3"
+     ]
+    },
+    {
+     "id": 24,
+     "name": "liver_segment_4",
+     "nodes": [
+      "liver_segment_4"
+     ]
+    },
+    {
+     "id": 25,
+     "name": "liver_segment_5",
+     "nodes": [
+      "liver_segment_5"
+     ]
+    },
+    {
+     "id": 26,
+     "name": "liver_segment_6",
+     "nodes": [
+      "liver_segment_6"
+     ]
+    },
+    {
+     "id": 27,
+     "name": "liver_segment_7",
+     "nodes": [
+      "liver_segment_7"
+     ]
+    },
+    {
+     "id": 28,
+     "name": "liver_segment_8",
+     "nodes": [
+      "liver_segment_8"
+     ]
+    },
+    {
+     "id": 29,
+     "name": "lung_left",
+     "nodes": [
+      "lung_left"
+     ]
+    },
+    {
+     "id": 30,
+     "name": "lung_right",
+     "nodes": [
+      "lung_right"
+     ]
+    },
+    {
+     "id": 31,
+     "name": "pancreas",
+     "nodes": [
+      "pancreas_parenchyma"
+     ]
+    },
+    {
+     "id": 32,
+     "name": "pancreas_body",
+     "nodes": [
+      "pancreas_body"
+     ]
+    },
+    {
+     "id": 33,
+     "name": "pancreas_head",
+     "nodes": [
+      "pancreas_head"
+     ]
+    },
+    {
+     "id": 34,
+     "name": "pancreas_tail",
+     "nodes": [
+      "pancreas_tail"
+     ]
+    },
+    {
+     "id": 35,
+     "name": "pancreatic_lesion",
+     "nodes": [
+      "pancreas_tumor"
+     ]
+    },
+    {
+     "id": 36,
+     "name": "portal_vein_and_splenic_vein",
+     "nodes": [
+      "portal_vein_and_splenic_vein"
+     ]
+    },
+    {
+     "id": 37,
+     "name": "postcava",
+     "nodes": [
+      "inferior_vena_cava"
+     ]
+    },
+    {
+     "id": 38,
+     "name": "prostate",
+     "nodes": [
+      "prostate_uterus"
+     ]
+    },
+    {
+     "id": 39,
+     "name": "rectum",
+     "nodes": [
+      "rectum"
+     ]
+    },
+    {
+     "id": 40,
+     "name": "spleen",
+     "nodes": [
+      "spleen"
+     ]
+    },
+    {
+     "id": 41,
+     "name": "stomach",
+     "nodes": [
+      "stomach"
+     ]
+    },
+    {
+     "id": 42,
+     "name": "superior_mesenteric_artery",
+     "nodes": [
+      "superior_mesenteric_artery"
+     ]
+    }
+   ],
+   "id_scheme": "per_class_nii.gz(binary,overlapping)->compose_binary_masks（名稱順序給 id）",
+   "verified": true,
+   "lesion_organs": [
+    "liver",
+    "kidney",
+    "pancreas"
+   ],
+   "provenance": "pseudo",
+   "compose_priority": [
+    "liver",
+    "pancreas",
+    "kidney_left",
+    "kidney_right",
+    "lung_left",
+    "lung_right",
+    "liver_lesion",
+    "kidney_lesion",
+    "pancreatic_lesion"
+   ],
+   "compose_skip_tier1": [
+    "liver_segment_1",
+    "liver_segment_2",
+    "liver_segment_3",
+    "liver_segment_4",
+    "liver_segment_5",
+    "liver_segment_6",
+    "liver_segment_7",
+    "liver_segment_8",
+    "pancreas_head",
+    "pancreas_body",
+    "pancreas_tail"
+   ],
+   "unmapped_native": [
+    "celiac_aa（語意不明）",
+    "intestine（小腸？範圍不明）",
+    "veins（泛稱）",
+    "cbd_stent",
+    "pancreatic_duct",
+    "renal_vein_left",
+    "renal_vein_right"
+   ],
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 0.3,
+    "note": "Merlin Plus 器官偽標註（CC BY-NC-ND）；與 AbdomenAtlas 同名類別（實檔列出 2 例）；mask 為 LAI，必須以 affine 重排並用 verify_alignment 驗證；235 個 test_locked 腫瘤對應 CT 不可用"
+   },
+   "notes": "名稱取自 MerlinPlus_part001 前 130 個 member；AbdomenAtlas 型 per-class binary；只列出的名稱被映射，其餘 member（後半未列出）待補"
+  },
+  "merlinplus_tumor": {
+   "labels": [],
+   "id_scheme": "pending",
+   "verified": false,
+   "status": "pending_names",
+   "lesion_organs": [],
+   "provenance": "unknown",
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 0.7,
+    "test_locked_excluded": true
+   },
+   "notes": "Merlin Plus 腫瘤 mask 1,199 個（886 例）*_lesion.nii.gz；235 個 test_locked 對應 CT 不可用；CC BY-NC-ND"
+  },
+  "cancerverse": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "adrenal_gland_lesion",
+     "nodes": [
+      "adrenal_lesion"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "bladder_lesion",
+     "nodes": [
+      "bladder_lesion"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "colon_lesion",
+     "nodes": [
+      "colon_tumor"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "duodenum_lesion",
+     "nodes": [
+      "duodenum_lesion"
+     ]
+    },
+    {
+     "id": 5,
+     "name": "esophagus_lesion",
+     "nodes": [
+      "esophagus_lesion"
+     ]
+    },
+    {
+     "id": 6,
+     "name": "gallbladder_lesion",
+     "nodes": [
+      "gallbladder_lesion"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "kidney_lesion",
+     "nodes": [
+      "kidney_tumor",
+      "kidney_cyst"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "liver_lesion",
+     "nodes": [
+      "liver_tumor"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "pancreatic_lesion",
+     "nodes": [
+      "pancreas_tumor"
+     ]
+    },
+    {
+     "id": 10,
+     "name": "prostate_lesion",
+     "nodes": [
+      "prostate_lesion"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "spleen_lesion",
+     "nodes": [
+      "spleen_lesion"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "stomach_lesion",
+     "nodes": [
+      "stomach_lesion"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "uterus_lesion",
+     "nodes": [
+      "uterus_lesion"
+     ]
+    }
+   ],
+   "id_scheme": "per_lesion_file(0/1)->compose in listed order",
+   "verified": true,
+   "lesion_organs": [
+    "adrenal_gland",
+    "urinary_bladder",
+    "colon",
+    "duodenum",
+    "esophagus",
+    "gallbladder",
+    "kidney",
+    "liver",
+    "pancreas",
+    "prostate_uterus",
+    "spleen",
+    "stomach"
+   ],
+   "provenance": "human",
+   "compose_priority": [
+    "adrenal_gland_lesion",
+    "bladder_lesion",
+    "colon_lesion",
+    "duodenum_lesion",
+    "esophagus_lesion",
+    "gallbladder_lesion",
+    "kidney_lesion",
+    "liver_lesion",
+    "pancreatic_lesion",
+    "prostate_lesion",
+    "spleen_lesion",
+    "stomach_lesion",
+    "uterus_lesion"
+   ],
+   "policy": {
+    "train": true,
+    "eval": true,
+    "weight": 1.0,
+    "bg_weight": 0.5,
+    "note": "CC BY-NC-ND；只標腫瘤（無器官），其餘器官由別的資料集供給；至少 618 例軸向置換（影像與標註同步，走 affine）"
+   },
+   "notes": "13 個 *_lesion.nii.gz，實檔列出；多數為全 0 空檔（該例無此病灶），LAI 軸向"
+  },
+  "pants": {
+   "labels": [
+    {
+     "id": 1,
+     "name": "adrenal_gland_left",
+     "nodes": [
+      "adrenal_gland_left"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "adrenal_gland_right",
+     "nodes": [
+      "adrenal_gland_right"
+     ]
+    },
+    {
+     "id": 3,
+     "name": "aorta",
+     "nodes": [
+      "aorta"
+     ]
+    },
+    {
+     "id": 4,
+     "name": "bladder",
+     "nodes": [
+      "urinary_bladder"
+     ]
+    },
+    {
+     "id": 7,
+     "name": "colon",
+     "nodes": [
+      "colon"
+     ]
+    },
+    {
+     "id": 8,
+     "name": "common_bile_duct",
+     "nodes": [
+      "common_bile_duct"
+     ]
+    },
+    {
+     "id": 9,
+     "name": "duodenum",
+     "nodes": [
+      "duodenum"
+     ]
+    },
+    {
+     "id": 11,
+     "name": "femur_left",
+     "nodes": [
+      "femur_left"
+     ]
+    },
+    {
+     "id": 12,
+     "name": "femur_right",
+     "nodes": [
+      "femur_right"
+     ]
+    },
+    {
+     "id": 13,
+     "name": "gall_bladder",
+     "nodes": [
+      "gallbladder"
+     ]
+    },
+    {
+     "id": 16,
+     "name": "kidney_left",
+     "nodes": [
+      "kidney_left"
+     ]
+    },
+    {
+     "id": 18,
+     "name": "kidney_right",
+     "nodes": [
+      "kidney_right"
+     ]
+    },
+    {
+     "id": 19,
+     "name": "liver",
+     "nodes": [
+      "liver_parenchyma"
+     ]
+    },
+    {
+     "id": 29,
+     "name": "lung_left",
+     "nodes": [
+      "lung_left"
+     ]
+    },
+    {
+     "id": 30,
+     "name": "lung_right",
+     "nodes": [
+      "lung_right"
+     ]
+    },
+    {
+     "id": 31,
+     "name": "pancreas",
+     "nodes": [
+      "pancreas_parenchyma"
+     ]
+    },
+    {
+     "id": 32,
+     "name": "pancreas_body",
+     "nodes": [
+      "pancreas_body"
+     ]
+    },
+    {
+     "id": 33,
+     "name": "pancreas_head",
+     "nodes": [
+      "pancreas_head"
+     ]
+    },
+    {
+     "id": 34,
+     "name": "pancreas_tail",
+     "nodes": [
+      "pancreas_tail"
+     ]
+    },
+    {
+     "id": 35,
+     "name": "pancreatic_lesion",
+     "nodes": [
+      "pancreas_tumor"
+     ]
+    },
+    {
+     "id": 37,
+     "name": "postcava",
+     "nodes": [
+      "inferior_vena_cava"
+     ]
+    },
+    {
+     "id": 38,
+     "name": "prostate",
+     "nodes": [
+      "prostate_uterus"
+     ]
+    },
+    {
+     "id": 40,
+     "name": "spleen",
+     "nodes": [
+      "spleen"
+     ]
+    },
+    {
+     "id": 41,
+     "name": "stomach",
+     "nodes": [
+      "stomach"
+     ]
+    },
+    {
+     "id": 42,
+     "name": "superior_mesenteric_artery",
+     "nodes": [
+      "superior_mesenteric_artery"
+     ]
+    },
+    {
+     "id": 26,
+     "name": "celiac_artery",
+     "nodes": [
+      "celiac_trunk"
+     ]
+    }
+   ],
+   "id_scheme": "per_class_nii.gz(binary,overlapping)->compose_binary_masks（名稱順序給 id）",
+   "verified": true,
+   "lesion_organs": [
+    "pancreas"
+   ],
+   "provenance": "mixed",
+   "compose_priority": [
+    "liver",
+    "pancreas",
+    "kidney_left",
+    "kidney_right",
+    "lung_left",
+    "lung_right",
+    "pancreatic_lesion"
+   ],
+   "compose_skip_tier1": [
+    "pancreas_head",
+    "pancreas_body",
+    "pancreas_tail"
+   ],
+   "unmapped_native": [
+    "pancreatic_duct",
+    "veins",
+    "（kidney/liver lesion 檔名尚未在實檔確認）"
+   ],
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 0.7,
+    "note": "PanTS CC BY-NC-ND；early-access 僅 taipei1 內部使用，不得轉傳"
+   },
+   "notes": "per-class 檔名由實檔（PanTSMini_Label tar 前 2 例）列出；另有 combined_labels.nii.gz（id 與檔名順序不完全對應，不採用）；axcodes 混合 IPL/LPS"
+  },
+  "radgenome": {
+   "labels": [],
+   "id_scheme": "pending",
+   "verified": false,
+   "status": "pending_names",
+   "lesion_organs": [],
+   "provenance": "pseudo",
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 0.3
+   },
+   "notes": "197 區域 mask 對 CT-RATE 薄切格點；header 為占位值（1x1x1、單位矩陣）；偽標註"
+  },
+  "ctrate_rexg": {
+   "labels": [],
+   "id_scheme": "pending",
+   "verified": false,
+   "status": "pending_names",
+   "lesion_organs": [],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 1.0
+   },
+   "notes": "ReXGroundingCT 人工 finding mask（F,H,W,D 多通道，F 對應 finding 文字）；需翻 X、Y；面內 2x2 binning 與 z 合併；隱藏 test 401 筆 test_locked"
+  },
+  "han_seg": {
+   "labels": [],
+   "id_scheme": "pending",
+   "verified": false,
+   "status": "pending_names",
+   "lesion_organs": [],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 1.0
+   },
+   "notes": "頭頸 OAR（最多 30 個；CC BY-ND 待核）；不在腹/胸 canonical 範圍，先登記"
+  },
+  "lndb": {
+   "labels": [],
+   "id_scheme": "pending",
+   "verified": false,
+   "status": "pending_names",
+   "lesion_organs": [],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 1.0
+   },
+   "notes": "結節 mask／質心（1–3 位醫師）；需轉為統一 lung_nodule mask"
+  },
+  "uls23": {
+   "labels": [],
+   "id_scheme": "pending",
+   "verified": false,
+   "status": "pending_names",
+   "lesion_organs": [],
+   "provenance": "mixed",
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 0.5
+   },
+   "notes": "通用病灶 VOI（全標＋弱標）；二元病灶 -> lesion_any，且僅 VOI 內有效"
+  },
+  "seg_cq500": {
+   "labels": [],
+   "id_scheme": "pending",
+   "verified": false,
+   "status": "pending_names",
+   "lesion_organs": [],
+   "provenance": "human",
+   "policy": {
+    "train": true,
+    "eval": false,
+    "weight": 1.0
+   },
+   "notes": "顱內出血 3D mask；canonical 尚無頭部類別，先登記"
+  }
+ }
+}

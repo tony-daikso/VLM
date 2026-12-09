@@ -1,0 +1,2406 @@
+{
+ "max_tier_default": 1,
+ "n_nodes": 182,
+ "n_leaves_tier1": 141,
+ "n_leaves_tier2": 157,
+ "nodes": [
+  {
+   "name": "spleen",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "gallbladder",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "stomach",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "esophagus",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "trachea",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "thyroid_gland",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "small_bowel",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "duodenum",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "urinary_bladder",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "prostate_uterus",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "common_bile_duct",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "colorectum",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "colon",
+   "parent": "colorectum",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "rectum",
+   "parent": "colorectum",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "kidney",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "kidney_left",
+   "parent": "kidney",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "kidney_right",
+   "parent": "kidney",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "kidney_tumor",
+   "parent": "kidney",
+   "tier": 1,
+   "cat": "lesion",
+   "host": "kidney"
+  },
+  {
+   "name": "kidney_cyst",
+   "parent": "kidney",
+   "tier": 1,
+   "cat": "lesion",
+   "host": "kidney"
+  },
+  {
+   "name": "kidney_cyst_left",
+   "parent": "kidney_cyst",
+   "tier": 1,
+   "cat": "lesion",
+   "host": "kidney"
+  },
+  {
+   "name": "kidney_cyst_right",
+   "parent": "kidney_cyst",
+   "tier": 1,
+   "cat": "lesion",
+   "host": "kidney"
+  },
+  {
+   "name": "adrenal_gland",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "adrenal_gland_left",
+   "parent": "adrenal_gland",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "adrenal_gland_right",
+   "parent": "adrenal_gland",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "liver",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "liver_parenchyma",
+   "parent": "liver",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "liver_segment_1",
+   "parent": "liver_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "liver_segment_2",
+   "parent": "liver_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "liver_segment_3",
+   "parent": "liver_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "liver_segment_4",
+   "parent": "liver_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "liver_segment_5",
+   "parent": "liver_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "liver_segment_6",
+   "parent": "liver_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "liver_segment_7",
+   "parent": "liver_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "liver_segment_8",
+   "parent": "liver_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "liver_tumor",
+   "parent": "liver",
+   "tier": 1,
+   "cat": "lesion",
+   "host": "liver"
+  },
+  {
+   "name": "pancreas",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "pancreas_parenchyma",
+   "parent": "pancreas",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "pancreas_head",
+   "parent": "pancreas_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "pancreas_body",
+   "parent": "pancreas_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "pancreas_tail",
+   "parent": "pancreas_parenchyma",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "pancreas_tumor",
+   "parent": "pancreas",
+   "tier": 1,
+   "cat": "lesion",
+   "host": "pancreas"
+  },
+  {
+   "name": "lung",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "lung_left",
+   "parent": "lung",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "lung_right",
+   "parent": "lung",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "lung_upper_lobe_left",
+   "parent": "lung_left",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "lung_lower_lobe_left",
+   "parent": "lung_left",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "lung_upper_lobe_right",
+   "parent": "lung_right",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "lung_middle_lobe_right",
+   "parent": "lung_right",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "lung_lower_lobe_right",
+   "parent": "lung_right",
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "lung_nodule",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "lung"
+  },
+  {
+   "name": "lung_tumor",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "lung"
+  },
+  {
+   "name": "colon_tumor",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "colon"
+  },
+  {
+   "name": "heart",
+   "parent": null,
+   "tier": 1,
+   "cat": "organ"
+  },
+  {
+   "name": "heart_myocardium",
+   "parent": "heart",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "heart_atrium_left",
+   "parent": "heart",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "heart_ventricle_left",
+   "parent": "heart",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "heart_atrium_right",
+   "parent": "heart",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "heart_ventricle_right",
+   "parent": "heart",
+   "tier": 2,
+   "cat": "organ"
+  },
+  {
+   "name": "aorta",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "inferior_vena_cava",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "superior_vena_cava",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "portal_vein_and_splenic_vein",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "pulmonary_vein",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "pulmonary_artery",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "brachiocephalic_trunk",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "celiac_trunk",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "superior_mesenteric_artery",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "atrial_appendage_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "hepatic_vessel",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel",
+   "host": "liver"
+  },
+  {
+   "name": "subclavian_artery",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "subclavian_artery_left",
+   "parent": "subclavian_artery",
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "subclavian_artery_right",
+   "parent": "subclavian_artery",
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "common_carotid_artery",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "common_carotid_artery_left",
+   "parent": "common_carotid_artery",
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "common_carotid_artery_right",
+   "parent": "common_carotid_artery",
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "brachiocephalic_vein",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "brachiocephalic_vein_left",
+   "parent": "brachiocephalic_vein",
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "brachiocephalic_vein_right",
+   "parent": "brachiocephalic_vein",
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "iliac_artery",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "iliac_artery_left",
+   "parent": "iliac_artery",
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "iliac_artery_right",
+   "parent": "iliac_artery",
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "iliac_vena",
+   "parent": null,
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "iliac_vena_left",
+   "parent": "iliac_vena",
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "iliac_vena_right",
+   "parent": "iliac_vena",
+   "tier": 1,
+   "cat": "vessel"
+  },
+  {
+   "name": "vertebrae",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebrae_cervical",
+   "parent": "vertebrae",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_C1",
+   "parent": "vertebrae_cervical",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_C2",
+   "parent": "vertebrae_cervical",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_C3",
+   "parent": "vertebrae_cervical",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_C4",
+   "parent": "vertebrae_cervical",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_C5",
+   "parent": "vertebrae_cervical",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_C6",
+   "parent": "vertebrae_cervical",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_C7",
+   "parent": "vertebrae_cervical",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebrae_thoracic",
+   "parent": "vertebrae",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T1",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T2",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T3",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T4",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T5",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T6",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T7",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T8",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T9",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T10",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T11",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T12",
+   "parent": "vertebrae_thoracic",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebrae_lumbar",
+   "parent": "vertebrae",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_L1",
+   "parent": "vertebrae_lumbar",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_L2",
+   "parent": "vertebrae_lumbar",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_L3",
+   "parent": "vertebrae_lumbar",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_L4",
+   "parent": "vertebrae_lumbar",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_L5",
+   "parent": "vertebrae_lumbar",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "sacrum_complex",
+   "parent": "vertebrae",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_S1",
+   "parent": "sacrum_complex",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "sacrum",
+   "parent": "sacrum_complex",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_L6",
+   "parent": "vertebrae",
+   "tier": 2,
+   "cat": "bone"
+  },
+  {
+   "name": "vertebra_T13",
+   "parent": "vertebrae",
+   "tier": 2,
+   "cat": "bone"
+  },
+  {
+   "name": "coccyx",
+   "parent": "vertebrae",
+   "tier": 2,
+   "cat": "bone"
+  },
+  {
+   "name": "rib",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left",
+   "parent": "rib",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_1",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_2",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_3",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_4",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_5",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_6",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_7",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_8",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_9",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_10",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_11",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_left_12",
+   "parent": "rib_left",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right",
+   "parent": "rib",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_1",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_2",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_3",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_4",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_5",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_6",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_7",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_8",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_9",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_10",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_11",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_right_12",
+   "parent": "rib_right",
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "rib_fracture",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "rib"
+  },
+  {
+   "name": "sternum",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "costal_cartilages",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "skull",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "humerus_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "humerus_right",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "scapula_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "scapula_right",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "clavicula_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "clavicula_right",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "femur_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "femur_right",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "hip_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "hip_right",
+   "parent": null,
+   "tier": 1,
+   "cat": "bone"
+  },
+  {
+   "name": "brain",
+   "parent": null,
+   "tier": 1,
+   "cat": "cns"
+  },
+  {
+   "name": "spinal_cord",
+   "parent": null,
+   "tier": 1,
+   "cat": "cns"
+  },
+  {
+   "name": "face",
+   "parent": null,
+   "tier": 1,
+   "cat": "cns"
+  },
+  {
+   "name": "gluteus_maximus_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "muscle"
+  },
+  {
+   "name": "gluteus_maximus_right",
+   "parent": null,
+   "tier": 1,
+   "cat": "muscle"
+  },
+  {
+   "name": "gluteus_medius_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "muscle"
+  },
+  {
+   "name": "gluteus_medius_right",
+   "parent": null,
+   "tier": 1,
+   "cat": "muscle"
+  },
+  {
+   "name": "gluteus_minimus_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "muscle"
+  },
+  {
+   "name": "gluteus_minimus_right",
+   "parent": null,
+   "tier": 1,
+   "cat": "muscle"
+  },
+  {
+   "name": "autochthon_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "muscle"
+  },
+  {
+   "name": "autochthon_right",
+   "parent": null,
+   "tier": 1,
+   "cat": "muscle"
+  },
+  {
+   "name": "iliopsoas_left",
+   "parent": null,
+   "tier": 1,
+   "cat": "muscle"
+  },
+  {
+   "name": "iliopsoas_right",
+   "parent": null,
+   "tier": 1,
+   "cat": "muscle"
+  },
+  {
+   "name": "lesion_unspecified",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion"
+  },
+  {
+   "name": "adrenal_lesion",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "adrenal_gland"
+  },
+  {
+   "name": "bladder_lesion",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "urinary_bladder"
+  },
+  {
+   "name": "duodenum_lesion",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "duodenum"
+  },
+  {
+   "name": "esophagus_lesion",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "esophagus"
+  },
+  {
+   "name": "gallbladder_lesion",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "gallbladder"
+  },
+  {
+   "name": "prostate_lesion",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "prostate_uterus"
+  },
+  {
+   "name": "uterus_lesion",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "prostate_uterus"
+  },
+  {
+   "name": "spleen_lesion",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "spleen"
+  },
+  {
+   "name": "stomach_lesion",
+   "parent": null,
+   "tier": 1,
+   "cat": "lesion",
+   "host": "stomach"
+  }
+ ],
+ "leaf_order_tier1": [
+  "spleen",
+  "gallbladder",
+  "stomach",
+  "esophagus",
+  "trachea",
+  "thyroid_gland",
+  "small_bowel",
+  "duodenum",
+  "urinary_bladder",
+  "prostate_uterus",
+  "common_bile_duct",
+  "colon",
+  "rectum",
+  "kidney_left",
+  "kidney_right",
+  "kidney_tumor",
+  "kidney_cyst_left",
+  "kidney_cyst_right",
+  "adrenal_gland_left",
+  "adrenal_gland_right",
+  "liver_parenchyma",
+  "liver_tumor",
+  "pancreas_parenchyma",
+  "pancreas_tumor",
+  "lung_upper_lobe_left",
+  "lung_lower_lobe_left",
+  "lung_upper_lobe_right",
+  "lung_middle_lobe_right",
+  "lung_lower_lobe_right",
+  "lung_nodule",
+  "lung_tumor",
+  "colon_tumor",
+  "heart",
+  "aorta",
+  "inferior_vena_cava",
+  "superior_vena_cava",
+  "portal_vein_and_splenic_vein",
+  "pulmonary_vein",
+  "pulmonary_artery",
+  "brachiocephalic_trunk",
+  "celiac_trunk",
+  "superior_mesenteric_artery",
+  "atrial_appendage_left",
+  "hepatic_vessel",
+  "subclavian_artery_left",
+  "subclavian_artery_right",
+  "common_carotid_artery_left",
+  "common_carotid_artery_right",
+  "brachiocephalic_vein_left",
+  "brachiocephalic_vein_right",
+  "iliac_artery_left",
+  "iliac_artery_right",
+  "iliac_vena_left",
+  "iliac_vena_right",
+  "vertebra_C1",
+  "vertebra_C2",
+  "vertebra_C3",
+  "vertebra_C4",
+  "vertebra_C5",
+  "vertebra_C6",
+  "vertebra_C7",
+  "vertebra_T1",
+  "vertebra_T2",
+  "vertebra_T3",
+  "vertebra_T4",
+  "vertebra_T5",
+  "vertebra_T6",
+  "vertebra_T7",
+  "vertebra_T8",
+  "vertebra_T9",
+  "vertebra_T10",
+  "vertebra_T11",
+  "vertebra_T12",
+  "vertebra_L1",
+  "vertebra_L2",
+  "vertebra_L3",
+  "vertebra_L4",
+  "vertebra_L5",
+  "vertebra_S1",
+  "sacrum",
+  "rib_left_1",
+  "rib_left_2",
+  "rib_left_3",
+  "rib_left_4",
+  "rib_left_5",
+  "rib_left_6",
+  "rib_left_7",
+  "rib_left_8",
+  "rib_left_9",
+  "rib_left_10",
+  "rib_left_11",
+  "rib_left_12",
+  "rib_right_1",
+  "rib_right_2",
+  "rib_right_3",
+  "rib_right_4",
+  "rib_right_5",
+  "rib_right_6",
+  "rib_right_7",
+  "rib_right_8",
+  "rib_right_9",
+  "rib_right_10",
+  "rib_right_11",
+  "rib_right_12",
+  "rib_fracture",
+  "sternum",
+  "costal_cartilages",
+  "skull",
+  "humerus_left",
+  "humerus_right",
+  "scapula_left",
+  "scapula_right",
+  "clavicula_left",
+  "clavicula_right",
+  "femur_left",
+  "femur_right",
+  "hip_left",
+  "hip_right",
+  "brain",
+  "spinal_cord",
+  "face",
+  "gluteus_maximus_left",
+  "gluteus_maximus_right",
+  "gluteus_medius_left",
+  "gluteus_medius_right",
+  "gluteus_minimus_left",
+  "gluteus_minimus_right",
+  "autochthon_left",
+  "autochthon_right",
+  "iliopsoas_left",
+  "iliopsoas_right",
+  "lesion_unspecified",
+  "adrenal_lesion",
+  "bladder_lesion",
+  "duodenum_lesion",
+  "esophagus_lesion",
+  "gallbladder_lesion",
+  "prostate_lesion",
+  "uterus_lesion",
+  "spleen_lesion",
+  "stomach_lesion"
+ ],
+ "leaf_order_tier2": [
+  "spleen",
+  "gallbladder",
+  "stomach",
+  "esophagus",
+  "trachea",
+  "thyroid_gland",
+  "small_bowel",
+  "duodenum",
+  "urinary_bladder",
+  "prostate_uterus",
+  "common_bile_duct",
+  "colon",
+  "rectum",
+  "kidney_left",
+  "kidney_right",
+  "kidney_tumor",
+  "kidney_cyst_left",
+  "kidney_cyst_right",
+  "adrenal_gland_left",
+  "adrenal_gland_right",
+  "liver_segment_1",
+  "liver_segment_2",
+  "liver_segment_3",
+  "liver_segment_4",
+  "liver_segment_5",
+  "liver_segment_6",
+  "liver_segment_7",
+  "liver_segment_8",
+  "liver_tumor",
+  "pancreas_head",
+  "pancreas_body",
+  "pancreas_tail",
+  "pancreas_tumor",
+  "lung_upper_lobe_left",
+  "lung_lower_lobe_left",
+  "lung_upper_lobe_right",
+  "lung_middle_lobe_right",
+  "lung_lower_lobe_right",
+  "lung_nodule",
+  "lung_tumor",
+  "colon_tumor",
+  "heart_myocardium",
+  "heart_atrium_left",
+  "heart_ventricle_left",
+  "heart_atrium_right",
+  "heart_ventricle_right",
+  "aorta",
+  "inferior_vena_cava",
+  "superior_vena_cava",
+  "portal_vein_and_splenic_vein",
+  "pulmonary_vein",
+  "pulmonary_artery",
+  "brachiocephalic_trunk",
+  "celiac_trunk",
+  "superior_mesenteric_artery",
+  "atrial_appendage_left",
+  "hepatic_vessel",
+  "subclavian_artery_left",
+  "subclavian_artery_right",
+  "common_carotid_artery_left",
+  "common_carotid_artery_right",
+  "brachiocephalic_vein_left",
+  "brachiocephalic_vein_right",
+  "iliac_artery_left",
+  "iliac_artery_right",
+  "iliac_vena_left",
+  "iliac_vena_right",
+  "vertebra_C1",
+  "vertebra_C2",
+  "vertebra_C3",
+  "vertebra_C4",
+  "vertebra_C5",
+  "vertebra_C6",
+  "vertebra_C7",
+  "vertebra_T1",
+  "vertebra_T2",
+  "vertebra_T3",
+  "vertebra_T4",
+  "vertebra_T5",
+  "vertebra_T6",
+  "vertebra_T7",
+  "vertebra_T8",
+  "vertebra_T9",
+  "vertebra_T10",
+  "vertebra_T11",
+  "vertebra_T12",
+  "vertebra_L1",
+  "vertebra_L2",
+  "vertebra_L3",
+  "vertebra_L4",
+  "vertebra_L5",
+  "vertebra_S1",
+  "sacrum",
+  "vertebra_L6",
+  "vertebra_T13",
+  "coccyx",
+  "rib_left_1",
+  "rib_left_2",
+  "rib_left_3",
+  "rib_left_4",
+  "rib_left_5",
+  "rib_left_6",
+  "rib_left_7",
+  "rib_left_8",
+  "rib_left_9",
+  "rib_left_10",
+  "rib_left_11",
+  "rib_left_12",
+  "rib_right_1",
+  "rib_right_2",
+  "rib_right_3",
+  "rib_right_4",
+  "rib_right_5",
+  "rib_right_6",
+  "rib_right_7",
+  "rib_right_8",
+  "rib_right_9",
+  "rib_right_10",
+  "rib_right_11",
+  "rib_right_12",
+  "rib_fracture",
+  "sternum",
+  "costal_cartilages",
+  "skull",
+  "humerus_left",
+  "humerus_right",
+  "scapula_left",
+  "scapula_right",
+  "clavicula_left",
+  "clavicula_right",
+  "femur_left",
+  "femur_right",
+  "hip_left",
+  "hip_right",
+  "brain",
+  "spinal_cord",
+  "face",
+  "gluteus_maximus_left",
+  "gluteus_maximus_right",
+  "gluteus_medius_left",
+  "gluteus_medius_right",
+  "gluteus_minimus_left",
+  "gluteus_minimus_right",
+  "autochthon_left",
+  "autochthon_right",
+  "iliopsoas_left",
+  "iliopsoas_right",
+  "lesion_unspecified",
+  "adrenal_lesion",
+  "bladder_lesion",
+  "duodenum_lesion",
+  "esophagus_lesion",
+  "gallbladder_lesion",
+  "prostate_lesion",
+  "uterus_lesion",
+  "spleen_lesion",
+  "stomach_lesion"
+ ],
+ "coverage_tier2_direct": {
+  "spleen": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task09_spleen",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "gallbladder": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "stomach": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "esophagus": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44"
+  ],
+  "trachea": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "luna16_lungmask",
+   "cads"
+  ],
+  "thyroid_gland": [
+   "totalsegmentator_v2",
+   "cads"
+  ],
+  "small_bowel": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "duodenum": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "urinary_bladder": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "prostate_uterus": [
+   "totalsegmentator_v2",
+   "amos22",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "common_bile_duct": [
+   "abdomenatlas3",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "colon": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "rectum": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44"
+  ],
+  "kidney_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "kits",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "kidney_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "kits",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "kidney_tumor": [
+   "kits",
+   "pancancer_lesion",
+   "abdomenatlas3",
+   "merlinplus_organs44",
+   "cancerverse"
+  ],
+  "kidney_cyst_left": [
+   "totalsegmentator_v2",
+   "kits",
+   "pancancer_lesion",
+   "abdomenatlas3",
+   "merlinplus_organs44",
+   "cancerverse"
+  ],
+  "kidney_cyst_right": [
+   "totalsegmentator_v2",
+   "kits",
+   "pancancer_lesion",
+   "abdomenatlas3",
+   "merlinplus_organs44",
+   "cancerverse"
+  ],
+  "adrenal_gland_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "adrenal_gland_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "liver_segment_1": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task03_liver",
+   "chaos_ct",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "liver_segment_2": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task03_liver",
+   "chaos_ct",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "liver_segment_3": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task03_liver",
+   "chaos_ct",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "liver_segment_4": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task03_liver",
+   "chaos_ct",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "liver_segment_5": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task03_liver",
+   "chaos_ct",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "liver_segment_6": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task03_liver",
+   "chaos_ct",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "liver_segment_7": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task03_liver",
+   "chaos_ct",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "liver_segment_8": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task03_liver",
+   "chaos_ct",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "liver_tumor": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task03_liver",
+   "msd_task08_hepatic_vessel",
+   "chaos_ct",
+   "flare22_task2",
+   "pancancer_lesion",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "cancerverse"
+  ],
+  "pancreas_head": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task07_pancreas",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "pancreas_body": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task07_pancreas",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "pancreas_tail": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task07_pancreas",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "pancreas_tumor": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "msd_task07_pancreas",
+   "flare22_task2",
+   "pancancer_lesion",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "cancerverse",
+   "pants"
+  ],
+  "lung_upper_lobe_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "luna16_lungmask",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "lung_lower_lobe_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "luna16_lungmask",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "lung_upper_lobe_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "luna16_lungmask",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "lung_middle_lobe_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "luna16_lungmask",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "lung_lower_lobe_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "luna16_lungmask",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "lung_nodule": [
+   "pancancer_lesion"
+  ],
+  "lung_tumor": [
+   "msd_task06_lung",
+   "pancancer_lesion"
+  ],
+  "colon_tumor": [
+   "msd_task10_colon",
+   "pancancer_lesion",
+   "cancerverse"
+  ],
+  "heart_myocardium": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "heart_atrium_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "heart_ventricle_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "heart_atrium_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "heart_ventricle_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "aorta": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "inferior_vena_cava": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "amos22",
+   "flare22_task2",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "superior_vena_cava": [
+   "totalsegmentator_v2"
+  ],
+  "portal_vein_and_splenic_vein": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44"
+  ],
+  "pulmonary_vein": [
+   "totalsegmentator_v2"
+  ],
+  "pulmonary_artery": [
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "brachiocephalic_trunk": [
+   "totalsegmentator_v2"
+  ],
+  "celiac_trunk": [
+   "abdomenatlas3",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "superior_mesenteric_artery": [
+   "abdomenatlas3",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "atrial_appendage_left": [
+   "totalsegmentator_v2"
+  ],
+  "hepatic_vessel": [
+   "msd_task08_hepatic_vessel",
+   "abdomenatlas3",
+   "merlinplus_organs44"
+  ],
+  "subclavian_artery_left": [
+   "totalsegmentator_v2"
+  ],
+  "subclavian_artery_right": [
+   "totalsegmentator_v2"
+  ],
+  "common_carotid_artery_left": [
+   "totalsegmentator_v2"
+  ],
+  "common_carotid_artery_right": [
+   "totalsegmentator_v2"
+  ],
+  "brachiocephalic_vein_left": [
+   "totalsegmentator_v2"
+  ],
+  "brachiocephalic_vein_right": [
+   "totalsegmentator_v2"
+  ],
+  "iliac_artery_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "iliac_artery_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "iliac_vena_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "iliac_vena_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "vertebra_C1": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_C2": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_C3": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_C4": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_C5": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_C6": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_C7": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T1": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T2": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T3": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T4": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T5": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T6": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T7": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T8": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T9": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T10": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T11": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_T12": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_L1": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_L2": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_L3": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_L4": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_L5": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "ctspine1k",
+   "verse",
+   "cads"
+  ],
+  "vertebra_S1": [
+   "totalsegmentator_v2",
+   "verse",
+   "cads"
+  ],
+  "sacrum": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "verse",
+   "cads"
+  ],
+  "vertebra_L6": [
+   "ctspine1k",
+   "verse"
+  ],
+  "vertebra_T13": [
+   "verse"
+  ],
+  "coccyx": [
+   "verse"
+  ],
+  "rib_left_1": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_2": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_3": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_4": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_5": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_6": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_7": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_8": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_9": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_10": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_11": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_left_12": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_1": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_2": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_3": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_4": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_5": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_6": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_7": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_8": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_9": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_10": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_11": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_right_12": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "rib_fracture": [
+   "ribfrac",
+   "pancancer_lesion"
+  ],
+  "sternum": [
+   "totalsegmentator_v2",
+   "cads"
+  ],
+  "costal_cartilages": [
+   "totalsegmentator_v2"
+  ],
+  "skull": [
+   "totalsegmentator_v2"
+  ],
+  "humerus_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "humerus_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "scapula_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "scapula_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "clavicula_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "clavicula_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "femur_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "femur_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "abdomenatlas3",
+   "cads",
+   "merlinplus_organs44",
+   "pants"
+  ],
+  "hip_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "hip_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "brain": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "spinal_cord": [
+   "totalsegmentator_v2",
+   "cads"
+  ],
+  "face": [
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "gluteus_maximus_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "gluteus_maximus_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "gluteus_medius_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "gluteus_medius_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "gluteus_minimus_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "gluteus_minimus_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "autochthon_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "autochthon_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "iliopsoas_left": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "iliopsoas_right": [
+   "totalsegmentator_v2",
+   "totalsegmentator_v1",
+   "cads"
+  ],
+  "lesion_unspecified": [
+   "pancancer_lesion"
+  ],
+  "adrenal_lesion": [
+   "pancancer_lesion",
+   "cancerverse"
+  ],
+  "bladder_lesion": [
+   "pancancer_lesion",
+   "cancerverse"
+  ],
+  "duodenum_lesion": [
+   "pancancer_lesion",
+   "cancerverse"
+  ],
+  "esophagus_lesion": [
+   "pancancer_lesion",
+   "cancerverse"
+  ],
+  "gallbladder_lesion": [
+   "pancancer_lesion",
+   "cancerverse"
+  ],
+  "prostate_lesion": [
+   "pancancer_lesion",
+   "cancerverse"
+  ],
+  "uterus_lesion": [
+   "pancancer_lesion",
+   "cancerverse"
+  ],
+  "spleen_lesion": [
+   "pancancer_lesion",
+   "cancerverse"
+  ],
+  "stomach_lesion": [
+   "pancancer_lesion",
+   "cancerverse"
+  ]
+ }
+}
