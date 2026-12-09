@@ -125,7 +125,8 @@ def build_model(cfg: dict):
     enc = ViT3DConfig(name=m["name"], img_size=crop, patch_size=tuple(m["patch_size"]), pos_embed=m["pos_embed"],
                       drop_path=m["drop_path"], dim=m.get("dim"), depth=m.get("depth"), heads=m.get("heads"))
     return MAE3D(enc, mask_ratio=m["mask_ratio"], decoder_dim=m["decoder_dim"], decoder_depth=m["decoder_depth"],
-                 decoder_heads=m["decoder_heads"], norm_pix_loss=m["norm_pix_loss"])
+                 decoder_heads=m["decoder_heads"], norm_pix_loss=m["norm_pix_loss"],
+                 grad_loss_weight=float(m.get("grad_loss_weight", 0.0)), norm_pix_eps=float(m.get("norm_pix_eps", 1e-6)))
 
 
 def param_groups(model, wd: float):

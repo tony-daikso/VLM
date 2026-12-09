@@ -88,6 +88,9 @@ class SegModel(nn.Module):
         grid = tuple(i // p for i, p in zip(x.shape[2:], self.encoder.cfg.patch_size))
         g = [t.transpose(1, 2).reshape(t.shape[0], -1, *grid) for t in f]
         g.append(final.transpose(1, 2).reshape(final.shape[0], -1, *grid))
+        k = 16 // self.encoder.cfg.patch_size[0]  # patch<16 的編碼器：平均池化回 stride-16 網格，讓解碼頭與基準可比
+        if k > 1:
+            g = [torch.nn.functional.avg_pool3d(t, k) for t in g]
         return g
 
     def train(self, mode=True):

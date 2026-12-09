@@ -15,8 +15,11 @@ from fm.models.vit3d import (Block, ViT3D, ViT3DConfig, build_sincos_pos_embed_3
 class MAE3D(nn.Module):
     def __init__(self, enc_cfg: ViT3DConfig, mask_ratio: float = 0.75, decoder_dim: int = 512,
                  decoder_depth: int = 4, decoder_heads: int = 16, norm_pix_loss: bool = False,
-                 decoder_checkpoint: bool = False):
+                 decoder_checkpoint: bool = False, grad_loss_weight: float = 0.0,
+                 norm_pix_eps: float = 1e-6):
         super().__init__()
+        self.grad_loss_weight = grad_loss_weight  # >0：加入 patch 內 3D 有限差分（邊緣／高頻）重建損失；預設 0＝行為不變
+        self.norm_pix_eps = norm_pix_eps
         self.encoder = ViT3D(enc_cfg)
         c = self.encoder.cfg
         self.mask_ratio = mask_ratio
@@ -81,10 +84,23 @@ class MAE3D(nn.Module):
         if self.norm_pix_loss:
             mu = target.mean(-1, keepdim=True)
             var = target.var(-1, keepdim=True)
-            target = (target - mu) / (var + 1e-6).sqrt()
+            target = (target - mu) / (var + self.norm_pix_eps).sqrt()
         loss = ((pred.float() - target.float()) ** 2).mean(-1)  # [B,N]
+        if self.grad_loss_weight > 0:
+            loss = loss + self.grad_loss_weight * self._grad_mse(pred.float(), target.float())
         loss = (loss * mask).sum() / mask.sum().clamp(min=1)
         return loss, pred, mask
+
+    def _grad_mse(self, pred: torch.Tensor, target: torch.Tensor) -> torch.Tensor:
+        """patch 內三軸一階差分的 MSE，回傳 [B,N]（不跨 patch，避免需要鄰居資訊）。"""
+        pd, ph, pw = self.patch_size
+        shp = (*pred.shape[:2], pd, ph, pw, self.in_chans)
+        d = (pred - target).reshape(shp)  # 差分為線性，diff(pred)-diff(target)=diff(pred-target)
+        out = 0.0
+        for ax in (2, 3, 4):
+            g = d.narrow(ax, 1, d.shape[ax] - 1) - d.narrow(ax, 0, d.shape[ax] - 1)
+            out = out + (g ** 2).mean(dim=(2, 3, 4, 5))
+        return out / 3
 
     def reconstruct(self, pred: torch.Tensor, grid) -> torch.Tensor:
         return unpatchify(pred, self.patch_size, grid, self.in_chans)
