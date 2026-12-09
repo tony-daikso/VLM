@@ -23,3 +23,23 @@
 | 視覺檢查 | `docs/figs/viz_step1000.png`、`viz_step5000.png`（`scripts/viz_mae.py`，登入節點 CPU）；step 1000 重建為區塊狀、低頻，符合早期預期 |
 
 異常：無。
+
+## 2026-12-08/09 先導預訓練 `pilot_vitb_20k` 結果（job 2399，正常完成）
+
+- 20,000 步於 19:45 完成，總耗時 87.3 分鐘（`end` 事件 `stop_reason=null`，未被時限砍）；`encoder_final.pt`（353 MB）、`ckpt_step00020000.pt`、里程碑 5k/10k/15k/20k 皆在 `_runs/pilot_vitb_20k/`。
+- 損失（train／val）：1000 步 0.0445／0.0459 → 5000 步 0.0214／0.0216 → 10000 步 0.0164／0.0170 → 15000 步 0.0147／0.0151 → 20000 步 **0.01417／0.01457（最終 val）**。val 全程單調下降、與 train 差距約 3%，無過擬合；cosine 尾段（>15000 步）下降變緩（15k→20k 僅 -3.2%），屬 lr 衰減所致，仍有 scaling 空間。
+- 穩態吞吐 2,009 samples/s（step_ms 約 255）；GPU 使用率約 46%、data_wait_frac 0.001（資料端受限，已知）。
+- 重建視覺檢查（`docs/figs/viz_step20000.png`，`viz_mae.py --paste`，4 個跨資料集 crop）：結構位置、器官輪廓、肺／空氣邊界、骨骼高亮區皆正確還原；細節偏平滑（MAE 於 20k 步的預期），patch 邊界略有可見接縫；mask MSE 0.007–0.028（肺實質／血管 crop 最高 0.028）。**無嚴重異常，不需排查。**
+
+### 決策（2026-12-09）：提交正式預訓練 `vitb_100k`
+
+- 依據：先導穩定且損失仍在降；吞吐 2,000 samples/s 下 100k 步約 7.1 小時，成本合理。
+- 設定：ViT-B MAE、8×H100、K=1／align=0、NUM_WORKERS=24、全域 batch 512、peak lr 3e-4、warmup 2000、cosine、`total_steps=100000`、steps_per_epoch 5000、每 2000 步 ckpt＋val、每 20000 步里程碑、keep_last=3。
+- 作業：job **2464**（`--time=09:00:00`，開跑 2026-12-09 約 09:40）＋job **2465**（`--dependency=afterany:2464`，同設定、同 `RUN_NAME=vitb_100k`、`--resume auto`），第二段為保險：若第一段因時限/節點故障中斷會從最後 ckpt 續跑；若第一段已完成則第二段從 100k 步 ckpt 啟動後應立即結束（需確認不重複訓練）。
+- 資料池：第一段使用既有 ALL.parquet（93,534 train 體積）。新下載資料（見下節）索引完成後，第二段（續跑）啟動時會重新載入池，屬於預期行為（MAE 對池擴充無需重啟；已於此註明以利日後比對曲線）。
+- 輸出：`/mnt/shared/p01/Tony/foundation_model/_runs/vitb_100k/`。
+
+## 2026-12-09 下載收尾與 manifest 增量
+
+- 備份：`fm_index/_bak_20261209/`（ALL.parquet、dup_candidates.parquet、summary.md、舊 cancerverse／flare_pancancer 表）。
+- 舊 cancerverse（12,550 筆，索引於 12-08 11:26，影像 20:33 才下載完）與 flare_pancancer（9,813 筆，下載 12-09 06:26 才完成）表已移到備份，重新掃描；另對新增 adapter 資料集（flare_task2、luna25、panorama、uls23 等）做首次掃描：Slurm job 2466（`build_manifest --datasets all --resume`，CPU）。
