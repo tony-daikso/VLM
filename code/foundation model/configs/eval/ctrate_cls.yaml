@@ -1,0 +1,11 @@
+# CT-RATE 18 疾病多標籤線性探針設定記錄（scripts/eval_run_ctrate.sh、docs/downstream_eval.md §8）。只用 train／val；test、test_locked 不載入。
+ctrate_cls18:
+  dataset: ctrate                # CC BY-NC-SA；5 mm 模擬版 vol5_5mm（.fmc 1.5 mm RAS 快取）
+  labels: /mnt/shared/p01/Tony/CT-RATE/labels/labels_disease18_v6_traindev.csv   # 專案內由報告衍生的 18 疾病 0/1；空白（uncertain）遮罩
+  splits: {fit: train, eval: val}      # manifest split：train->train、dev->val（dev 為自官方 train 以 patient 切出，非官方 validation）
+  tiling: {crop: 128, stride: 128, max_tiles: 48, min_fg_frac: 0.05}
+  main_feature: L12 mean+max (1536-d)
+  probe: {model: logistic_l2_per_disease, standardize: true, class_weight: balanced, C_grid: [1e-4, 1e-3, 1e-2, 1e-1, 1.0], cv: 3, cv_max_samples: 4000}
+  train_sizes: [1000, 5000, 0]   # 0 = 全量（21,131）
+  seeds: [0, 1, 2]               # 全量時預訓練只跑一次（確定性）；隨機初始化 random:s
+  metric: mean AUC over 18 diseases (+ per disease)

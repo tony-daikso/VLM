@@ -1,0 +1,24 @@
+# 預訓練下游驗證（M2 驗收）設定。腳本以 CLI 參數接收，此檔為實際使用值的記錄（scripts/eval_run_all.sh 與 docs/downstream_eval.md 依此）。
+# 只用 train/val；test、test_locked 永不載入（inspect_data.py 與 eval_seg 以 assert 把關）。
+inspect_pe:                      # 分類探針
+  dataset: inspect               # DUA/ND/NC：結果與權重公開前需先確認授權
+  label: pe_positive
+  splits: {fit: train, eval: val}      # 官方切分（manifest split），以 patient 為單位
+  min_z_slices: 64               # 排除定位片／極薄體積（1.5 mm 重採樣後 z 切片數 < 64）
+  tiling: {crop: 128, stride: 128, max_tiles: 48, min_fg_frac: 0.05, fg_hu: -500}
+  layers: [6, 9, 12]             # token 平均；12 為最後 LayerNorm 後
+  pooling: [mean, max]           # 跨 tile
+  probe: {model: logistic_l2, standardize: true, class_weight: balanced, C_grid: [1e-4, 1e-3, 1e-2, 1e-1, 1.0], cv: 3}
+  main_feature: L12 mean+max (1536-d)
+  train_sizes: [1000, 3000, 0]   # 0 = 全量
+  seeds: [0, 1, 2]               # 預訓練：訓練子集種子；隨機初始化：第 s 個隨機編碼器 + 同一子集種子
+  random_encoders: ["random:0", "random:1", "random:2"]
+amos_seg:                        # 分割探針
+  dataset: amos22                # CC BY-SA 4.0；CT 官方 Tr 200 -> train、Va 100 -> val；Ts 隱藏 -> test_locked（不用）
+  organs: {1: spleen, 2: right_kidney, 3: left_kidney, 6: liver, 10: pancreas}
+  grid: RAS 1.5 mm（標註以最近鄰重採樣，與影像快取同格點）
+  head: UNETR-like（z3/z6/z9/z12 skip，4 次上採樣，stem 全解析度）
+  train: {crop: 128, iters: 2000, bs: 4, lr_head: 1.0e-3, enc_lr_mult_ft: 0.1, p_fg: 0.67, loss: CE+soft_dice, amp: bf16}
+  modes: [frozen, ft]
+  eval: {sliding_window_overlap: 0.5, metric: dice_mean_over_val_cases_per_organ}
+  seeds: [0, 1]                  # 先導階段；正式階段 [0, 1, 2]
