@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><title>待消化資訊</title>
+<style>
+body{font:15px/1.6 -apple-system,"PingFang TC",sans-serif;max-width:820px;margin:24px auto;padding:0 16px;color:#222}
+h1{font-size:20px}h2{font-size:16px;margin:22px 0 6px;border-bottom:1px solid #ddd;padding-bottom:4px}
+.it{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #f0f0f0}.it input{margin-top:6px;width:18px;height:18px;flex:none}
+.t{font-weight:600}.d{color:#555;font-size:14px}.m{color:#999;font-size:12px}
+.approval .t{color:#b45309}.bar{color:#666;font-size:13px}button{font-size:13px}
+</style></head><body>
+<h1>待消化資訊 <span class="bar" id="cnt"></span></h1>
+<p class="bar">勾選＝已消化（只是標記，不會消失）；按「刪除全部已讀」才會移除已勾選的項目。狀態存在此瀏覽器（localStorage）。<button id="del">刪除全部已讀</button> <button id="rs">全部還原</button></p>
+<div id="app"></div>
+<script src="items.js"></script>
+<script>
+const KD="digest_done_v1",KC="digest_checked_v1",G=[["approval","需你核准／決定"],["decision","我替你決定的"],["finding","發現與結果"],["running","進行中"],["todo","待辦與提醒"]];
+const get=k=>new Set(JSON.parse(localStorage.getItem(k)||"[]")),set=(k,s)=>localStorage.setItem(k,JSON.stringify([...s]));
+function render(){const d=get(KD),c=get(KC),app=document.getElementById("app");app.innerHTML="";let n=0,m=0;
+ for(const[k,name]of G){const xs=ITEMS.filter(i=>i.kind===k&&!d.has(i.id));if(!xs.length)continue;n+=xs.length;
+  const h=document.createElement("h2");h.textContent=name+"（"+xs.length+"）";app.append(h);
+  for(const i of xs){const r=document.createElement("label");r.className="it "+k;
+   r.innerHTML='<input type="checkbox"><div><div class="t"></div><div class="d"></div><div class="m"></div></div>';
+   r.querySelector(".t").textContent=i.title;r.querySelector(".d").textContent=i.detail;r.querySelector(".m").textContent=i.date;
+   const cb=r.querySelector("input");cb.checked=c.has(i.id);if(cb.checked){m++;r.style.opacity=.5}
+   cb.onchange=()=>{const s=get(KC);cb.checked?s.add(i.id):s.delete(i.id);set(KC,s);render()};app.append(r)}}
+ document.getElementById("cnt").textContent="剩 "+n+" 項，已勾選 "+m+" 項";document.getElementById("del").disabled=!m;
+ if(!n)app.textContent="全部消化完了。"}
+document.getElementById("del").onclick=()=>{const c=get(KC);if(!c.size||!confirm("刪除 "+c.size+" 項已讀？"))return;const d=get(KD);c.forEach(x=>d.add(x));set(KD,d);set(KC,new Set());render()};
+document.getElementById("rs").onclick=()=>{localStorage.removeItem(KD);localStorage.removeItem(KC);render()};render();
+</script></body></html>

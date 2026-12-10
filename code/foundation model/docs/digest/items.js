@@ -1,0 +1,32 @@
+// 新資訊直接 append 到這個陣列。id 唯一；使用者勾選後該項即從頁面消失（存在瀏覽器 localStorage）。
+// kind: decision（我替你決定的）／approval（需你核准）／finding（發現）／running（進行中）／todo（待辦）
+window.ITEMS = [
+{id:"20261210-d01",date:"12-10",kind:"decision",title:"RSNA-ICH 取樣權重壓到 3–5%",detail:"理由：5 mm 厚、約 30 層，重採樣到 1.5 mm 是內插放大，細節訊號少；不壓會佔掉近一成算力。備選：每資料集上限 6,000 例再按比例。"},
+{id:"20261210-d02",date:"12-10",kind:"decision",title:"下一輪預訓練取樣：資料集體積 0.5 次方，單一資料集上限 12%",detail:"訓練池 135,824 體積（不含 RSNA-ICH 為 115,069）；同時 NUM_WORKERS=12。尚未開跑。"},
+{id:"20261210-d03",date:"12-10",kind:"decision",title:"小病灶：沿用 p16 基準，不為小病灶換預訓練配置",detail:"p8／梯度損失／normpix 三個 20k 步先導相對基準差異多在 ±0.01，低於 0.02 門檻；單種子、20k 規模，只能說沒有可靠改善。p8 特徵抽取成本高數倍，不建議。下一步優先走微調、attention pooling／MIL 探針、病灶中心 crop。"},
+{id:"20261210-d04",date:"12-10",kind:"decision",title:"維持單節點 8 卡訓練，放棄 16 卡",detail:"跨節點 DDP 在第一個 all-reduce 卡住，8 種 NCCL 變體皆失敗；瓶頸本來就是 dataloader。未試：static_graph、bucket_cap_mb、其他節點組合。"},
+{id:"20261210-d05",date:"12-10",kind:"decision",title:"Task4-CT-FM 保留在訓練池（只用影像）",detail:"授權 CC BY-NC 4.0；規則只禁止使用公開『標註』訓練，影像可用。權重釋出風險為中，來源混合且無逐來源授權表。"},
+{id:"20261210-d06",date:"12-10",kind:"decision",title:"MLLM-3D 不納入",detail:"manifest 無此資料集、無 adapter、本機目錄是空的（下載失敗）；是多模態問答資料，對影像預訓練幫助有限。"},
+{id:"20261210-d07",date:"12-10",kind:"decision",title:"授權 INSPECT／BIMCV-R agent 直接推進",detail:"INSPECT 補缺只補不同 study 的缺漏（不硬加重複系列）；BIMCV-R 被擋 2,185 例先抽 ≥100 例驗證，合理率 ≥95% 才救回。PE val/test 病人不進池、不覆寫 ALL.parquet。"},
+{id:"20261210-d08",date:"12-10",kind:"decision",title:"待做：77 例降為 test + 全池指紋去重（等兩個擴池 agent 結案後統一合併時做）",detail:"官方 validation 有 77 例影像在 train 池：62 例（Hidden）逐像素確認相同，15 例（Public/Healthy）指紋同但像素不同、待確認。清單 docs/audit_pancancer_val_in_train_ids.csv。我不單獨改 ALL.parquet。"},
+{id:"20261210-a01",date:"12-10",kind:"approval",title:"是否向 FLARE 主辦／BodyMaps 發信詢問授權",detail:"問：Task4 與 PancancerCTSeg 權重可否公開、規則是否只限競賽期間、逐來源授權表；BodyMaps 的 ND 是否算衍生物。對外發信須你核准，我沒有做。"},
+{id:"20261210-a02",date:"12-10",kind:"approval",title:"git push（目前所有 commit 都只在本機）",detail:"最新：f3d1a46、1fac72a、a36600f、09205cb、256c7b7、aa9e95e、9529210。"},
+{id:"20261210-a03",date:"12-10",kind:"approval",title:"CancerVerse 4 個損毀來源是否重新下載",detail:"屬外部動作，須你核准。"},
+{id:"20261210-a04",date:"12-10",kind:"approval",title:"刪除暫存目錄與工具（需你核准才刪）",detail:"fm_index_stage、fm_index_stage2、_inv.py、scripts/_stat_cache_tmp.py、scripts/_rsna_chk_tmp.py，以及各種 .bak 檔。"},
+{id:"20261210-a05",date:"12-10",kind:"approval",title:"權重釋出策略（ND 資料是否排除重訓）",detail:"訓練池 train 帶 ND 的 38,524／175,395 列（CancerVerse、PanTS、INSPECT 等）是主要風險面。現階段只內部使用，暫不需決定。"},
+{id:"20261210-f01",date:"12-10",kind:"finding",title:"AMOS22 左右翻轉 bug：先前 Dice 被低估",detail:"關閉翻轉後 vitb_100k 凍結 0.877／微調 0.895（先前 0.840／0.873）。既有結果檔未改；待把 AMOS 探針基準改成 flip=False。"},
+{id:"20261210-f02",date:"12-10",kind:"finding",title:"vitb_100k 下游結果",detail:"CT-RATE 18 疾病全量 mean AUC 0.815（先導 0.797、隨機 0.735）；INSPECT PE 0.635（CI 寬約 0.16，與先導差異在雜訊內）；小病灶偏弱：肺結節 0.650、支氣管周圍增厚 0.735、肺纖維化後遺症 0.705。最終 val loss 0.010324。"},
+{id:"20261210-f03",date:"12-10",kind:"finding",title:"小病灶三個先導的數字",detail:"CT-RATE mean AUC 基準／A／B／C = 0.797／0.798／0.797／0.796；AMOS frozen 0.773／0.717／0.755／0.797（p8 退步 0.056，推測是 avg-pool 回 stride-16 網格，未驗證）。"},
+{id:"20261210-f04",date:"12-10",kind:"finding",title:"資料池現況",detail:"全 manifest 204,556；全池 188,969；訓練池 135,824；洩漏檢查 0 筆。CancerVerse／FLARE 已補齊（只剩 2 例未快取）；快取 1.9 TB，叢集剩 230 TB。"},
+{id:"20261210-f05",date:"12-10",kind:"finding",title:"Task4 val_downstream 有 1,099 列與池內同指紋",detail:"其中 train split 約 938 列（amos22 145、msd 109、luna25 96…），只比指紋、未逐像素驗證。清單 docs/audit_task4_valdownstream_fp_overlap.csv。"},
+{id:"20261210-f06",date:"12-10",kind:"finding",title:"授權欄位缺漏",detail:"KiTS、PanTrack（NC-SA）與 MSD、SegRap（SA）沒標 SA；Task4 無逐來源標示。我會補。"},
+{id:"20261210-f07",date:"12-10",kind:"finding",title:"INSPECT／BIMCV-R／DeepTumorVQA 現況",detail:"INSPECT manifest 8,629 筆但磁碟有 23,240 張（約 14,600 張未掃，原因待查）；BIMCV-R 擋掉 2,185 例（軸向置換）；DeepTumorVQA 991 例與 AbdomenAtlas 同源，一律 test_locked。"},
+{id:"20261210-f08",date:"12-10",kind:"finding",title:"我的失誤：重複派工",detail:"資料池擴大與結果文件昨晚已 commit，我沒查 git 就派了 3 個 agent，已請它們暫停並對齊最新基準；沒有重複建置。"},
+{id:"20261210-r01",date:"12-10",kind:"running",title:"進行中：INSPECT／BIMCV-R agent、其餘缺口 agent（ULS23、LNDb、DeepLesion、IDC…）",detail:"結案後我統一合併 manifest（含 77 例降 test、指紋去重、授權欄補 SA）再報告。"},
+{id:"20261210-t01",date:"12-10",kind:"todo",title:"備份期限：2027-01-03 前備份權重、程式、索引",detail:"資料 2027-01-06 20:00 清空；SAS 2027-01-06 10:02 UTC 到期。"},
+{id:"20261210-t02",date:"12-10",kind:"todo",title:"ssh MFA 約 12 小時失效，失效時需你重新登入 taipei1",detail:"上次約在 12-10 10:45 到期。"},
+{id:"20261210-t03",date:"12-10",kind:"todo",title:"M3 後續與 M4／M5",detail:"其餘資料集的類別表與左右檢查、≥20k iter ablation、固定評估集含重複影像去重；之後 M4 偵測、M5 報告生成。"},
+{id:"20261210-r02",date:"12-10",kind:"running",title:"進度快照：兩個 agent 仍在背景執行，尚無最終報告",detail:"INSPECT／BIMCV-R agent：manifest 重掃 job 2987 已提交，之後小批驗證、建快取、BIMCV-R 抽樣。其餘缺口 agent：ULS23、LNDb、DeepLesion、IDC 等，無結果。已完成：預訓練與下游驗證、M3、池擴大、小病灶先導、授權與切分稽核、資訊網頁。"},
+{id:"20261210-t04",date:"12-10",kind:"todo",title:"兩個 agent 結案後：統一合併 manifest，再開下一輪正式預訓練",detail:"合併內容：77 例降 test、全池指紋去重、授權欄補 SA。之後用新池（135,824）與新取樣權重、NUM_WORKERS=12 開跑。"},
+{id:"20261210-t05",date:"12-10",kind:"todo",title:"資訊網頁規則：你說『更新資訊網頁』我就更新 docs/digest/items.js；點擊只勾選，按『刪除全部已讀』才移除",detail:"已寫入記憶。"}
+];
