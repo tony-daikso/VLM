@@ -1,6 +1,17 @@
 // 新資訊直接 append 到這個陣列。id 唯一；使用者勾選後該項即從頁面消失（存在瀏覽器 localStorage）。
-// kind: decision（我替你決定的）／approval（需你核准）／finding（發現）／running（進行中）／todo（待辦）
+// kind: done（已完成進度）／decision（我替你決定的）／approval（需你核准）／finding（發現）／running（進行中）／todo（待辦）
 window.ITEMS = [
+{id:"20261210-t06",date:"12-10",kind:"todo",title:"M3 待辦：加『充分訓練的從零訓練』基準",detail:"同資料、同步數、同架構，端到端從零訓練下游任務（分割、CT-RATE）。現有隨機微調胰臟 Dice=0（未收斂）、CT-RATE／INSPECT 的隨機只是凍結隨機特徵加線性探針，不是直接訓練，無法回答『預訓練是否優於直接訓練』。"},
+{id:"20261210-t07",date:"12-10",kind:"todo",title:"M3 待辦：加公開強基線比較",detail:"分割對 TotalSegmentator／nnU-Net 已知 Dice；CT-RATE 對官方基線（如 CT-CLIP）。目前不知道離公開水準多遠。PLAN M3 驗收本來就要求。另需先把 AMOS 探針基準改 flip=False 並重跑隨機基準，兩邊才可比。"},
+{id:"20261210-p01",date:"12-10",kind:"done",title:"M0 完成：manifest 與 QC",detail:"全 manifest 204,556 筆；QC 擋軸向異常、HU padding、損毀檔；與 held-out 驗證集去重（0 筆洩漏）。"},
+{id:"20261210-p02",date:"12-10",kind:"done",title:"M1 完成：前處理與快取管線",detail:".fmc 快取總量 1.9 TB；profiling 確認瓶頸在 dataloader，NUM_WORKERS 24→12 吞吐 +19~30%。"},
+{id:"20261210-p03",date:"12-10",kind:"done",title:"M2 完成：ViT-B 3D MAE 預訓練（vitb_100k）",detail:"8×H100、100k 步，val loss 0.010324。下游優於隨機：AMOS22 凍結 Dice 0.877／微調 0.895（修正翻轉 bug 後）；CT-RATE 18 疾病 mean AUC 0.815（隨機 0.735）；INSPECT PE 0.635（雜訊內）。小病灶偏弱。"},
+{id:"20261210-p04",date:"12-10",kind:"done",title:"預訓練資料池擴大：訓練池 135,824 體積",detail:"新增 PANORAMA 2,151、LUNA25 3,862、RSNA-ICH 21,862；CancerVerse／FLARE 補齊。M2 時約 93.5k。"},
+{id:"20261210-p05",date:"12-10",kind:"done",title:"M3 原型完成（尚未達驗收）",detail:"統一類別表 142 通道、marginal loss、hybrid 分割頭、左右一致性檢查；sanity：vitb_100k 在 AMOS 15 類 0.756、隨機 0.609。驗收所需的長訓練與消融（≥20k iter、固定評估集）未做。"},
+{id:"20261210-p06",date:"12-10",kind:"done",title:"小病灶預訓練改進先導：結論為沒有可靠改善",detail:"p8／梯度損失／normpix 三配置皆在 ±0.01 內；沿用 p16，改走微調與 MIL 探針。"},
+{id:"20261210-p07",date:"12-10",kind:"done",title:"授權與切分稽核完成",detail:"Task4 影像可用於預訓練；發現官方 validation 77 例影像在訓練池（待降為 test）。"},
+{id:"20261210-p08",date:"12-10",kind:"done",title:"16 卡擴展測試：結論不可行",detail:"維持單節點 8 卡。"},
+{id:"20261210-p09",date:"12-10",kind:"done",title:"尚未開始：M4 偵測頭、M5 報告生成",detail:"依 PLAN 里程碑，M3 驗收後才進行。"},
 {id:"20261210-d01",date:"12-10",kind:"decision",title:"RSNA-ICH 取樣權重壓到 3–5%",detail:"理由：5 mm 厚、約 30 層，重採樣到 1.5 mm 是內插放大，細節訊號少；不壓會佔掉近一成算力。備選：每資料集上限 6,000 例再按比例。"},
 {id:"20261210-d02",date:"12-10",kind:"decision",title:"下一輪預訓練取樣：資料集體積 0.5 次方，單一資料集上限 12%",detail:"訓練池 135,824 體積（不含 RSNA-ICH 為 115,069）；同時 NUM_WORKERS=12。尚未開跑。"},
 {id:"20261210-d03",date:"12-10",kind:"decision",title:"小病灶：沿用 p16 基準，不為小病灶換預訓練配置",detail:"p8／梯度損失／normpix 三個 20k 步先導相對基準差異多在 ±0.01，低於 0.02 門檻；單種子、20k 規模，只能說沒有可靠改善。p8 特徵抽取成本高數倍，不建議。下一步優先走微調、attention pooling／MIL 探針、病灶中心 crop。"},

@@ -181,7 +181,7 @@ code/foundation model/
 | M0 | manifest 產生器 + QC（header、軸向、HU） | 所有已下載資料集在索引中，QC 失敗清單可追蹤；軸向／對齊單元測試通過 |
 | M1 | 前處理與快取管線（含 benchmark） | 1 GPU 資料載入吞吐達標（GPU 使用率 ≥70%）；快取量估算確認 |
 | M2（**2026-12-09 完成**） | MAE 預訓練（1 GPU smoke → 多 GPU → 正式） | 重建損失收斂；checkpoint 可續訓；下游小測試優於隨機初始化。結果：vitb_100k val loss 0.010324；AMOS22 Dice 0.840／0.873（frozen／ft）、CT-RATE 18 疾病 AUC 0.815，皆優於隨機（`docs/downstream_eval.md` §9） |
-| M3 | 分割頭 + 多資料集 partial label 訓練 | 在固定評估集上 Dice 達到公開基線的合理比例；有消融（預訓練與否、偽標註權重） |
+| M3 | 分割頭 + 多資料集 partial label 訓練 | 在固定評估集上 Dice 達到公開基線的合理比例；有消融（預訓練與否、偽標註權重）；另需：充分訓練的從零訓練基準、公開強基線（TotalSegmentator／nnU-Net、CT-CLIP）比較 |
 | M4 | 偵測頭 | 最小可行版本在 LUNA／ReXGroundingCT 上有可量測的召回 |
 | M5 | 報告生成 | 疾病 F1 可量測，與既有基線比較 |
 | 備份 | 2027-01-03 前 | 程式、權重、索引、結果備份到 taipei1 以外 |
